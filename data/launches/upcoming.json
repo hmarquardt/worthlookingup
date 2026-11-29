@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-11-29T15:38:52.240Z",
+ "generated_at": "2026-11-29T16:39:32.214Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-11-29T15:38:52.240Z",
-  "sha256": "0af20b42bfba9e72727bc72e01f522872b5f454ecb5adfee8fef9571832b295d",
+  "retrieved_at": "2026-11-29T16:39:32.214Z",
+  "sha256": "0e5fd594f1f2efc7f389f1484ad51f9842e68b5bcc371944fc5f55492572bd9a",
   "pages": 1,
   "upstream_count": 84,
   "upstream_records": 84,
@@ -30,7 +30,8 @@
   "count": 147,
   "by_status": {
    "success": 1,
-   "scheduled": 8,
+   "unknown": 1,
+   "scheduled": 7,
    "unconfirmed": 138
   },
   "by_precision": {
@@ -104,9 +105,9 @@
   },
   {
    "id": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
-   "slug": "falcon-9-block-5-cygnus-crs-2-ng-25",
-   "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25",
-   "mission": "Cygnus CRS-2 NG-25",
+   "slug": "falcon-9-block-5-cygnus-crs-2-ng-25-ss-james-jim-a",
+   "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
+   "mission": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
    "mission_type": "Resupply",
    "mission_description": "This is the 25th flight of the Orbital ATK's uncrewed resupply spacecraft Cygnus and its 24th flight to the International Space Station under the Commercial Resupply Services contract with NASA.",
    "orbit": "Low Earth Orbit",
@@ -125,11 +126,11 @@
     "longitude": -80.57735736
    },
    "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go",
-    "description": "Current T-0 confirmed by official or reliable sources.",
-    "kind": "scheduled"
+    "id": 9,
+    "name": "Payload Deployed",
+    "abbrev": "Deployed",
+    "description": "Deployment of the payload(s) has been confirmed.",
+    "kind": "unknown"
    },
    "net": "2026-11-29T15:47:23.000Z",
    "precision": {
@@ -144,13 +145,19 @@
     "start": "2026-11-29T15:47:23.000Z",
     "end": "2026-11-29T15:47:23.000Z"
    },
-   "last_updated": "2026-11-29T15:38:14.000Z",
+   "last_updated": "2026-11-29T16:33:14.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/d74afbc7-0de5-491c-be05-4e9c31f736ac/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "status",
+    "previous_status": "Go for Launch",
+    "previous_net": "2026-11-29T15:47:23.000Z",
+    "delta_minutes": null,
+    "detected_at": "2026-11-29T16:39:32.214Z"
+   }
   },
   {
    "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
