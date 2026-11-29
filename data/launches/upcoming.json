@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-11-29T03:39:43.093Z",
+ "generated_at": "2026-11-29T04:39:42.041Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-11-29T03:39:43.093Z",
-  "sha256": "5b4b6070f3334eaa1d343e12d8227c70c0f7e3327523ac0e4285c6971208483b",
+  "retrieved_at": "2026-11-29T04:39:42.041Z",
+  "sha256": "9017d61e5a816986d118fce3884dd9978d895b4e51c64a61e9a9d48db849da52",
   "pages": 1,
   "upstream_count": 84,
   "upstream_records": 84,
@@ -55,10 +55,10 @@
    "id": "13270554-4bdb-42ae-916f-1bb54492204f",
    "slug": "long-march-6c-unknown-payload",
    "name": "Long March 6C | Unknown Payload",
-   "mission": "Unknown Payload",
-   "mission_type": "Unknown",
-   "mission_description": "Details TBD.",
-   "orbit": "Unknown",
+   "mission": "4 satellites",
+   "mission_type": "Earth Science",
+   "mission_description": "Share-ride of 4 commercial Earth observation and technology demonstration satellites to SSO, including CAS' AIRSAT-12 & 13 X-band radar Earth observation satellites. Details TBD.",
+   "orbit": "Sun-Synchronous Orbit",
    "vehicle": "Long March 6C",
    "vehicle_family": "Long March",
    "provider": "China Aerospace Science and Technology Corporation",
@@ -93,7 +93,7 @@
     "start": "2026-11-29T03:46:00.000Z",
     "end": "2026-11-29T04:15:00.000Z"
    },
-   "last_updated": "2026-11-20T17:17:02.000Z",
+   "last_updated": "2026-11-29T04:34:52.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/13270554-4bdb-42ae-916f-1bb54492204f/",
     "info": [],
@@ -193,7 +193,7 @@
     "start": "2026-11-30T02:26:00.000Z",
     "end": "2026-11-30T06:26:00.000Z"
    },
-   "last_updated": "2026-11-29T02:19:20.000Z",
+   "last_updated": "2026-11-29T04:39:24.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/b0d27def-0a88-44c3-a947-1fd5b8503e2c/",
     "info": [],
