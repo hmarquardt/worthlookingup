@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-11-29T16:39:32.214Z",
+ "generated_at": "2026-11-29T17:39:19.872Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,34 +18,34 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-11-29T16:39:32.214Z",
-  "sha256": "0e5fd594f1f2efc7f389f1484ad51f9842e68b5bcc371944fc5f55492572bd9a",
+  "retrieved_at": "2026-11-29T17:39:19.872Z",
+  "sha256": "d26867921e20381f9383c6b741168237fa848db6e1eb4ec831dbef298cf38895",
   "pages": 1,
-  "upstream_count": 84,
-  "upstream_records": 84,
+  "upstream_count": 85,
+  "upstream_records": 85,
   "announced_total": 471,
   "duplicates_removed": 0
  },
  "stats": {
-  "count": 147,
+  "count": 148,
   "by_status": {
    "success": 1,
    "unknown": 1,
    "scheduled": 7,
-   "unconfirmed": 138
+   "unconfirmed": 139
   },
   "by_precision": {
-   "minute": 7,
-   "second": 1,
+   "minute": 6,
+   "second": 2,
    "hour": 3,
    "year": 76,
    "quarter": 31,
-   "month": 25,
+   "month": 26,
    "day": 4
   },
   "with_published_time": 11,
   "with_published_date": 15,
-  "period_only": 132,
+  "period_only": 133,
   "sites": 21,
   "providers": 31,
   "nearest_net": "2026-11-29T03:53:00.000Z",
@@ -145,19 +145,13 @@
     "start": "2026-11-29T15:47:23.000Z",
     "end": "2026-11-29T15:47:23.000Z"
    },
-   "last_updated": "2026-11-29T16:33:14.000Z",
+   "last_updated": "2026-11-29T16:53:21.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/d74afbc7-0de5-491c-be05-4e9c31f736ac/",
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "status",
-    "previous_status": "Go for Launch",
-    "previous_net": "2026-11-29T15:47:23.000Z",
-    "delta_minutes": null,
-    "detected_at": "2026-11-29T16:39:32.214Z"
-   }
+   "change": null
   },
   {
    "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
@@ -188,26 +182,32 @@
     "description": "Current T-0 confirmed by official or reliable sources.",
     "kind": "scheduled"
    },
-   "net": "2026-11-30T02:26:00.000Z",
+   "net": "2026-11-30T04:22:05.000Z",
    "precision": {
-    "kind": "minute",
+    "kind": "second",
     "exact": true,
     "dated": true,
     "countdown": true,
-    "id": 1,
-    "name": "Minute"
+    "id": 0,
+    "name": "Second"
    },
    "window": {
     "start": "2026-11-30T02:26:00.000Z",
     "end": "2026-11-30T06:26:00.000Z"
    },
-   "last_updated": "2026-11-29T04:43:32.000Z",
+   "last_updated": "2026-11-29T17:24:31.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/b0d27def-0a88-44c3-a947-1fd5b8503e2c/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-11-30T02:26:00.000Z",
+    "previous_status": "Go for Launch",
+    "delta_minutes": 116,
+    "detected_at": "2026-11-29T17:39:19.872Z"
+   }
   },
   {
    "id": "8b46d360-6b3b-423f-9036-d5568e485624",
@@ -1005,57 +1005,6 @@
    "last_updated": "2026-11-20T00:30:17.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/0cf92611-82a8-4095-a0b4-dda2e74b1fff/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
-  {
-   "id": "11b218b1-5e40-4b9d-854e-50320299239d",
-   "slug": "falcon-9-block-5-bluebird-14-16-block-2-9-11",
-   "name": "Falcon 9 Block 5 | BlueBird 14-16 (Block 2 #9-11)",
-   "mission": "BlueBird 14-16 (Block 2 #9-11)",
-   "mission_type": "Communications",
-   "mission_description": "AST SpaceMobile’s Block 2 BlueBird satellites are designed to deliver up to 10 times the bandwidth capacity of the BlueBird Block 1 satellites, required to achieve 24/7 continuous cellular broadband service coverage in the United States, with beams designed to support a capacity of up to 40 MHz, enabling peak data transmission speeds up to 120 Mbps, supporting voice, full data and video applicati…",
-   "orbit": "Low Earth Orbit",
-   "vehicle": "Falcon 9 Block 5",
-   "vehicle_family": "Falcon",
-   "provider": "SpaceX",
-   "provider_abbrev": "SpX",
-   "site": {
-    "name": "Cape Canaveral SFS, FL, USA",
-    "timezone": "America/New_York",
-    "country": "United States of America"
-   },
-   "pad": {
-    "name": "Space Launch Complex 40",
-    "latitude": 28.56194122,
-    "longitude": -80.57735736
-   },
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD",
-    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
-    "kind": "unconfirmed"
-   },
-   "net": "2026-12-31T00:00:00.000Z",
-   "precision": {
-    "kind": "quarter",
-    "exact": false,
-    "dated": false,
-    "countdown": false,
-    "quarter": 4,
-    "id": 11,
-    "name": "Quarter 4"
-   },
-   "window": {
-    "start": "2026-12-31T00:00:00.000Z",
-    "end": "2026-12-31T00:00:00.000Z"
-   },
-   "last_updated": "2026-10-15T12:12:53.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/11b218b1-5e40-4b9d-854e-50320299239d/",
     "info": [],
     "webcast": []
    },
@@ -6027,6 +5976,56 @@
    "change": null
   },
   {
+   "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
+   "slug": "falcon-9-block-5-amazon-leo-lf-05",
+   "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
+   "mission": "Amazon Leo (LF-05)",
+   "mission_type": "Communications",
+   "mission_description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
+   "orbit": "Low Earth Orbit",
+   "vehicle": "Falcon 9 Block 5",
+   "vehicle_family": "Falcon",
+   "provider": "SpaceX",
+   "provider_abbrev": "SpX",
+   "site": {
+    "name": "Cape Canaveral SFS, FL, USA",
+    "timezone": "America/New_York",
+    "country": "United States of America"
+   },
+   "pad": {
+    "name": "Unknown Pad",
+    "latitude": 28.458,
+    "longitude": -80.528
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-01-31T00:00:00.000Z",
+   "precision": {
+    "kind": "month",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "id": 7,
+    "name": "Month"
+   },
+   "window": {
+    "start": "2027-01-31T00:00:00.000Z",
+    "end": "2027-01-31T00:00:00.000Z"
+   },
+   "last_updated": "2026-11-29T17:22:58.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/",
+    "info": [],
+    "webcast": []
+   },
+   "change": null
+  },
+  {
    "id": "de3d5d91-f115-4a86-b923-203a91a08735",
    "slug": "falcon-9-block-5-axiom-space-mission-5",
    "name": "Falcon 9 Block 5 | Axiom Space Mission 5",
@@ -6477,6 +6476,63 @@
     "webcast": []
    },
    "change": null
+  },
+  {
+   "id": "11b218b1-5e40-4b9d-854e-50320299239d",
+   "slug": "falcon-9-block-5-bluebird-14-16-block-2-9-11",
+   "name": "Falcon 9 Block 5 | BlueBird 14-16 (Block 2 #9-11)",
+   "mission": "BlueBird 14-16 (Block 2 #9-11)",
+   "mission_type": "Communications",
+   "mission_description": "AST SpaceMobile’s Block 2 BlueBird satellites are designed to deliver up to 10 times the bandwidth capacity of the BlueBird Block 1 satellites, required to achieve 24/7 continuous cellular broadband service coverage in the United States, with beams designed to support a capacity of up to 40 MHz, enabling peak data transmission speeds up to 120 Mbps, supporting voice, full data and video applicati…",
+   "orbit": "Low Earth Orbit",
+   "vehicle": "Falcon 9 Block 5",
+   "vehicle_family": "Falcon",
+   "provider": "SpaceX",
+   "provider_abbrev": "SpX",
+   "site": {
+    "name": "Cape Canaveral SFS, FL, USA",
+    "timezone": "America/New_York",
+    "country": "United States of America"
+   },
+   "pad": {
+    "name": "Space Launch Complex 40",
+    "latitude": 28.56194122,
+    "longitude": -80.57735736
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-03-31T00:00:00.000Z",
+   "precision": {
+    "kind": "quarter",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "quarter": 1,
+    "id": 8,
+    "name": "Quarter 1"
+   },
+   "window": {
+    "start": "2027-03-31T00:00:00.000Z",
+    "end": "2027-03-31T00:00:00.000Z"
+   },
+   "last_updated": "2026-11-29T17:21:43.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/11b218b1-5e40-4b9d-854e-50320299239d/",
+    "info": [],
+    "webcast": []
+   },
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-31T00:00:00.000Z",
+    "previous_status": "To Be Determined",
+    "delta_minutes": 129600,
+    "detected_at": "2026-11-29T17:39:19.872Z"
+   }
   },
   {
    "id": "260a062e-ddff-410f-a17a-cc3241a5df47",
