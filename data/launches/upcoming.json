@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-11-29T20:39:19.924Z",
+ "generated_at": "2026-11-29T22:39:30.591Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-11-29T20:39:19.924Z",
-  "sha256": "d26867921e20381f9383c6b741168237fa848db6e1eb4ec831dbef298cf38895",
+  "retrieved_at": "2026-11-29T22:39:30.591Z",
+  "sha256": "7202e4faf86d666ab2043d3e5371fd161f9625d35c5ac2b5b83985a91ab9b521",
   "pages": 1,
   "upstream_count": 85,
   "upstream_records": 85,
@@ -29,8 +29,7 @@
  "stats": {
   "count": 148,
   "by_status": {
-   "success": 1,
-   "unknown": 1,
+   "success": 2,
    "scheduled": 7,
    "unconfirmed": 139
   },
@@ -126,11 +125,11 @@
     "longitude": -80.57735736
    },
    "status": {
-    "id": 9,
-    "name": "Payload Deployed",
-    "abbrev": "Deployed",
-    "description": "Deployment of the payload(s) has been confirmed.",
-    "kind": "unknown"
+    "id": 3,
+    "name": "Launch Successful",
+    "abbrev": "Success",
+    "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
+    "kind": "success"
    },
    "net": "2026-11-29T15:47:23.000Z",
    "precision": {
@@ -145,13 +144,19 @@
     "start": "2026-11-29T15:47:23.000Z",
     "end": "2026-11-29T15:47:23.000Z"
    },
-   "last_updated": "2026-11-29T16:53:21.000Z",
+   "last_updated": "2026-11-29T21:57:58.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/d74afbc7-0de5-491c-be05-4e9c31f736ac/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "status",
+    "previous_status": "Payload Deployed",
+    "previous_net": "2026-11-29T15:47:23.000Z",
+    "delta_minutes": null,
+    "detected_at": "2026-11-29T22:39:30.591Z"
+   }
   },
   {
    "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
