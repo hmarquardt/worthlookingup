@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-11-30T18:41:12.481Z",
+ "generated_at": "2026-11-30T19:39:07.559Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,11 +18,11 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-11-30T18:41:12.481Z",
-  "sha256": "0d406640c58c815ff227fb7a7e818e00492174d470b18f4d4cc6cc7dcbcdd29b",
+  "retrieved_at": "2026-11-30T19:39:07.559Z",
+  "sha256": "31b72d6b514ab88945a0dcb1734e258d7885945a3aee425c865c5181d4c71504",
   "pages": 1,
-  "upstream_count": 75,
-  "upstream_records": 75,
+  "upstream_count": 74,
+  "upstream_records": 74,
   "announced_total": 469,
   "duplicates_removed": 0
  },
@@ -144,7 +144,7 @@
     "start": "2026-11-30T02:26:00.000Z",
     "end": "2026-11-30T06:26:00.000Z"
    },
-   "last_updated": "2026-11-30T06:50:16.000Z",
+   "last_updated": "2026-11-30T18:42:38.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/b0d27def-0a88-44c3-a947-1fd5b8503e2c/",
     "info": [],
@@ -400,13 +400,7 @@
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "advanced",
-    "previous_net": "2026-12-31T00:00:00.000Z",
-    "previous_status": "To Be Determined",
-    "delta_minutes": -36000,
-    "detected_at": "2026-11-30T18:41:12.481Z"
-   }
+   "change": null
   },
   {
    "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
