@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-11-30T16:39:53.438Z",
+ "generated_at": "2026-11-30T18:41:12.481Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,11 +18,11 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-11-30T16:39:53.438Z",
-  "sha256": "d33c20055d3bdbc4e0351d7325670ce6291bca8df616e2884e8cf9e0676b7348",
+  "retrieved_at": "2026-11-30T18:41:12.481Z",
+  "sha256": "0d406640c58c815ff227fb7a7e818e00492174d470b18f4d4cc6cc7dcbcdd29b",
   "pages": 1,
-  "upstream_count": 84,
-  "upstream_records": 84,
+  "upstream_count": 75,
+  "upstream_records": 75,
   "announced_total": 469,
   "duplicates_removed": 0
  },
@@ -37,14 +37,14 @@
    "second": 2,
    "hour": 3,
    "minute": 5,
+   "day": 5,
    "year": 76,
    "quarter": 31,
-   "month": 26,
-   "day": 4
+   "month": 25
   },
   "with_published_time": 10,
-  "with_published_date": 14,
-  "period_only": 133,
+  "with_published_date": 15,
+  "period_only": 132,
   "sites": 20,
   "providers": 31,
   "nearest_net": "2026-11-29T15:47:23.000Z",
@@ -351,6 +351,62 @@
     "webcast": []
    },
    "change": null
+  },
+  {
+   "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
+   "slug": "falcon-9-block-5-oneweb-21",
+   "name": "Falcon 9 Block 5 | OneWeb 21",
+   "mission": "OneWeb 21",
+   "mission_type": "Communications",
+   "mission_description": "A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg each, operating in Ku-band from low Earth orbit.",
+   "orbit": "Polar Orbit",
+   "vehicle": "Falcon 9 Block 5",
+   "vehicle_family": "Falcon",
+   "provider": "SpaceX",
+   "provider_abbrev": "SpX",
+   "site": {
+    "name": "Vandenberg SFB, CA, USA",
+    "timezone": "America/Los_Angeles",
+    "country": "United States of America"
+   },
+   "pad": {
+    "name": "Space Launch Complex 4E",
+    "latitude": 34.632,
+    "longitude": -120.611
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2026-12-06T00:00:00.000Z",
+   "precision": {
+    "kind": "day",
+    "exact": false,
+    "dated": true,
+    "countdown": false,
+    "id": 5,
+    "name": "Day"
+   },
+   "window": {
+    "start": "2026-12-06T00:00:00.000Z",
+    "end": "2026-12-06T00:00:00.000Z"
+   },
+   "last_updated": "2026-11-30T18:23:06.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/",
+    "info": [],
+    "webcast": []
+   },
+   "change": {
+    "kind": "advanced",
+    "previous_net": "2026-12-31T00:00:00.000Z",
+    "previous_status": "To Be Determined",
+    "delta_minutes": -36000,
+    "detected_at": "2026-11-30T18:41:12.481Z"
+   }
   },
   {
    "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
@@ -3607,56 +3663,6 @@
    "last_updated": "2023-09-11T12:41:21.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/adfc829a-6704-4d9e-b2ca-1068c38b2b83/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
-  {
-   "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
-   "slug": "falcon-9-block-5-oneweb-21",
-   "name": "Falcon 9 Block 5 | OneWeb 21",
-   "mission": "OneWeb 21",
-   "mission_type": "Communications",
-   "mission_description": "A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg each, operating in Ku-band from low Earth orbit.",
-   "orbit": "Polar Orbit",
-   "vehicle": "Falcon 9 Block 5",
-   "vehicle_family": "Falcon",
-   "provider": "SpaceX",
-   "provider_abbrev": "SpX",
-   "site": {
-    "name": "Vandenberg SFB, CA, USA",
-    "timezone": "America/Los_Angeles",
-    "country": "United States of America"
-   },
-   "pad": {
-    "name": "Space Launch Complex 4E",
-    "latitude": 34.632,
-    "longitude": -120.611
-   },
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD",
-    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
-    "kind": "unconfirmed"
-   },
-   "net": "2026-12-31T00:00:00.000Z",
-   "precision": {
-    "kind": "month",
-    "exact": false,
-    "dated": false,
-    "countdown": false,
-    "id": 7,
-    "name": "Month"
-   },
-   "window": {
-    "start": "2026-12-31T00:00:00.000Z",
-    "end": "2026-12-31T00:00:00.000Z"
-   },
-   "last_updated": "2026-11-29T11:29:47.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/",
     "info": [],
     "webcast": []
    },
