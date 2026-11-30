@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-11-30T20:39:21.729Z",
+ "generated_at": "2026-11-30T21:39:28.083Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,7 +18,7 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-11-30T20:39:21.729Z",
+  "retrieved_at": "2026-11-30T21:39:28.083Z",
   "sha256": "1ea3dc9424edfe59cec7abd05a7ec5c8dd40a2c8fb08545b6fdfb2f0f7a42f65",
   "pages": 1,
   "upstream_count": 74,
@@ -300,13 +300,7 @@
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "status",
-    "previous_status": "To Be Confirmed",
-    "previous_net": "2026-12-02T20:30:00.000Z",
-    "delta_minutes": null,
-    "detected_at": "2026-11-30T20:39:21.729Z"
-   }
+   "change": null
   },
   {
    "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
@@ -406,13 +400,7 @@
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "postponed",
-    "previous_net": "2026-12-06T00:00:00.000Z",
-    "previous_status": "To Be Determined",
-    "delta_minutes": 944,
-    "detected_at": "2026-11-30T20:39:21.729Z"
-   }
+   "change": null
   },
   {
    "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
