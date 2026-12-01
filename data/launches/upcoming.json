@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-01T02:49:26.880Z",
+ "generated_at": "2026-12-01T03:51:01.792Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,23 +18,23 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-01T02:49:26.880Z",
-  "sha256": "92127da99cc71a539790d89585fcd8da9d15062dde2c3fd20136ec29c74a46dd",
+  "retrieved_at": "2026-12-01T03:51:01.792Z",
+  "sha256": "b168207c17b05d006b5a919b955c63d91c24211e6e60aac3dcfbc27268320fd6",
   "pages": 1,
-  "upstream_count": 75,
-  "upstream_records": 75,
+  "upstream_count": 74,
+  "upstream_records": 74,
   "announced_total": 469,
   "duplicates_removed": 0
  },
  "stats": {
-  "count": 147,
+  "count": 146,
   "by_status": {
-   "success": 3,
+   "success": 2,
    "scheduled": 7,
    "unconfirmed": 137
   },
   "by_precision": {
-   "second": 2,
+   "second": 1,
    "minute": 8,
    "hour": 2,
    "year": 75,
@@ -42,66 +42,16 @@
    "month": 25,
    "day": 4
   },
-  "with_published_time": 12,
-  "with_published_date": 16,
+  "with_published_time": 11,
+  "with_published_date": 15,
   "period_only": 131,
   "sites": 20,
   "providers": 31,
-  "nearest_net": "2026-11-29T15:47:23.000Z",
+  "nearest_net": "2026-11-30T04:22:05.000Z",
   "window_days": 180,
   "announced_total": 469
  },
  "launches": [
-  {
-   "id": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
-   "slug": "falcon-9-block-5-cygnus-crs-2-ng-25-ss-james-jim-a",
-   "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
-   "mission": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
-   "mission_type": "Resupply",
-   "mission_description": "This is the 25th flight of the Orbital ATK's uncrewed resupply spacecraft Cygnus and its 24th flight to the International Space Station under the Commercial Resupply Services contract with NASA.",
-   "orbit": "Low Earth Orbit",
-   "vehicle": "Falcon 9 Block 5",
-   "vehicle_family": "Falcon",
-   "provider": "SpaceX",
-   "provider_abbrev": "SpX",
-   "site": {
-    "name": "Cape Canaveral SFS, FL, USA",
-    "timezone": "America/New_York",
-    "country": "United States of America"
-   },
-   "pad": {
-    "name": "Space Launch Complex 40",
-    "latitude": 28.56194122,
-    "longitude": -80.57735736
-   },
-   "status": {
-    "id": 3,
-    "name": "Launch Successful",
-    "abbrev": "Success",
-    "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
-    "kind": "success"
-   },
-   "net": "2026-11-29T15:47:23.000Z",
-   "precision": {
-    "kind": "second",
-    "exact": true,
-    "dated": true,
-    "countdown": true,
-    "id": 0,
-    "name": "Second"
-   },
-   "window": {
-    "start": "2026-11-29T15:47:23.000Z",
-    "end": "2026-11-29T15:47:23.000Z"
-   },
-   "last_updated": "2026-11-30T15:36:57.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/d74afbc7-0de5-491c-be05-4e9c31f736ac/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
   {
    "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
    "slug": "falcon-9-block-5-ussf-380",
@@ -200,13 +150,7 @@
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "postponed",
-    "previous_net": "2026-12-01T01:45:00.000Z",
-    "previous_status": "Go for Launch",
-    "delta_minutes": 4,
-    "detected_at": "2026-12-01T02:49:26.880Z"
-   }
+   "change": null
   },
   {
    "id": "e2523821-9760-4cb4-ad1f-7ce2e30419bd",
@@ -6022,13 +5966,7 @@
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "postponed",
-    "previous_net": "2026-12-31T00:00:00.000Z",
-    "previous_status": "To Be Determined",
-    "delta_minutes": 46290,
-    "detected_at": "2026-12-01T02:49:26.880Z"
-   }
+   "change": null
   },
   {
    "id": "d1a3807e-f304-467c-a095-e08b86924347",
