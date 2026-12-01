@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-01T01:51:07.603Z",
+ "generated_at": "2026-12-01T02:49:26.880Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,33 +18,33 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-01T01:51:07.603Z",
-  "sha256": "e7fa3eccdf08a52993489e0b35575e45e049a445dc53700f4410c70519fdbd21",
+  "retrieved_at": "2026-12-01T02:49:26.880Z",
+  "sha256": "92127da99cc71a539790d89585fcd8da9d15062dde2c3fd20136ec29c74a46dd",
   "pages": 1,
-  "upstream_count": 74,
-  "upstream_records": 74,
+  "upstream_count": 75,
+  "upstream_records": 75,
   "announced_total": 469,
   "duplicates_removed": 0
  },
  "stats": {
   "count": 147,
   "by_status": {
-   "success": 2,
+   "success": 3,
    "scheduled": 7,
-   "unconfirmed": 138
+   "unconfirmed": 137
   },
   "by_precision": {
    "second": 2,
-   "hour": 3,
-   "minute": 6,
-   "year": 76,
+   "minute": 8,
+   "hour": 2,
+   "year": 75,
    "quarter": 31,
    "month": 25,
    "day": 4
   },
-  "with_published_time": 11,
-  "with_published_date": 15,
-  "period_only": 132,
+  "with_published_time": 12,
+  "with_published_date": 16,
+  "period_only": 131,
   "sites": 20,
   "providers": 31,
   "nearest_net": "2026-11-29T15:47:23.000Z",
@@ -154,12 +154,12 @@
   },
   {
    "id": "8b46d360-6b3b-423f-9036-d5568e485624",
-   "slug": "kinetica-1-unknown-payload",
-   "name": "Kinetica 1 | Unknown Payload",
-   "mission": "Unknown Payload",
-   "mission_type": "Unknown",
-   "mission_description": "Details TBD.",
-   "orbit": "Unknown",
+   "slug": "kinetica-1-tiangang-group-01",
+   "name": "Kinetica 1 | Tiangang Group 01",
+   "mission": "Tiangang Group 01",
+   "mission_type": "Navigation",
+   "mission_description": "3 navigation signal augmentation satellites by Huoyan Location Digital Intelligence Technology Service Co., Ltd. and MinoSpace using Low Earth orbit Positioning, Navigation and Timing (LEO-PNT) technology.",
+   "orbit": "Sun-Synchronous Orbit",
    "vehicle": "Kinetica 1",
    "vehicle_family": null,
    "provider": "CAS Space",
@@ -175,32 +175,38 @@
     "longitude": 112.683333
    },
    "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go",
-    "description": "Current T-0 confirmed by official or reliable sources.",
-    "kind": "scheduled"
+    "id": 3,
+    "name": "Launch Successful",
+    "abbrev": "Success",
+    "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
+    "kind": "success"
    },
-   "net": "2026-12-01T01:45:00.000Z",
+   "net": "2026-12-01T01:49:00.000Z",
    "precision": {
-    "kind": "hour",
+    "kind": "minute",
     "exact": true,
     "dated": true,
     "countdown": true,
-    "id": 2,
-    "name": "Hour"
+    "id": 1,
+    "name": "Minute"
    },
    "window": {
     "start": "2026-12-01T01:38:00.000Z",
     "end": "2026-12-01T02:03:00.000Z"
    },
-   "last_updated": "2026-11-23T15:39:32.000Z",
+   "last_updated": "2026-12-01T02:35:32.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/8b46d360-6b3b-423f-9036-d5568e485624/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-01T01:45:00.000Z",
+    "previous_status": "Go for Launch",
+    "delta_minutes": 4,
+    "detected_at": "2026-12-01T02:49:26.880Z"
+   }
   },
   {
    "id": "e2523821-9760-4cb4-ad1f-7ce2e30419bd",
@@ -294,7 +300,7 @@
     "start": "2026-12-03T20:16:00.000Z",
     "end": "2026-12-03T23:16:00.000Z"
    },
-   "last_updated": "2026-12-01T00:57:38.000Z",
+   "last_updated": "2026-12-01T02:07:15.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/5591cfa3-6336-41ab-a37a-7c57aa28ab5f/",
     "info": [],
@@ -4265,56 +4271,6 @@
    "change": null
   },
   {
-   "id": "cb0c27fd-496c-4f74-aa04-9c0e5af33e3c",
-   "slug": "epsilon-s-jv-lotusat-1",
-   "name": "Epsilon S | JV-LOTUSat-1",
-   "mission": "JV-LOTUSat-1",
-   "mission_type": "Earth Science",
-   "mission_description": "Vietnamese Synthetic Aperture Radar Earth observation satellite build by NEC Corporation of Japan, based on Japan's ASNARO 2 satellite and the NEXTAR NX-300L satellite bus. The satellite will contribute to measures against natural disasters and climate change in Vietnam.",
-   "orbit": "Sun-Synchronous Orbit",
-   "vehicle": "Epsilon S",
-   "vehicle_family": "Epsilon",
-   "provider": "Japan Aerospace Exploration Agency",
-   "provider_abbrev": "JAXA",
-   "site": {
-    "name": "Uchinoura Space Center, Japan",
-    "timezone": "Asia/Tokyo",
-    "country": "Japan"
-   },
-   "pad": {
-    "name": "Mu Center",
-    "latitude": 31.2509794,
-    "longitude": 131.0821319
-   },
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD",
-    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
-    "kind": "unconfirmed"
-   },
-   "net": "2026-12-31T00:00:00.000Z",
-   "precision": {
-    "kind": "year",
-    "exact": false,
-    "dated": false,
-    "countdown": false,
-    "id": 14,
-    "name": "Year"
-   },
-   "window": {
-    "start": "2026-12-31T00:00:00.000Z",
-    "end": "2026-12-31T00:00:00.000Z"
-   },
-   "last_updated": "2025-09-15T02:10:32.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/cb0c27fd-496c-4f74-aa04-9c0e5af33e3c/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
-  {
    "id": "cb1762f0-90f4-4902-a5f6-655a7ade25bf",
    "slug": "falcon-9-block-5-sda-tranche-2-tracking-layer-b",
    "name": "Falcon 9 Block 5 | SDA Tranche 2 Tracking Layer B",
@@ -6017,6 +5973,62 @@
     "webcast": []
    },
    "change": null
+  },
+  {
+   "id": "cb0c27fd-496c-4f74-aa04-9c0e5af33e3c",
+   "slug": "epsilon-s-demo-flight",
+   "name": "Epsilon S | Demo Flight",
+   "mission": "Demo Flight",
+   "mission_type": "Test Flight",
+   "mission_description": "Demonstration flight of the Epsilon S launch vehicle. It will carry the Satellite Laser Ranging (SLR) payload, an orbit verification payload consisting of a passive satellite with laser reflecting mirrors for precise tracking of the orbit of the SLR.",
+   "orbit": "Sun-Synchronous Orbit",
+   "vehicle": "Epsilon S",
+   "vehicle_family": "Epsilon",
+   "provider": "Japan Aerospace Exploration Agency",
+   "provider_abbrev": "JAXA",
+   "site": {
+    "name": "Uchinoura Space Center, Japan",
+    "timezone": "Asia/Tokyo",
+    "country": "Japan"
+   },
+   "pad": {
+    "name": "Mu Center",
+    "latitude": 31.2509794,
+    "longitude": 131.0821319
+   },
+   "status": {
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go",
+    "description": "Current T-0 confirmed by official or reliable sources.",
+    "kind": "scheduled"
+   },
+   "net": "2027-02-01T03:30:00.000Z",
+   "precision": {
+    "kind": "minute",
+    "exact": true,
+    "dated": true,
+    "countdown": true,
+    "id": 1,
+    "name": "Minute"
+   },
+   "window": {
+    "start": "2027-02-01T03:30:00.000Z",
+    "end": "2027-02-01T08:00:00.000Z"
+   },
+   "last_updated": "2026-12-01T02:18:10.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/cb0c27fd-496c-4f74-aa04-9c0e5af33e3c/",
+    "info": [],
+    "webcast": []
+   },
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-31T00:00:00.000Z",
+    "previous_status": "To Be Determined",
+    "delta_minutes": 46290,
+    "detected_at": "2026-12-01T02:49:26.880Z"
+   }
   },
   {
    "id": "d1a3807e-f304-467c-a095-e08b86924347",
