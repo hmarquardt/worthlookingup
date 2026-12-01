@@ -1,6 +1,6 @@
 {
   "schema": "junkdrawer.overhead.comets-ephemeris/1",
-  "generated_at": "2026-12-01T06:40:15Z",
+  "generated_at": "2026-12-01T06:47:57Z",
   "frame": "geocentric astrometric ICRF/J2000 RA/Dec, degrees; r and delta in au",
   "step_hours": 48,
   "step_hours_note": "--step-hours 48 is the requested maximum; each comet carries the step actually used, chosen as the coarsest divisor of 24 h that keeps linear interpolation within 0.02 deg mid-way",
@@ -8,8 +8,8 @@
   "source": {
     "name": "NASA/JPL Horizons",
     "url": "https://ssd.jpl.nasa.gov/api/horizons.api",
-    "retrieved_at": "2026-12-01T06:40:26Z",
-    "retrieved_until": "2026-12-01T06:41:44Z",
+    "retrieved_at": "2026-12-01T06:48:01Z",
+    "retrieved_until": "2026-12-01T06:49:19Z",
     "query_template": "format=text&COMMAND='DES=<desig>;CAP'&MAKE_EPHEM='YES'&EPHEM_TYPE='OBSERVER'&CENTER='500@399'&START_TIME='<horizon_start>'&STOP_TIME='<horizon_end>'&STEP_SIZE='48 h'&QUANTITIES='1,19,20'&ANG_FORMAT='DEG'&TIME_DIGITS='MINUTES'&EXTRA_PREC='YES'&CSV_FORMAT='YES'&OBJ_DATA='NO'",
     "requests": 25,
     "frame": "geocentric astrometric ICRF/J2000 RA/Dec, degrees; r and delta in au",

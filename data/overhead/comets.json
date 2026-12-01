@@ -1,6 +1,6 @@
 {
   "schema": "junkdrawer.overhead.comets/1",
-  "generated_at": "2026-12-01T06:40:15Z",
+  "generated_at": "2026-12-01T06:47:57Z",
   "horizon": {
     "start": "2026-12-01T00:00:00Z",
     "end": "2027-05-30T00:00:00Z",
@@ -13,17 +13,17 @@
       "query": "fields=full_name,pdes,spkid,kind,e,a,q,i,om,w,tp,epoch,per,M1,K1,first_obs,last_obs,n_obs_used,equinox,orbit_id,soln_date,condition_code,rms,data_arc&sb-kind=c&sb-xfrag=1&sort=-last_obs&full-prec=true&limit=2000",
       "request_url": "https://ssd-api.jpl.nasa.gov/sbdb_query.api?fields=full_name%2Cpdes%2Cspkid%2Ckind%2Ce%2Ca%2Cq%2Ci%2Com%2Cw%2Ctp%2Cepoch%2Cper%2CM1%2CK1%2Cfirst_obs%2Clast_obs%2Cn_obs_used%2Cequinox%2Corbit_id%2Csoln_date%2Ccondition_code%2Crms%2Cdata_arc&sb-kind=c&sb-xfrag=1&sort=-last_obs&full-prec=true&limit=2000",
       "http_status": 200,
-      "retrieved_at": "2026-12-01T06:40:22Z",
+      "retrieved_at": "2026-12-01T06:47:57Z",
       "row_count": 2000,
-      "sha256": "97684a2caf8a30f3eabf5643b2b1276d3c766cf30beabeadeceed2feae7ba721",
+      "sha256": "28b3b78379f565d9d91227278b07257036c5f2abca6baa580d0c5b8b0d81a47d",
       "note": "values arrive as strings and are stored here as parsed numbers; a may be negative (hyperbolic) or very large (long-period); tp and epoch are TDB Julian dates; m1/k1 are not valid field names for this endpoint (HTTP 400), M1/K1 are"
     },
     "ephemeris": {
       "name": "NASA/JPL Horizons",
       "url": "https://ssd.jpl.nasa.gov/api/horizons.api",
       "parameters": "format=text&COMMAND='DES=<desig>;CAP'&MAKE_EPHEM='YES'&EPHEM_TYPE='OBSERVER'&CENTER='500@399'&START_TIME='<horizon_start>'&STOP_TIME='<horizon_end>'&STEP_SIZE='48 h'&QUANTITIES='1,19,20'&ANG_FORMAT='DEG'&TIME_DIGITS='MINUTES'&EXTRA_PREC='YES'&CSV_FORMAT='YES'&OBJ_DATA='NO'",
-      "retrieved_at": "2026-12-01T06:40:26Z",
-      "retrieved_until": "2026-12-01T06:41:44Z",
+      "retrieved_at": "2026-12-01T06:48:01Z",
+      "retrieved_until": "2026-12-01T06:49:19Z",
       "frame": "geocentric astrometric ICRF/J2000 RA/Dec, degrees; r and delta in au",
       "step_hours": 48,
       "step_hours_max": 48,
@@ -60,7 +60,7 @@
       "name": "COBS - Comet Observation Database",
       "url": "https://cobs.si/api/obs_list.api",
       "api_version": "1.5",
-      "retrieved_at": "2026-12-01T06:40:26Z",
+      "retrieved_at": "2026-12-01T06:48:01Z",
       "note": "visual and CCD magnitudes are reported separately and never merged",
       "requests": 48,
       "exclusions": [
@@ -77,42 +77,12 @@
     "closer_approach_improvement_pct": 20
   },
   "noteworthy": {
-    "new_objects": [
-      "C/2026 W1"
-    ],
-    "brightened": [
-      {
-        "id": "2P",
-        "delta_mag": -3.4,
-        "method": "CCD",
-        "from": {
-          "magnitude": 17.0,
-          "date": "2026-11-27T21:50:24Z"
-        },
-        "to": {
-          "magnitude": 13.6,
-          "date": "2026-11-30T20:38:23Z"
-        }
-      }
-    ],
-    "faded": [
-      {
-        "id": "10P",
-        "delta_mag": 0.8,
-        "method": "CCD",
-        "from": {
-          "magnitude": 12.6,
-          "date": "2026-11-28T14:15:44Z"
-        },
-        "to": {
-          "magnitude": 13.4,
-          "date": "2026-11-29T21:05:32Z"
-        }
-      }
-    ],
+    "new_objects": [],
+    "brightened": [],
+    "faded": [],
     "orbit_updates": [],
     "approaching_minimum_delta": [],
-    "basis": "compared this run with data/overhead/comets.json: candidate ids, SBDB element epochs, COBS last measured magnitudes and predicted minimum geocentric distances, using the published thresholds; that artifact was generated 2026-11-30T06:47:06Z"
+    "basis": "compared this run with data/overhead/comets.json: candidate ids, SBDB element epochs, COBS last measured magnitudes and predicted minimum geocentric distances, using the published thresholds; that artifact was generated 2026-12-01T06:40:15Z"
   },
   "comets": [
     {
@@ -3215,7 +3185,7 @@
     "comets.json carries no ephemeris samples on purpose: it is read on every page load, and the samples live in data/overhead/comet-ephemerides.json",
     "published precision: ephemeris samples carry ra/dec/r/delta to 6 decimals, geometry.min_delta_au to 4 and interpolation_max_deviation_deg to 5; every derived value is computed from the samples as published and the offline validator re-derives it from the artifact with an exact comparison (no rounding tolerance), so the published numbers can never drift from the published samples",
     "COBS API signature versions asserted: obs_list.api 1.5, comet_list.api 1.3",
-    "noteworthy comparison against the previous artifact: new_objects=1, brightened=1, faded=1, orbit_updates=0, approaching_minimum_delta=0 (empty lists are the expected steady-state result)",
+    "noteworthy comparison against the previous artifact: new_objects=0, brightened=0, faded=0, orbit_updates=0, approaching_minimum_delta=0 (empty lists are the expected steady-state result)",
     "ranking model measured on the published set: the two-body Kepler propagation differs from the Horizons geometry at each predicted peak by at most 2417.0 arcmin (median 1.07 arcmin) and the total-magnitude model evaluated on the propagated geometry differs by up to 2.05 mag; 9 of 24 comets peak more than 2 years after their element epoch, which is where that gap comes from. Published magnitudes always use the Horizons geometry, so this only affects which candidates were selected."
   ]
 }
