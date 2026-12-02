@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-02T01:52:07.693Z",
+ "generated_at": "2026-12-02T03:48:04.500Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-02T01:52:07.693Z",
-  "sha256": "cf285b4f006c59174df05f29b08a530f053a640f082a6340b8edbfc1908c64f9",
+  "retrieved_at": "2026-12-02T03:48:04.500Z",
+  "sha256": "2bab03954743961c7bb28c842b579e9a62295733d61607cc874e9391f79d8994",
   "pages": 1,
   "upstream_count": 74,
   "upstream_records": 74,
@@ -243,7 +243,7 @@
     "start": "2026-12-04T20:02:00.000Z",
     "end": "2026-12-04T23:02:00.000Z"
    },
-   "last_updated": "2026-12-01T23:27:18.000Z",
+   "last_updated": "2026-12-02T02:57:26.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/5591cfa3-6336-41ab-a37a-7c57aa28ab5f/",
     "info": [],
@@ -4716,57 +4716,6 @@
    "change": null
   },
   {
-   "id": "dff42a2e-f047-48d7-b260-3888d3a4fe33",
-   "slug": "spectrum-at-astra-and-others-spectrum-flight-3",
-   "name": "Spectrum | AT-Astra and Others (Spectrum Flight 3)",
-   "mission": "AT-Astra and Others (Spectrum Flight 3)",
-   "mission_type": "Technology",
-   "mission_description": "Third test flight of the Isar Spectrum launch vehicle. This launch will carry various satellites including R-Space’s AT-Astra/IOD-01, which will perform in-orbit demonstrations for ENPULSION, SUNBOOSTER GmbH, and Synopsis Planet.",
-   "orbit": "Sun-Synchronous Orbit",
-   "vehicle": "Spectrum",
-   "vehicle_family": null,
-   "provider": "Isar Aerospace",
-   "provider_abbrev": "ISAR",
-   "site": {
-    "name": "Andøya Spaceport",
-    "timezone": "Europe/Oslo",
-    "country": "Norway"
-   },
-   "pad": {
-    "name": "Orbital Launch Pad",
-    "latitude": 69.1084,
-    "longitude": 15.5895
-   },
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD",
-    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
-    "kind": "unconfirmed"
-   },
-   "net": "2026-12-31T00:00:00.000Z",
-   "precision": {
-    "kind": "quarter",
-    "exact": false,
-    "dated": false,
-    "countdown": false,
-    "quarter": 4,
-    "id": 11,
-    "name": "Quarter 4"
-   },
-   "window": {
-    "start": "2026-12-31T00:00:00.000Z",
-    "end": "2026-12-31T00:00:00.000Z"
-   },
-   "last_updated": "2026-11-22T12:57:59.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/dff42a2e-f047-48d7-b260-3888d3a4fe33/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
-  {
    "id": "e59ff9a4-f72f-4841-8546-3c94346ecdba",
    "slug": "sslv-aayulsat-1a-others",
    "name": "SSLV | AayulSAT-1A & others",
@@ -7079,6 +7028,63 @@
     "webcast": []
    },
    "change": null
+  },
+  {
+   "id": "dff42a2e-f047-48d7-b260-3888d3a4fe33",
+   "slug": "spectrum-at-astra-and-others-spectrum-flight-3",
+   "name": "Spectrum | AT-Astra and Others (Spectrum Flight 3)",
+   "mission": "AT-Astra and Others (Spectrum Flight 3)",
+   "mission_type": "Technology",
+   "mission_description": "Third test flight of the Isar Spectrum launch vehicle. This launch will carry various satellites including R-Space’s AT-Astra/IOD-01, which will perform in-orbit demonstrations for ENPULSION, SUNBOOSTER GmbH, and Synopsis Planet.",
+   "orbit": "Sun-Synchronous Orbit",
+   "vehicle": "Spectrum",
+   "vehicle_family": null,
+   "provider": "Isar Aerospace",
+   "provider_abbrev": "ISAR",
+   "site": {
+    "name": "Andøya Spaceport",
+    "timezone": "Europe/Oslo",
+    "country": "Norway"
+   },
+   "pad": {
+    "name": "Orbital Launch Pad",
+    "latitude": 69.1084,
+    "longitude": 15.5895
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-03-31T00:00:00.000Z",
+   "precision": {
+    "kind": "quarter",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "quarter": 1,
+    "id": 8,
+    "name": "Quarter 1"
+   },
+   "window": {
+    "start": "2027-03-31T00:00:00.000Z",
+    "end": "2027-03-31T00:00:00.000Z"
+   },
+   "last_updated": "2026-12-02T03:01:06.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/dff42a2e-f047-48d7-b260-3888d3a4fe33/",
+    "info": [],
+    "webcast": []
+   },
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-31T00:00:00.000Z",
+    "previous_status": "To Be Determined",
+    "delta_minutes": 129600,
+    "detected_at": "2026-12-02T03:48:04.500Z"
+   }
   },
   {
    "id": "eda0f3bb-3a5e-438f-bdba-9dab2a86c281",
