@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-01T23:41:01.427Z",
+ "generated_at": "2026-12-02T01:05:28.582Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,32 +18,32 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-01T23:41:01.427Z",
-  "sha256": "fad57eaa6f2e06f4b5041420d755f10078a77c0f91c9c9659b3854f8470ed4e1",
+  "retrieved_at": "2026-12-02T01:05:28.582Z",
+  "sha256": "fb0d49497196a1aca6e9f7c6fa227bdab054e69c53ac28f48d2906c85bba18e0",
   "pages": 1,
-  "upstream_count": 73,
-  "upstream_records": 73,
+  "upstream_count": 74,
+  "upstream_records": 74,
   "announced_total": 468,
   "duplicates_removed": 0
  },
  "stats": {
-  "count": 145,
+  "count": 146,
   "by_status": {
    "success": 1,
    "scheduled": 7,
-   "unconfirmed": 137
+   "unconfirmed": 138
   },
   "by_precision": {
    "minute": 8,
    "hour": 2,
    "year": 75,
    "quarter": 31,
-   "month": 25,
+   "month": 26,
    "day": 4
   },
   "with_published_time": 10,
   "with_published_date": 14,
-  "period_only": 131,
+  "period_only": 132,
   "sites": 20,
   "providers": 31,
   "nearest_net": "2026-12-01T01:49:00.000Z",
@@ -249,13 +249,7 @@
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "postponed",
-    "previous_net": "2026-12-03T20:16:00.000Z",
-    "previous_status": "Go for Launch",
-    "delta_minutes": 1426,
-    "detected_at": "2026-12-01T23:41:01.427Z"
-   }
+   "change": null
   },
   {
    "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
@@ -7333,6 +7327,56 @@
    "last_updated": "2026-09-30T06:31:06.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/d89815f1-7cc8-4dad-b3c4-5db80a9f4c01/",
+    "info": [],
+    "webcast": []
+   },
+   "change": null
+  },
+  {
+   "id": "71f2a458-f872-4f82-80d7-c07f9e0a1f97",
+   "slug": "falcon-9-block-5-sda-tranche-2-transport-layer-i",
+   "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer I",
+   "mission": "SDA Tranche 2 Transport Layer I",
+   "mission_type": "Government/Top Secret",
+   "mission_description": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
+   "orbit": "Polar Orbit",
+   "vehicle": "Falcon 9 Block 5",
+   "vehicle_family": "Falcon",
+   "provider": "SpaceX",
+   "provider_abbrev": "SpX",
+   "site": {
+    "name": "Cape Canaveral SFS, FL, USA",
+    "timezone": "America/New_York",
+    "country": "United States of America"
+   },
+   "pad": {
+    "name": "Unknown Pad",
+    "latitude": 28.458,
+    "longitude": -80.528
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-05-31T00:00:00.000Z",
+   "precision": {
+    "kind": "month",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "id": 7,
+    "name": "Month"
+   },
+   "window": {
+    "start": "2027-05-31T00:00:00.000Z",
+    "end": "2027-05-31T00:00:00.000Z"
+   },
+   "last_updated": "2026-02-24T17:09:53.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/71f2a458-f872-4f82-80d7-c07f9e0a1f97/",
     "info": [],
     "webcast": []
    },
