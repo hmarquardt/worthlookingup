@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-03T15:44:58.715Z",
+ "generated_at": "2026-12-03T17:43:47.649Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-03T15:44:58.715Z",
-  "sha256": "1ff0c38123efd49fa4ac8b5985413d555bca20e7c5bdf47b684e0965b282f28d",
+  "retrieved_at": "2026-12-03T17:43:47.649Z",
+  "sha256": "bee94f6abbdc3661527f03893290da41506d0459bee2096db0c74a5e63171443",
   "pages": 1,
   "upstream_count": 76,
   "upstream_records": 76,
@@ -30,8 +30,8 @@
   "count": 148,
   "by_status": {
    "success": 2,
-   "scheduled": 6,
-   "unconfirmed": 140
+   "scheduled": 7,
+   "unconfirmed": 139
   },
   "by_precision": {
    "minute": 10,
@@ -374,13 +374,13 @@
     "longitude": -120.611
    },
    "status": {
-    "id": 8,
-    "name": "To Be Confirmed",
-    "abbrev": "TBC",
-    "description": "Awaiting official confirmation - current date is known with some certainty.",
-    "kind": "unconfirmed"
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go",
+    "description": "Current T-0 confirmed by official or reliable sources.",
+    "kind": "scheduled"
    },
-   "net": "2026-12-10T13:50:00.000Z",
+   "net": "2026-12-10T14:01:00.000Z",
    "precision": {
     "kind": "minute",
     "exact": true,
@@ -390,16 +390,22 @@
     "name": "Minute"
    },
    "window": {
-    "start": "2026-12-10T13:50:00.000Z",
-    "end": "2026-12-10T15:53:00.000Z"
+    "start": "2026-12-10T14:01:00.000Z",
+    "end": "2026-12-10T15:21:00.000Z"
    },
-   "last_updated": "2026-12-02T19:56:43.000Z",
+   "last_updated": "2026-12-03T17:23:27.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-10T13:50:00.000Z",
+    "previous_status": "To Be Confirmed",
+    "delta_minutes": 11,
+    "detected_at": "2026-12-03T17:43:47.649Z"
+   }
   },
   {
    "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
