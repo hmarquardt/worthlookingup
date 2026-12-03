@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-03T11:43:59.344Z",
+ "generated_at": "2026-12-03T13:45:22.248Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,12 +18,12 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-03T11:43:59.344Z",
+  "retrieved_at": "2026-12-03T13:45:22.248Z",
   "sha256": "30cf546e0f0c2bf68ad3a521b72ebcb23f438602dffb11f1fc674e21d91e586b",
   "pages": 1,
   "upstream_count": 76,
   "upstream_records": 76,
-  "announced_total": 470,
+  "announced_total": 469,
   "duplicates_removed": 0
  },
  "stats": {
@@ -48,7 +48,7 @@
   "providers": 30,
   "nearest_net": "2026-12-02T11:56:00.000Z",
   "window_days": 180,
-  "announced_total": 470
+  "announced_total": 469
  },
  "launches": [
   {
