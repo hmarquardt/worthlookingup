@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-03T10:44:17.025Z",
+ "generated_at": "2026-12-03T11:43:59.344Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-03T10:44:17.025Z",
-  "sha256": "884e10550775f404d9d1d602693d8eb9373e8cebcd30c4cce60fc5b70235b6d0",
+  "retrieved_at": "2026-12-03T11:43:59.344Z",
+  "sha256": "30cf546e0f0c2bf68ad3a521b72ebcb23f438602dffb11f1fc674e21d91e586b",
   "pages": 1,
   "upstream_count": 76,
   "upstream_records": 76,
@@ -119,9 +119,9 @@
     "country": "Russia"
    },
    "pad": {
-    "name": "Unknown Pad",
-    "latitude": 62.925556,
-    "longitude": 40.577778
+    "name": "43/3 (43L)",
+    "latitude": 62.9273,
+    "longitude": 40.45
    },
    "status": {
     "id": 3,
@@ -143,7 +143,7 @@
     "start": "2026-12-03T04:00:00.000Z",
     "end": "2026-12-03T04:00:00.000Z"
    },
-   "last_updated": "2026-12-03T09:43:27.000Z",
+   "last_updated": "2026-12-03T11:15:32.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef/",
     "info": [],
