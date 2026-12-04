@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-04T15:39:16.695Z",
+ "generated_at": "2026-12-04T16:39:21.311Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-04T15:39:16.695Z",
-  "sha256": "a834a5ce651a1a68760d4ee1c99f772d2b97533c49037f41eb2861d9239d80c3",
+  "retrieved_at": "2026-12-04T16:39:21.311Z",
+  "sha256": "ddd6bd8a9cef99afae0ae79e6251584bcc59d57c0185ce926ddf9cb50f1a831c",
   "pages": 1,
   "upstream_count": 76,
   "upstream_records": 76,
@@ -94,19 +94,13 @@
     "start": "2026-12-04T12:55:00.000Z",
     "end": "2026-12-04T13:24:00.000Z"
    },
-   "last_updated": "2026-12-04T15:34:00.000Z",
+   "last_updated": "2026-12-04T16:17:44.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/8bf5f61e-a7e1-41e6-aede-7b87e4beebab/",
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "status",
-    "previous_status": "Launch in Flight",
-    "previous_net": "2026-12-04T12:55:00.000Z",
-    "delta_minutes": null,
-    "detected_at": "2026-12-04T15:39:16.695Z"
-   }
+   "change": null
   },
   {
    "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
