@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-04T02:41:28.666Z",
+ "generated_at": "2026-12-04T05:39:28.626Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,12 +18,12 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-04T02:41:28.666Z",
-  "sha256": "964e9bc174a7ffcee6bc5263bf2c4d3d9d4f0a1e910db95123dc0155f0de8ebd",
+  "retrieved_at": "2026-12-04T05:39:28.626Z",
+  "sha256": "30891a3b76b228a2abf73764fdbc8ef2b02ae5e5339809f2b667661966b3c837",
   "pages": 1,
   "upstream_count": 76,
   "upstream_records": 76,
-  "announced_total": 470,
+  "announced_total": 469,
   "duplicates_removed": 0
  },
  "stats": {
@@ -46,9 +46,9 @@
   "period_only": 133,
   "sites": 22,
   "providers": 29,
-  "nearest_net": "2026-12-03T04:00:00.000Z",
+  "nearest_net": "2026-12-03T03:30:00.000Z",
   "window_days": 180,
-  "announced_total": 470
+  "announced_total": 469
  },
  "launches": [
   {
@@ -69,9 +69,9 @@
     "country": "Russia"
    },
    "pad": {
-    "name": "43/3 (43L)",
-    "latitude": 62.9273,
-    "longitude": 40.45
+    "name": "Unknown Pad",
+    "latitude": 62.925556,
+    "longitude": 40.577778
    },
    "status": {
     "id": 3,
@@ -80,7 +80,7 @@
     "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
     "kind": "success"
    },
-   "net": "2026-12-03T04:00:00.000Z",
+   "net": "2026-12-03T03:30:00.000Z",
    "precision": {
     "kind": "hour",
     "exact": true,
@@ -90,16 +90,22 @@
     "name": "Hour"
    },
    "window": {
-    "start": "2026-12-03T04:00:00.000Z",
-    "end": "2026-12-03T04:00:00.000Z"
+    "start": "2026-12-03T03:30:00.000Z",
+    "end": "2026-12-03T03:30:00.000Z"
    },
-   "last_updated": "2026-12-04T02:16:24.000Z",
+   "last_updated": "2026-12-04T05:04:44.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "advanced",
+    "previous_net": "2026-12-03T04:00:00.000Z",
+    "previous_status": "Launch Successful",
+    "delta_minutes": -30,
+    "detected_at": "2026-12-04T05:39:28.626Z"
+   }
   },
   {
    "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
@@ -343,7 +349,7 @@
     "start": "2026-12-10T14:01:00.000Z",
     "end": "2026-12-10T15:21:00.000Z"
    },
-   "last_updated": "2026-12-03T17:23:27.000Z",
+   "last_updated": "2026-12-04T05:36:02.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/",
     "info": [],
