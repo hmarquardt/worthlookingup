@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-04T14:39:15.183Z",
+ "generated_at": "2026-12-04T15:39:16.695Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,91 +18,40 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-04T14:39:15.183Z",
-  "sha256": "2d9f279acba54437afceb6df6c6d6c62c663517e0b69515b1aa9c6e520f79222",
+  "retrieved_at": "2026-12-04T15:39:16.695Z",
+  "sha256": "a834a5ce651a1a68760d4ee1c99f772d2b97533c49037f41eb2861d9239d80c3",
   "pages": 1,
-  "upstream_count": 77,
-  "upstream_records": 77,
+  "upstream_count": 76,
+  "upstream_records": 76,
   "announced_total": 470,
   "duplicates_removed": 0
  },
  "stats": {
-  "count": 149,
+  "count": 148,
   "by_status": {
-   "success": 1,
    "unknown": 1,
    "scheduled": 8,
    "unconfirmed": 139
   },
   "by_precision": {
-   "hour": 3,
    "minute": 8,
    "second": 1,
+   "hour": 2,
    "year": 75,
    "quarter": 31,
    "month": 27,
    "day": 4
   },
-  "with_published_time": 12,
-  "with_published_date": 16,
+  "with_published_time": 11,
+  "with_published_date": 15,
   "period_only": 133,
-  "sites": 22,
+  "sites": 21,
   "providers": 29,
-  "nearest_net": "2026-12-03T03:30:00.000Z",
+  "nearest_net": "2026-12-04T12:55:00.000Z",
   "window_days": 180,
   "announced_total": 470
  },
  "launches": [
-  {
-   "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
-   "slug": "soyuz-21b-16-x-rassvet-3-3",
-   "name": "Soyuz 2.1b | 16 x Rassvet-3",
-   "mission": "16 x Rassvet-3",
-   "mission_type": "Communications",
-   "mission_description": "Note: Payload identities uncertain. Batch of 16 Rassvet-3 Low Earth Orbit communication satellites for the Russian Byuro-1440 (Bureau 1440) constellation for broadband high-speed internet access in Russia.",
-   "orbit": "Polar Orbit",
-   "vehicle": "Soyuz 2.1b",
-   "vehicle_family": "Soyuz",
-   "provider": "Russian Federal Space Agency (ROSCOSMOS)",
-   "provider_abbrev": "RFSA",
-   "site": {
-    "name": "Plesetsk Cosmodrome, Russian Federation",
-    "timezone": "Europe/Moscow",
-    "country": "Russia"
-   },
-   "pad": {
-    "name": "Unknown Pad",
-    "latitude": 62.925556,
-    "longitude": 40.577778
-   },
-   "status": {
-    "id": 3,
-    "name": "Launch Successful",
-    "abbrev": "Success",
-    "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
-    "kind": "success"
-   },
-   "net": "2026-12-03T03:30:00.000Z",
-   "precision": {
-    "kind": "hour",
-    "exact": true,
-    "dated": true,
-    "countdown": true,
-    "id": 2,
-    "name": "Hour"
-   },
-   "window": {
-    "start": "2026-12-03T03:30:00.000Z",
-    "end": "2026-12-03T03:30:00.000Z"
-   },
-   "last_updated": "2026-12-04T05:04:44.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
   {
    "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
    "slug": "falcon-9-block-5-chorus",
@@ -126,10 +75,10 @@
     "longitude": -80.57735736
    },
    "status": {
-    "id": 6,
-    "name": "Launch in Flight",
-    "abbrev": "In Flight",
-    "description": "The launch vehicle has lifted off from the launchpad.",
+    "id": 9,
+    "name": "Payload Deployed",
+    "abbrev": "Deployed",
+    "description": "Deployment of the payload(s) has been confirmed.",
     "kind": "unknown"
    },
    "net": "2026-12-04T12:55:00.000Z",
@@ -145,13 +94,19 @@
     "start": "2026-12-04T12:55:00.000Z",
     "end": "2026-12-04T13:24:00.000Z"
    },
-   "last_updated": "2026-12-04T13:36:13.000Z",
+   "last_updated": "2026-12-04T15:34:00.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/8bf5f61e-a7e1-41e6-aede-7b87e4beebab/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "status",
+    "previous_status": "Launch in Flight",
+    "previous_net": "2026-12-04T12:55:00.000Z",
+    "delta_minutes": null,
+    "detected_at": "2026-12-04T15:39:16.695Z"
+   }
   },
   {
    "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
@@ -195,7 +150,7 @@
     "start": "2026-12-04T20:02:00.000Z",
     "end": "2026-12-04T23:02:00.000Z"
    },
-   "last_updated": "2026-12-04T12:32:39.000Z",
+   "last_updated": "2026-12-04T14:48:31.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/5591cfa3-6336-41ab-a37a-7c57aa28ab5f/",
     "info": [],
