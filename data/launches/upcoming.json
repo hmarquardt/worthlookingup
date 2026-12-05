@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-05T22:38:59.081Z",
+ "generated_at": "2026-12-05T23:39:04.600Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-05T22:38:59.081Z",
-  "sha256": "6af8db55c2493e3a2568ce0fa9c8f120a0e476984430483bbbd05ffeb2b8e6fc",
+  "retrieved_at": "2026-12-05T23:39:04.600Z",
+  "sha256": "822581d1906ab01f3cae1f47276302e7c5149e0bdf7f91bd965f3dd0fc92b0b0",
   "pages": 1,
   "upstream_count": 76,
   "upstream_records": 76,
@@ -29,8 +29,7 @@
  "stats": {
   "count": 148,
   "by_status": {
-   "success": 1,
-   "unknown": 1,
+   "success": 2,
    "scheduled": 7,
    "unconfirmed": 139
   },
@@ -125,11 +124,11 @@
     "longitude": -120.611
    },
    "status": {
-    "id": 6,
-    "name": "Launch in Flight",
-    "abbrev": "In Flight",
-    "description": "The launch vehicle has lifted off from the launchpad.",
-    "kind": "unknown"
+    "id": 3,
+    "name": "Launch Successful",
+    "abbrev": "Success",
+    "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
+    "kind": "success"
    },
    "net": "2026-12-05T21:00:00.000Z",
    "precision": {
@@ -144,13 +143,19 @@
     "start": "2026-12-05T19:48:00.000Z",
     "end": "2026-12-05T23:48:00.000Z"
    },
-   "last_updated": "2026-12-05T22:00:29.000Z",
+   "last_updated": "2026-12-05T22:57:29.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/5591cfa3-6336-41ab-a37a-7c57aa28ab5f/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "status",
+    "previous_status": "Launch in Flight",
+    "previous_net": "2026-12-05T21:00:00.000Z",
+    "delta_minutes": null,
+    "detected_at": "2026-12-05T23:39:04.600Z"
+   }
   },
   {
    "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
