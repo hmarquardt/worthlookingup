@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-05T15:39:03.551Z",
+ "generated_at": "2026-12-05T16:39:35.324Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-05T15:39:03.551Z",
-  "sha256": "6e1a03dbb46b81746a0c6270835e95a17fd60a3dc959d05d5503ad0cf4ae1d07",
+  "retrieved_at": "2026-12-05T16:39:35.324Z",
+  "sha256": "336fe58cd103b15aeb3e4f1bb5273bd5e6ffb256e1a0dd3bcc892f58fdf0abc4",
   "pages": 1,
   "upstream_count": 76,
   "upstream_records": 76,
@@ -143,7 +143,7 @@
     "start": "2026-12-05T19:48:00.000Z",
     "end": "2026-12-05T22:48:00.000Z"
    },
-   "last_updated": "2026-12-04T18:40:35.000Z",
+   "last_updated": "2026-12-05T16:35:28.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/5591cfa3-6336-41ab-a37a-7c57aa28ab5f/",
     "info": [],
