@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-06T00:51:47.621Z",
+ "generated_at": "2026-12-06T01:41:28.728Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,89 +18,39 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-06T00:51:47.621Z",
-  "sha256": "ebda3274be463ab3aca27898cad12bd7409a63b3ab88cf08a9ad46bb8f53e425",
+  "retrieved_at": "2026-12-06T01:41:28.728Z",
+  "sha256": "f4ff6581366696240341905ae01c268f5bd4cda4fe01d03419387b4aa777b2cd",
   "pages": 1,
-  "upstream_count": 76,
-  "upstream_records": 76,
+  "upstream_count": 75,
+  "upstream_records": 75,
   "announced_total": 469,
   "duplicates_removed": 0
  },
  "stats": {
-  "count": 148,
+  "count": 147,
   "by_status": {
-   "success": 2,
+   "success": 1,
    "scheduled": 7,
    "unconfirmed": 139
   },
   "by_precision": {
-   "minute": 9,
+   "minute": 8,
    "hour": 2,
    "year": 75,
    "quarter": 31,
    "month": 27,
    "day": 4
   },
-  "with_published_time": 11,
-  "with_published_date": 15,
+  "with_published_time": 10,
+  "with_published_date": 14,
   "period_only": 133,
   "sites": 21,
   "providers": 29,
-  "nearest_net": "2026-12-04T12:55:00.000Z",
+  "nearest_net": "2026-12-05T21:00:00.000Z",
   "window_days": 180,
   "announced_total": 469
  },
  "launches": [
-  {
-   "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
-   "slug": "falcon-9-block-5-chorus",
-   "name": "Falcon 9 Block 5 | CHORUS",
-   "mission": "CHORUS",
-   "mission_type": "Earth Science",
-   "mission_description": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and unique imagery and data sources and provide a new level of near real-time insight and innovative Ear…",
-   "orbit": "Low Earth Orbit",
-   "vehicle": "Falcon 9 Block 5",
-   "vehicle_family": "Falcon",
-   "provider": "SpaceX",
-   "provider_abbrev": "SpX",
-   "site": {
-    "name": "Cape Canaveral SFS, FL, USA",
-    "timezone": "America/New_York",
-    "country": "United States of America"
-   },
-   "pad": {
-    "name": "Space Launch Complex 40",
-    "latitude": 28.56194122,
-    "longitude": -80.57735736
-   },
-   "status": {
-    "id": 3,
-    "name": "Launch Successful",
-    "abbrev": "Success",
-    "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
-    "kind": "success"
-   },
-   "net": "2026-12-04T12:55:00.000Z",
-   "precision": {
-    "kind": "minute",
-    "exact": true,
-    "dated": true,
-    "countdown": true,
-    "id": 1,
-    "name": "Minute"
-   },
-   "window": {
-    "start": "2026-12-04T12:55:00.000Z",
-    "end": "2026-12-04T13:24:00.000Z"
-   },
-   "last_updated": "2026-12-05T02:48:27.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/8bf5f61e-a7e1-41e6-aede-7b87e4beebab/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
   {
    "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
    "slug": "falcon-9-block-5-nrol-132",
