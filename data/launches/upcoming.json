@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-07T08:40:51.429Z",
+ "generated_at": "2026-12-07T09:40:01.057Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,89 +18,38 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-07T08:40:51.429Z",
-  "sha256": "7f3b1b26fd542515f21877609595a2c007d0ae82396e0984d94cc3641084a3e2",
+  "retrieved_at": "2026-12-07T09:40:01.057Z",
+  "sha256": "530a354896613bdae9ac84f76e653f18888bb3d176c57093d9b394c3bfdc6c8a",
   "pages": 1,
-  "upstream_count": 76,
-  "upstream_records": 76,
+  "upstream_count": 75,
+  "upstream_records": 75,
   "announced_total": 470,
   "duplicates_removed": 0
  },
  "stats": {
-  "count": 149,
+  "count": 148,
   "by_status": {
-   "success": 1,
    "scheduled": 8,
    "unconfirmed": 140
   },
   "by_precision": {
-   "minute": 8,
+   "minute": 7,
    "hour": 3,
    "year": 75,
    "quarter": 32,
    "month": 28,
    "day": 3
   },
-  "with_published_time": 11,
-  "with_published_date": 14,
+  "with_published_time": 10,
+  "with_published_date": 13,
   "period_only": 135,
   "sites": 22,
   "providers": 29,
-  "nearest_net": "2026-12-05T21:00:00.000Z",
+  "nearest_net": "2026-12-07T15:50:00.000Z",
   "window_days": 180,
   "announced_total": 470
  },
  "launches": [
-  {
-   "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
-   "slug": "falcon-9-block-5-nrol-132",
-   "name": "Falcon 9 Block 5 | NROL-132",
-   "mission": "NROL-132",
-   "mission_type": "Government/Top Secret",
-   "mission_description": "Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
-   "orbit": "Low Earth Orbit",
-   "vehicle": "Falcon 9 Block 5",
-   "vehicle_family": "Falcon",
-   "provider": "SpaceX",
-   "provider_abbrev": "SpX",
-   "site": {
-    "name": "Vandenberg SFB, CA, USA",
-    "timezone": "America/Los_Angeles",
-    "country": "United States of America"
-   },
-   "pad": {
-    "name": "Space Launch Complex 4E",
-    "latitude": 34.632,
-    "longitude": -120.611
-   },
-   "status": {
-    "id": 3,
-    "name": "Launch Successful",
-    "abbrev": "Success",
-    "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
-    "kind": "success"
-   },
-   "net": "2026-12-05T21:00:00.000Z",
-   "precision": {
-    "kind": "minute",
-    "exact": true,
-    "dated": true,
-    "countdown": true,
-    "id": 1,
-    "name": "Minute"
-   },
-   "window": {
-    "start": "2026-12-05T19:48:00.000Z",
-    "end": "2026-12-05T23:48:00.000Z"
-   },
-   "last_updated": "2026-12-06T00:39:20.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/5591cfa3-6336-41ab-a37a-7c57aa28ab5f/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
   {
    "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
    "slug": "falcon-9-block-5-oneweb-21",
