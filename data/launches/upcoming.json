@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-07T15:39:05.258Z",
+ "generated_at": "2026-12-07T16:39:40.322Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-07T15:39:05.258Z",
-  "sha256": "3bc14752bf685cd219b35a35449cbc72a5ae11815a0e6f49bbbc4c6d0c6f3d71",
+  "retrieved_at": "2026-12-07T16:39:40.322Z",
+  "sha256": "1ddddbc18258c0abf44ae5209ccab5f881c5d27b70f1fe2a3e3d0826a72b85dd",
   "pages": 1,
   "upstream_count": 75,
   "upstream_records": 75,
@@ -29,7 +29,8 @@
  "stats": {
   "count": 148,
   "by_status": {
-   "scheduled": 9,
+   "unknown": 1,
+   "scheduled": 8,
    "unconfirmed": 139
   },
   "by_precision": {
@@ -73,11 +74,11 @@
     "longitude": -120.611
    },
    "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go",
-    "description": "Current T-0 confirmed by official or reliable sources.",
-    "kind": "scheduled"
+    "id": 6,
+    "name": "Launch in Flight",
+    "abbrev": "In Flight",
+    "description": "The launch vehicle has lifted off from the launchpad.",
+    "kind": "unknown"
    },
    "net": "2026-12-07T15:50:00.000Z",
    "precision": {
@@ -92,13 +93,19 @@
     "start": "2026-12-07T15:50:00.000Z",
     "end": "2026-12-07T15:50:00.000Z"
    },
-   "last_updated": "2026-12-07T15:37:13.000Z",
+   "last_updated": "2026-12-07T16:03:14.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "status",
+    "previous_status": "Go for Launch",
+    "previous_net": "2026-12-07T15:50:00.000Z",
+    "delta_minutes": null,
+    "detected_at": "2026-12-07T16:39:40.322Z"
+   }
   },
   {
    "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
