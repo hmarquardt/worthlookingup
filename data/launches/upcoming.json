@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-07T03:41:41.214Z",
+ "generated_at": "2026-12-07T06:55:21.090Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,11 +18,11 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-07T03:41:41.214Z",
-  "sha256": "f59e6e4c40e5462ea0029bfee8b5cc98c166d3c1ffb630bc9278563953e5ec83",
+  "retrieved_at": "2026-12-07T06:55:21.090Z",
+  "sha256": "d8bbc347e33f7a3fac289b8a2bb92b3cc429de340ba70071c6bf039f767904fa",
   "pages": 1,
-  "upstream_count": 76,
-  "upstream_records": 76,
+  "upstream_count": 75,
+  "upstream_records": 75,
   "announced_total": 469,
   "duplicates_removed": 0
  },
@@ -38,12 +38,12 @@
    "hour": 2,
    "year": 75,
    "quarter": 32,
-   "month": 27,
-   "day": 4
+   "month": 28,
+   "day": 3
   },
   "with_published_time": 10,
-  "with_published_date": 14,
-  "period_only": 134,
+  "with_published_date": 13,
+  "period_only": 135,
   "sites": 21,
   "providers": 29,
   "nearest_net": "2026-12-05T21:00:00.000Z",
@@ -5316,56 +5316,6 @@
    "change": null
   },
   {
-   "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
-   "slug": "falcon-heavy-griffin-mission-one",
-   "name": "Falcon Heavy | Griffin Mission One",
-   "mission": "Griffin Mission One",
-   "mission_type": "Lunar Exploration",
-   "mission_description": "Demonstration flight of the Astrobotic Griffin lander and its engines, initially contracted for the NASA VIPER (Volatiles Investigating Polar Exploration Rover) mission. The vacated payload spot will now host the FLIP (FLEX Lunar Innovation Platform) lunar rover from Astrolab.",
-   "orbit": "Lunar Orbit",
-   "vehicle": "Falcon Heavy",
-   "vehicle_family": "Falcon",
-   "provider": "SpaceX",
-   "provider_abbrev": "SpX",
-   "site": {
-    "name": "Kennedy Space Center, FL, USA",
-    "timezone": "America/New_York",
-    "country": "United States of America"
-   },
-   "pad": {
-    "name": "Launch Complex 39A",
-    "latitude": 28.60822681,
-    "longitude": -80.60428186
-   },
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD",
-    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
-    "kind": "unconfirmed"
-   },
-   "net": "2027-01-06T00:00:00.000Z",
-   "precision": {
-    "kind": "day",
-    "exact": false,
-    "dated": true,
-    "countdown": false,
-    "id": 5,
-    "name": "Day"
-   },
-   "window": {
-    "start": "2027-01-06T00:00:00.000Z",
-    "end": "2027-01-06T00:00:00.000Z"
-   },
-   "last_updated": "2026-11-09T18:22:21.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/d3bd7fb2-fac6-49fc-ae52-cee07d2fde67/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
-  {
    "id": "21561fba-dc41-41b3-9d18-e13339fc3396",
    "slug": "h3-30-igs-optical-diversification-1",
    "name": "H3-30 | IGS Optical Diversification 1",
@@ -5815,6 +5765,62 @@
     "webcast": []
    },
    "change": null
+  },
+  {
+   "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
+   "slug": "falcon-heavy-griffin-mission-one",
+   "name": "Falcon Heavy | Griffin Mission One",
+   "mission": "Griffin Mission One",
+   "mission_type": "Lunar Exploration",
+   "mission_description": "Demonstration flight of the Astrobotic Griffin lander and its engines, initially contracted for the NASA VIPER (Volatiles Investigating Polar Exploration Rover) mission. The vacated payload spot will now host the FLIP (FLEX Lunar Innovation Platform) lunar rover from Astrolab.",
+   "orbit": "Lunar Orbit",
+   "vehicle": "Falcon Heavy",
+   "vehicle_family": "Falcon",
+   "provider": "SpaceX",
+   "provider_abbrev": "SpX",
+   "site": {
+    "name": "Kennedy Space Center, FL, USA",
+    "timezone": "America/New_York",
+    "country": "United States of America"
+   },
+   "pad": {
+    "name": "Launch Complex 39A",
+    "latitude": 28.60822681,
+    "longitude": -80.60428186
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-01-31T00:00:00.000Z",
+   "precision": {
+    "kind": "month",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "id": 7,
+    "name": "Month"
+   },
+   "window": {
+    "start": "2027-01-31T00:00:00.000Z",
+    "end": "2027-01-31T00:00:00.000Z"
+   },
+   "last_updated": "2026-12-07T06:01:51.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/d3bd7fb2-fac6-49fc-ae52-cee07d2fde67/",
+    "info": [],
+    "webcast": []
+   },
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2027-01-06T00:00:00.000Z",
+    "previous_status": "To Be Determined",
+    "delta_minutes": 36000,
+    "detected_at": "2026-12-07T06:55:21.090Z"
+   }
   },
   {
    "id": "de3d5d91-f115-4a86-b923-203a91a08735",
