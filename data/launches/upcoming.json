@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-07T07:40:37.968Z",
+ "generated_at": "2026-12-07T08:40:51.429Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,37 +18,37 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-07T07:40:37.968Z",
-  "sha256": "d8bbc347e33f7a3fac289b8a2bb92b3cc429de340ba70071c6bf039f767904fa",
+  "retrieved_at": "2026-12-07T08:40:51.429Z",
+  "sha256": "7f3b1b26fd542515f21877609595a2c007d0ae82396e0984d94cc3641084a3e2",
   "pages": 1,
-  "upstream_count": 75,
-  "upstream_records": 75,
-  "announced_total": 469,
+  "upstream_count": 76,
+  "upstream_records": 76,
+  "announced_total": 470,
   "duplicates_removed": 0
  },
  "stats": {
-  "count": 148,
+  "count": 149,
   "by_status": {
    "success": 1,
-   "scheduled": 7,
+   "scheduled": 8,
    "unconfirmed": 140
   },
   "by_precision": {
    "minute": 8,
-   "hour": 2,
+   "hour": 3,
    "year": 75,
    "quarter": 32,
    "month": 28,
    "day": 3
   },
-  "with_published_time": 10,
-  "with_published_date": 13,
+  "with_published_time": 11,
+  "with_published_date": 14,
   "period_only": 135,
-  "sites": 21,
+  "sites": 22,
   "providers": 29,
   "nearest_net": "2026-12-05T21:00:00.000Z",
   "window_days": 180,
-  "announced_total": 469
+  "announced_total": 470
  },
  "launches": [
   {
@@ -143,7 +143,7 @@
     "start": "2026-12-07T15:50:00.000Z",
     "end": "2026-12-07T15:50:00.000Z"
    },
-   "last_updated": "2026-12-04T20:17:36.000Z",
+   "last_updated": "2026-12-07T08:05:43.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/",
     "info": [],
@@ -296,6 +296,56 @@
    "last_updated": "2026-12-04T05:36:02.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/",
+    "info": [],
+    "webcast": []
+   },
+   "change": null
+  },
+  {
+   "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
+   "slug": "long-march-4b-unknown-payload-2",
+   "name": "Long March 4B | Unknown Payload",
+   "mission": "Unknown Payload",
+   "mission_type": "Unknown",
+   "mission_description": "Details TBD.",
+   "orbit": "Unknown",
+   "vehicle": "Long March 4B",
+   "vehicle_family": "Long March",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "provider_abbrev": "CASC",
+   "site": {
+    "name": "Taiyuan Satellite Launch Center, People's Republic of China",
+    "timezone": "Asia/Shanghai",
+    "country": "China"
+   },
+   "pad": {
+    "name": "Launch Complex 9",
+    "latitude": 38.863128,
+    "longitude": 111.589567
+   },
+   "status": {
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go",
+    "description": "Current T-0 confirmed by official or reliable sources.",
+    "kind": "scheduled"
+   },
+   "net": "2026-12-11T03:10:00.000Z",
+   "precision": {
+    "kind": "hour",
+    "exact": true,
+    "dated": true,
+    "countdown": true,
+    "id": 2,
+    "name": "Hour"
+   },
+   "window": {
+    "start": "2026-12-11T03:03:00.000Z",
+    "end": "2026-12-11T03:31:00.000Z"
+   },
+   "last_updated": "2026-12-07T07:52:44.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/4fa7ff46-0475-41a1-ab4b-3eeea7386f54/",
     "info": [],
     "webcast": []
    },
