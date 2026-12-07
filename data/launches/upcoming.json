@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-07T12:42:19.293Z",
+ "generated_at": "2026-12-07T13:39:16.160Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-07T12:42:19.293Z",
-  "sha256": "530a354896613bdae9ac84f76e653f18888bb3d176c57093d9b394c3bfdc6c8a",
+  "retrieved_at": "2026-12-07T13:39:16.160Z",
+  "sha256": "b96c78cd11f0c99624d0fda3e27fab6e0b7558621817115e3194c3198ab63c3a",
   "pages": 1,
   "upstream_count": 75,
   "upstream_records": 75,
@@ -29,8 +29,8 @@
  "stats": {
   "count": 148,
   "by_status": {
-   "scheduled": 8,
-   "unconfirmed": 140
+   "scheduled": 9,
+   "unconfirmed": 139
   },
   "by_precision": {
    "minute": 7,
@@ -145,56 +145,6 @@
    "last_updated": "2026-12-04T13:18:30.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/269aaac7-1875-4fd8-88df-dadfdea16c50/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
-  {
-   "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
-   "slug": "long-march-12-satnet-leo-group-tbd",
-   "name": "Long March 12 | SatNet LEO Group TBD?",
-   "mission": "SatNet LEO Group TBD?",
-   "mission_type": "Communications",
-   "mission_description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group. The constellation will eventually consists of 13000 satellites.",
-   "orbit": "Low Earth Orbit",
-   "vehicle": "Long March 12",
-   "vehicle_family": "Long March",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "provider_abbrev": "CASC",
-   "site": {
-    "name": "Wenchang Space Launch Site, People's Republic of China",
-    "timezone": "Asia/Shanghai",
-    "country": "China"
-   },
-   "pad": {
-    "name": "Commercial LC-2",
-    "latitude": 19.59755,
-    "longitude": 110.936481
-   },
-   "status": {
-    "id": 8,
-    "name": "To Be Confirmed",
-    "abbrev": "TBC",
-    "description": "Awaiting official confirmation - current date is known with some certainty.",
-    "kind": "unconfirmed"
-   },
-   "net": "2026-12-10T07:00:00.000Z",
-   "precision": {
-    "kind": "hour",
-    "exact": true,
-    "dated": true,
-    "countdown": true,
-    "id": 2,
-    "name": "Hour"
-   },
-   "window": {
-    "start": "2026-12-10T07:00:00.000Z",
-    "end": "2026-12-10T10:00:00.000Z"
-   },
-   "last_updated": "2026-11-20T00:22:19.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/5ce59e3a-c343-430f-ae4e-e608ba536754/",
     "info": [],
     "webcast": []
    },
@@ -349,6 +299,62 @@
     "webcast": []
    },
    "change": null
+  },
+  {
+   "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
+   "slug": "long-march-12-satnet-leo-group-tbd",
+   "name": "Long March 12 | SatNet LEO Group TBD?",
+   "mission": "SatNet LEO Group TBD?",
+   "mission_type": "Communications",
+   "mission_description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group. The constellation will eventually consists of 13000 satellites.",
+   "orbit": "Low Earth Orbit",
+   "vehicle": "Long March 12",
+   "vehicle_family": "Long March",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "provider_abbrev": "CASC",
+   "site": {
+    "name": "Wenchang Space Launch Site, People's Republic of China",
+    "timezone": "Asia/Shanghai",
+    "country": "China"
+   },
+   "pad": {
+    "name": "Commercial LC-2",
+    "latitude": 19.59755,
+    "longitude": 110.936481
+   },
+   "status": {
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go",
+    "description": "Current T-0 confirmed by official or reliable sources.",
+    "kind": "scheduled"
+   },
+   "net": "2026-12-14T07:25:00.000Z",
+   "precision": {
+    "kind": "hour",
+    "exact": true,
+    "dated": true,
+    "countdown": true,
+    "id": 2,
+    "name": "Hour"
+   },
+   "window": {
+    "start": "2026-12-14T07:18:00.000Z",
+    "end": "2026-12-14T07:48:00.000Z"
+   },
+   "last_updated": "2026-12-07T13:29:34.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/5ce59e3a-c343-430f-ae4e-e608ba536754/",
+    "info": [],
+    "webcast": []
+   },
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-10T07:00:00.000Z",
+    "previous_status": "To Be Confirmed",
+    "delta_minutes": 5785,
+    "detected_at": "2026-12-07T13:39:16.160Z"
+   }
   },
   {
    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
