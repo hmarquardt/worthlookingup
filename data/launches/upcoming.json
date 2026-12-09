@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-09T17:40:13.389Z",
+ "generated_at": "2026-12-09T18:39:40.378Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-09T17:40:13.389Z",
-  "sha256": "53b7ae23f8d9795b231e373ec9057c571105ef97d0b92a3a21d3462dbc18eab0",
+  "retrieved_at": "2026-12-09T18:39:40.378Z",
+  "sha256": "3c2c5336df89646d5b72dcfbcd11c4807eb45923cc115f2608cae205e98faa62",
   "pages": 1,
   "upstream_count": 79,
   "upstream_records": 79,
@@ -35,14 +35,14 @@
   "by_precision": {
    "hour": 7,
    "minute": 9,
+   "day": 4,
    "year": 74,
    "quarter": 32,
-   "month": 27,
-   "day": 3
+   "month": 26
   },
   "with_published_time": 16,
-  "with_published_date": 19,
-  "period_only": 133,
+  "with_published_date": 20,
+  "period_only": 132,
   "sites": 22,
   "providers": 30,
   "nearest_net": "2026-12-09T23:25:00.000Z",
@@ -699,6 +699,62 @@
     "webcast": []
    },
    "change": null
+  },
+  {
+   "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+   "slug": "vega-c-iride-1",
+   "name": "Vega-C | IRIDE 1",
+   "mission": "IRIDE 1",
+   "mission_type": "Earth Science",
+   "mission_description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six satellites onboard.",
+   "orbit": "Sun-Synchronous Orbit",
+   "vehicle": "Vega-C",
+   "vehicle_family": "Vega",
+   "provider": "Avio S.p.A",
+   "provider_abbrev": "Avio",
+   "site": {
+    "name": "Guiana Space Centre, French Guiana",
+    "timezone": "America/Cayenne",
+    "country": "French Guiana"
+   },
+   "pad": {
+    "name": "Ariane Launch Area 1 (ELV)",
+    "latitude": 5.236,
+    "longitude": -52.775
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2026-12-23T00:00:00.000Z",
+   "precision": {
+    "kind": "day",
+    "exact": false,
+    "dated": true,
+    "countdown": false,
+    "id": 5,
+    "name": "Day"
+   },
+   "window": {
+    "start": "2026-12-23T00:00:00.000Z",
+    "end": "2026-12-23T00:00:00.000Z"
+   },
+   "last_updated": "2026-12-09T18:14:00.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
+    "info": [],
+    "webcast": []
+   },
+   "change": {
+    "kind": "advanced",
+    "previous_net": "2026-12-31T00:00:00.000Z",
+    "previous_status": "To Be Determined",
+    "delta_minutes": -11520,
+    "detected_at": "2026-12-09T18:39:40.378Z"
+   }
   },
   {
    "id": "0196fba7-dd6c-4ba0-bf71-e1460930ffde",
@@ -3052,56 +3108,6 @@
    "last_updated": "2025-12-01T16:44:21.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/8d2a11e2-51e3-4841-a616-d41589373025/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
-  {
-   "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-   "slug": "vega-c-iride-1",
-   "name": "Vega-C | IRIDE 1",
-   "mission": "IRIDE 1",
-   "mission_type": "Earth Science",
-   "mission_description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six satellites onboard.",
-   "orbit": "Sun-Synchronous Orbit",
-   "vehicle": "Vega-C",
-   "vehicle_family": "Vega",
-   "provider": "Avio S.p.A",
-   "provider_abbrev": "Avio",
-   "site": {
-    "name": "Guiana Space Centre, French Guiana",
-    "timezone": "America/Cayenne",
-    "country": "French Guiana"
-   },
-   "pad": {
-    "name": "Ariane Launch Area 1 (ELV)",
-    "latitude": 5.236,
-    "longitude": -52.775
-   },
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD",
-    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
-    "kind": "unconfirmed"
-   },
-   "net": "2026-12-31T00:00:00.000Z",
-   "precision": {
-    "kind": "month",
-    "exact": false,
-    "dated": false,
-    "countdown": false,
-    "id": 7,
-    "name": "Month"
-   },
-   "window": {
-    "start": "2026-12-31T00:00:00.000Z",
-    "end": "2026-12-31T00:00:00.000Z"
-   },
-   "last_updated": "2026-11-16T12:45:29.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
     "info": [],
     "webcast": []
    },
