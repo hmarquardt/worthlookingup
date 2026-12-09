@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-08T22:39:06.425Z",
+ "generated_at": "2026-12-09T00:50:44.443Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,12 +18,12 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-08T22:39:06.425Z",
-  "sha256": "45a279cba699d45b3250283a9707e4f11da830e175daf7092d683015e51d3fa2",
+  "retrieved_at": "2026-12-09T00:50:44.443Z",
+  "sha256": "d2f587a8130c7296575491b3313ba57c7df7f5f0519e38e61b525e64e3c2328e",
   "pages": 1,
   "upstream_count": 78,
   "upstream_records": 78,
-  "announced_total": 473,
+  "announced_total": 474,
   "duplicates_removed": 0
  },
  "stats": {
@@ -48,7 +48,7 @@
   "providers": 29,
   "nearest_net": "2026-12-07T15:50:00.000Z",
   "window_days": 180,
-  "announced_total": 473
+  "announced_total": 474
  },
  "launches": [
   {
@@ -180,7 +180,7 @@
     "description": "Current T-0 confirmed by official or reliable sources.",
     "kind": "scheduled"
    },
-   "net": "2026-12-10T14:01:00.000Z",
+   "net": "2026-12-10T14:00:00.000Z",
    "precision": {
     "kind": "minute",
     "exact": true,
@@ -190,16 +190,22 @@
     "name": "Minute"
    },
    "window": {
-    "start": "2026-12-10T14:01:00.000Z",
-    "end": "2026-12-10T15:21:00.000Z"
+    "start": "2026-12-10T14:00:00.000Z",
+    "end": "2026-12-10T15:20:00.000Z"
    },
-   "last_updated": "2026-12-08T19:29:38.000Z",
+   "last_updated": "2026-12-08T23:57:29.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "advanced",
+    "previous_net": "2026-12-10T14:01:00.000Z",
+    "previous_status": "Go for Launch",
+    "delta_minutes": -1,
+    "detected_at": "2026-12-09T00:50:44.443Z"
+   }
   },
   {
    "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
