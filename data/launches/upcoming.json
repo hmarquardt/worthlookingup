@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-09T03:45:15.984Z",
+ "generated_at": "2026-12-09T04:44:08.688Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,89 +18,38 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-09T03:45:15.984Z",
-  "sha256": "d2f587a8130c7296575491b3313ba57c7df7f5f0519e38e61b525e64e3c2328e",
+  "retrieved_at": "2026-12-09T04:44:08.688Z",
+  "sha256": "dab88ab2e3ad36025f43c8e975abae6e114024000223ea5550b51f9fbe53128d",
   "pages": 1,
-  "upstream_count": 78,
-  "upstream_records": 78,
+  "upstream_count": 77,
+  "upstream_records": 77,
   "announced_total": 474,
   "duplicates_removed": 0
  },
  "stats": {
-  "count": 151,
+  "count": 150,
   "by_status": {
-   "success": 1,
    "scheduled": 11,
    "unconfirmed": 139
   },
   "by_precision": {
-   "minute": 10,
    "hour": 4,
+   "minute": 9,
    "year": 75,
    "quarter": 32,
    "month": 27,
    "day": 3
   },
-  "with_published_time": 14,
-  "with_published_date": 17,
+  "with_published_time": 13,
+  "with_published_date": 16,
   "period_only": 134,
   "sites": 22,
   "providers": 29,
-  "nearest_net": "2026-12-07T15:50:00.000Z",
+  "nearest_net": "2026-12-09T23:25:00.000Z",
   "window_days": 180,
   "announced_total": 474
  },
  "launches": [
-  {
-   "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
-   "slug": "falcon-9-block-5-oneweb-21",
-   "name": "Falcon 9 Block 5 | OneWeb 21",
-   "mission": "OneWeb 21",
-   "mission_type": "Communications",
-   "mission_description": "A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg each, operating in Ku-band from low Earth orbit.",
-   "orbit": "Polar Orbit",
-   "vehicle": "Falcon 9 Block 5",
-   "vehicle_family": "Falcon",
-   "provider": "SpaceX",
-   "provider_abbrev": "SpX",
-   "site": {
-    "name": "Vandenberg SFB, CA, USA",
-    "timezone": "America/Los_Angeles",
-    "country": "United States of America"
-   },
-   "pad": {
-    "name": "Space Launch Complex 4E",
-    "latitude": 34.632,
-    "longitude": -120.611
-   },
-   "status": {
-    "id": 3,
-    "name": "Launch Successful",
-    "abbrev": "Success",
-    "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
-    "kind": "success"
-   },
-   "net": "2026-12-07T15:50:00.000Z",
-   "precision": {
-    "kind": "minute",
-    "exact": true,
-    "dated": true,
-    "countdown": true,
-    "id": 1,
-    "name": "Minute"
-   },
-   "window": {
-    "start": "2026-12-07T15:50:00.000Z",
-    "end": "2026-12-07T15:50:00.000Z"
-   },
-   "last_updated": "2026-12-08T02:30:14.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
   {
    "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
    "slug": "long-march-4b-unknown-payload",
