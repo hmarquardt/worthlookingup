@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-10T15:40:34.702Z",
+ "generated_at": "2026-12-10T16:41:51.124Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-10T15:40:34.702Z",
-  "sha256": "5934fd2be42bd9297f8873e0b46019579a2f5ffc1917b35c7c0909954b5b04fc",
+  "retrieved_at": "2026-12-10T16:41:51.124Z",
+  "sha256": "0200658a98fa54c4030af483184bca02edc6bde06d2da701fe5bada5a9fae9fb",
   "pages": 1,
   "upstream_count": 81,
   "upstream_records": 81,
@@ -349,13 +349,7 @@
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "postponed",
-    "previous_net": "2026-12-13T00:20:00.000Z",
-    "previous_status": "Go for Launch",
-    "delta_minutes": 1431,
-    "detected_at": "2026-12-10T15:40:34.702Z"
-   }
+   "change": null
   },
   {
    "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
@@ -599,7 +593,7 @@
     "start": "2026-12-18T00:36:00.000Z",
     "end": "2026-12-18T00:36:00.000Z"
    },
-   "last_updated": "2026-11-25T09:14:15.000Z",
+   "last_updated": "2026-12-10T16:32:26.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/",
     "info": [],
@@ -705,13 +699,7 @@
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "postponed",
-    "previous_net": "2026-12-18T21:14:00.000Z",
-    "previous_status": "Go for Launch",
-    "delta_minutes": 1161,
-    "detected_at": "2026-12-10T15:40:34.702Z"
-   }
+   "change": null
   },
   {
    "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
@@ -811,13 +799,7 @@
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "postponed",
-    "previous_net": "2026-12-21T20:30:00.000Z",
-    "previous_status": "Go for Launch",
-    "delta_minutes": 210,
-    "detected_at": "2026-12-10T15:40:34.702Z"
-   }
+   "change": null
   },
   {
    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
