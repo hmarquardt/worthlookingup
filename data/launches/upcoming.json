@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-10T14:42:22.065Z",
+ "generated_at": "2026-12-10T15:40:34.702Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-10T14:42:22.065Z",
-  "sha256": "e432a4e764a6d32ce31056515078461a8d6655ece86cab6eb8d7751aaef17b61",
+  "retrieved_at": "2026-12-10T15:40:34.702Z",
+  "sha256": "5934fd2be42bd9297f8873e0b46019579a2f5ffc1917b35c7c0909954b5b04fc",
   "pages": 1,
   "upstream_count": 81,
   "upstream_records": 81,
@@ -30,18 +30,18 @@
   "count": 153,
   "by_status": {
    "success": 1,
-   "scheduled": 15,
-   "unconfirmed": 137
+   "scheduled": 14,
+   "unconfirmed": 138
   },
   "by_precision": {
-   "minute": 11,
+   "minute": 10,
    "hour": 6,
-   "day": 5,
+   "day": 6,
    "year": 73,
    "quarter": 33,
    "month": 25
   },
-  "with_published_time": 17,
+  "with_published_time": 16,
   "with_published_date": 22,
   "period_only": 131,
   "sites": 23,
@@ -293,19 +293,13 @@
     "start": "2026-12-11T14:00:00.000Z",
     "end": "2026-12-11T15:20:00.000Z"
    },
-   "last_updated": "2026-12-10T14:21:39.000Z",
+   "last_updated": "2026-12-10T14:52:23.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/",
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "postponed",
-    "previous_net": "2026-12-10T14:00:00.000Z",
-    "previous_status": "Go for Launch",
-    "delta_minutes": 1440,
-    "detected_at": "2026-12-10T14:42:22.065Z"
-   }
+   "change": null
   },
   {
    "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
@@ -336,7 +330,7 @@
     "description": "Current T-0 confirmed by official or reliable sources.",
     "kind": "scheduled"
    },
-   "net": "2026-12-13T00:20:00.000Z",
+   "net": "2026-12-14T00:11:00.000Z",
    "precision": {
     "kind": "minute",
     "exact": true,
@@ -346,16 +340,22 @@
     "name": "Minute"
    },
    "window": {
-    "start": "2026-12-13T00:20:00.000Z",
-    "end": "2026-12-13T04:20:00.000Z"
+    "start": "2026-12-14T00:11:00.000Z",
+    "end": "2026-12-14T04:11:00.000Z"
    },
-   "last_updated": "2026-12-10T12:54:00.000Z",
+   "last_updated": "2026-12-10T14:56:12.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/204d06d4-dc38-4551-9f8b-129db30504c5/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-13T00:20:00.000Z",
+    "previous_status": "Go for Launch",
+    "delta_minutes": 1431,
+    "detected_at": "2026-12-10T15:40:34.702Z"
+   }
   },
   {
    "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
@@ -608,56 +608,6 @@
    "change": null
   },
   {
-   "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-   "slug": "falcon-9-block-5-starlink-group-15-21",
-   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "mission": "Starlink Group 15-21",
-   "mission_type": "Communications",
-   "mission_description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-   "orbit": "Low Earth Orbit",
-   "vehicle": "Falcon 9 Block 5",
-   "vehicle_family": "Falcon",
-   "provider": "SpaceX",
-   "provider_abbrev": "SpX",
-   "site": {
-    "name": "Vandenberg SFB, CA, USA",
-    "timezone": "America/Los_Angeles",
-    "country": "United States of America"
-   },
-   "pad": {
-    "name": "Space Launch Complex 4E",
-    "latitude": 34.632,
-    "longitude": -120.611
-   },
-   "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go",
-    "description": "Current T-0 confirmed by official or reliable sources.",
-    "kind": "scheduled"
-   },
-   "net": "2026-12-18T21:14:00.000Z",
-   "precision": {
-    "kind": "minute",
-    "exact": true,
-    "dated": true,
-    "countdown": true,
-    "id": 1,
-    "name": "Minute"
-   },
-   "window": {
-    "start": "2026-12-18T21:14:00.000Z",
-    "end": "2026-12-19T01:14:00.000Z"
-   },
-   "last_updated": "2026-12-07T20:22:38.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
-  {
    "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
    "slug": "falcon-9-block-5-amazon-leo-lf-04",
    "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
@@ -699,13 +649,69 @@
     "start": "2026-12-19T08:53:00.000Z",
     "end": "2026-12-19T11:18:00.000Z"
    },
-   "last_updated": "2026-12-09T19:54:01.000Z",
+   "last_updated": "2026-12-10T14:52:24.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/9b9db235-8ffb-4569-b09b-0e852ad231a0/",
     "info": [],
     "webcast": []
    },
    "change": null
+  },
+  {
+   "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+   "slug": "falcon-9-block-5-starlink-group-15-21",
+   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+   "mission": "Starlink Group 15-21",
+   "mission_type": "Communications",
+   "mission_description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+   "orbit": "Low Earth Orbit",
+   "vehicle": "Falcon 9 Block 5",
+   "vehicle_family": "Falcon",
+   "provider": "SpaceX",
+   "provider_abbrev": "SpX",
+   "site": {
+    "name": "Vandenberg SFB, CA, USA",
+    "timezone": "America/Los_Angeles",
+    "country": "United States of America"
+   },
+   "pad": {
+    "name": "Space Launch Complex 4E",
+    "latitude": 34.632,
+    "longitude": -120.611
+   },
+   "status": {
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go",
+    "description": "Current T-0 confirmed by official or reliable sources.",
+    "kind": "scheduled"
+   },
+   "net": "2026-12-19T16:35:00.000Z",
+   "precision": {
+    "kind": "minute",
+    "exact": true,
+    "dated": true,
+    "countdown": true,
+    "id": 1,
+    "name": "Minute"
+   },
+   "window": {
+    "start": "2026-12-19T16:35:00.000Z",
+    "end": "2026-12-19T20:35:00.000Z"
+   },
+   "last_updated": "2026-12-10T15:05:12.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
+    "info": [],
+    "webcast": []
+   },
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-18T21:14:00.000Z",
+    "previous_status": "Go for Launch",
+    "delta_minutes": 1161,
+    "detected_at": "2026-12-10T15:40:34.702Z"
+   }
   },
   {
    "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
@@ -780,32 +786,38 @@
     "longitude": -120.611
    },
    "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go",
-    "description": "Current T-0 confirmed by official or reliable sources.",
-    "kind": "scheduled"
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
    },
-   "net": "2026-12-21T20:30:00.000Z",
+   "net": "2026-12-22T00:00:00.000Z",
    "precision": {
-    "kind": "minute",
-    "exact": true,
+    "kind": "day",
+    "exact": false,
     "dated": true,
-    "countdown": true,
-    "id": 1,
-    "name": "Minute"
+    "countdown": false,
+    "id": 5,
+    "name": "Day"
    },
    "window": {
-    "start": "2026-12-21T20:30:00.000Z",
-    "end": "2026-12-22T00:30:00.000Z"
+    "start": "2026-12-22T00:00:00.000Z",
+    "end": "2026-12-22T00:00:00.000Z"
    },
-   "last_updated": "2026-12-08T20:23:26.000Z",
+   "last_updated": "2026-12-10T15:05:12.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-21T20:30:00.000Z",
+    "previous_status": "Go for Launch",
+    "delta_minutes": 210,
+    "detected_at": "2026-12-10T15:40:34.702Z"
+   }
   },
   {
    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -7487,13 +7499,7 @@
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "postponed",
-    "previous_net": "2026-12-31T00:00:00.000Z",
-    "previous_status": "To Be Determined",
-    "delta_minutes": 129600,
-    "detected_at": "2026-12-10T14:42:22.065Z"
-   }
+   "change": null
   },
   {
    "id": "0d7dd3ae-0750-49be-a6ef-db40fd6ec5a5",
