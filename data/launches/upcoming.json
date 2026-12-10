@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-09T23:40:17.015Z",
+ "generated_at": "2026-12-10T00:59:14.899Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-09T23:40:17.015Z",
-  "sha256": "0ce3b903c48408990d8fa2ef294b10d3c63dc76496691bb22295b93486c4c067",
+  "retrieved_at": "2026-12-10T00:59:14.899Z",
+  "sha256": "cfacee93efd482541e2ee943f63ecfe7bce30954623b4725f14d7248ce23e930",
   "pages": 1,
   "upstream_count": 79,
   "upstream_records": 79,
@@ -29,12 +29,13 @@
  "stats": {
   "count": 152,
   "by_status": {
-   "scheduled": 14,
+   "success": 1,
+   "scheduled": 13,
    "unconfirmed": 138
   },
   "by_precision": {
-   "hour": 7,
-   "minute": 10,
+   "minute": 11,
+   "hour": 6,
    "day": 4,
    "year": 74,
    "quarter": 32,
@@ -45,19 +46,19 @@
   "period_only": 131,
   "sites": 22,
   "providers": 30,
-  "nearest_net": "2026-12-09T23:25:00.000Z",
+  "nearest_net": "2026-12-09T23:27:00.000Z",
   "window_days": 180,
   "announced_total": 476
  },
  "launches": [
   {
    "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
-   "slug": "long-march-4b-unknown-payload",
-   "name": "Long March 4B | Unknown Payload",
-   "mission": "Unknown Payload",
-   "mission_type": "Unknown",
-   "mission_description": "Details TBD.",
-   "orbit": "Unknown",
+   "slug": "long-march-4b-yaogan-56-22-to-27",
+   "name": "Long March 4B | Yaogan 56-22 to 27",
+   "mission": "Yaogan 56-22 to 27",
+   "mission_type": "Government/Top Secret",
+   "mission_description": "6 Chinese military “remote sensing” satellite of unknown purposes.",
+   "orbit": "Low Earth Orbit",
    "vehicle": "Long March 4B",
    "vehicle_family": "Long March",
    "provider": "China Aerospace Science and Technology Corporation",
@@ -73,32 +74,38 @@
     "longitude": 100.298059
    },
    "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go",
-    "description": "Current T-0 confirmed by official or reliable sources.",
-    "kind": "scheduled"
+    "id": 3,
+    "name": "Launch Successful",
+    "abbrev": "Success",
+    "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
+    "kind": "success"
    },
-   "net": "2026-12-09T23:25:00.000Z",
+   "net": "2026-12-09T23:27:00.000Z",
    "precision": {
-    "kind": "hour",
+    "kind": "minute",
     "exact": true,
     "dated": true,
     "countdown": true,
-    "id": 2,
-    "name": "Hour"
+    "id": 1,
+    "name": "Minute"
    },
    "window": {
     "start": "2026-12-09T23:19:00.000Z",
     "end": "2026-12-09T23:41:00.000Z"
    },
-   "last_updated": "2026-12-04T13:18:30.000Z",
+   "last_updated": "2026-12-10T00:11:57.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/269aaac7-1875-4fd8-88df-dadfdea16c50/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-09T23:25:00.000Z",
+    "previous_status": "Go for Launch",
+    "delta_minutes": 2,
+    "detected_at": "2026-12-10T00:59:14.899Z"
+   }
   },
   {
    "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
