@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-10T19:40:55.101Z",
+ "generated_at": "2026-12-10T22:40:21.625Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-10T19:40:55.101Z",
-  "sha256": "93c074461f257e7c865a20c07907594336106590fde2e0c52ea878a6aff26a30",
+  "retrieved_at": "2026-12-10T22:40:21.625Z",
+  "sha256": "f1ac307d43ce45aac6e8393f6a9804c633ec2acdc29e56da797cfb5e5bcc4ef3",
   "pages": 1,
   "upstream_count": 81,
   "upstream_records": 81,
@@ -202,56 +202,6 @@
    "change": null
   },
   {
-   "id": "548df42c-ae26-4cc9-921a-f0042941911a",
-   "slug": "electron-blacksky-gen-3-6",
-   "name": "Electron | BlackSky Gen-3 6",
-   "mission": "BlackSky Gen-3 6",
-   "mission_type": "Earth Science",
-   "mission_description": "Note: Payload and customer identities are uncertain. 6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
-   "orbit": "Low Earth Orbit",
-   "vehicle": "Electron",
-   "vehicle_family": null,
-   "provider": "Rocket Lab",
-   "provider_abbrev": "RL",
-   "site": {
-    "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-    "timezone": "Pacific/Auckland",
-    "country": "New Zealand"
-   },
-   "pad": {
-    "name": "Unknown Pad",
-    "latitude": -39.260881,
-    "longitude": 177.865826
-   },
-   "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go",
-    "description": "Current T-0 confirmed by official or reliable sources.",
-    "kind": "scheduled"
-   },
-   "net": "2026-12-11T13:15:00.000Z",
-   "precision": {
-    "kind": "hour",
-    "exact": true,
-    "dated": true,
-    "countdown": true,
-    "id": 2,
-    "name": "Hour"
-   },
-   "window": {
-    "start": "2026-12-11T13:15:00.000Z",
-    "end": "2026-12-11T14:35:00.000Z"
-   },
-   "last_updated": "2026-12-09T20:29:20.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
-  {
    "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
    "slug": "falcon-9-block-5-nrol-53",
    "name": "Falcon 9 Block 5 | NROL-53",
@@ -300,6 +250,62 @@
     "webcast": []
    },
    "change": null
+  },
+  {
+   "id": "548df42c-ae26-4cc9-921a-f0042941911a",
+   "slug": "electron-blacksky-gen-3-6",
+   "name": "Electron | BlackSky Gen-3 6",
+   "mission": "BlackSky Gen-3 6",
+   "mission_type": "Earth Science",
+   "mission_description": "Note: Payload and customer identities are uncertain. 6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+   "orbit": "Low Earth Orbit",
+   "vehicle": "Electron",
+   "vehicle_family": null,
+   "provider": "Rocket Lab",
+   "provider_abbrev": "RL",
+   "site": {
+    "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+    "timezone": "Pacific/Auckland",
+    "country": "New Zealand"
+   },
+   "pad": {
+    "name": "Unknown Pad",
+    "latitude": -39.260881,
+    "longitude": 177.865826
+   },
+   "status": {
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go",
+    "description": "Current T-0 confirmed by official or reliable sources.",
+    "kind": "scheduled"
+   },
+   "net": "2026-12-12T12:45:00.000Z",
+   "precision": {
+    "kind": "hour",
+    "exact": true,
+    "dated": true,
+    "countdown": true,
+    "id": 2,
+    "name": "Hour"
+   },
+   "window": {
+    "start": "2026-12-12T12:45:00.000Z",
+    "end": "2026-12-12T14:35:00.000Z"
+   },
+   "last_updated": "2026-12-10T21:44:11.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/",
+    "info": [],
+    "webcast": []
+   },
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-11T13:15:00.000Z",
+    "previous_status": "Go for Launch",
+    "delta_minutes": 1410,
+    "detected_at": "2026-12-10T22:40:21.625Z"
+   }
   },
   {
    "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
@@ -530,7 +536,7 @@
     "description": "Awaiting official confirmation - current date is known with some certainty.",
     "kind": "unconfirmed"
    },
-   "net": "2026-12-16T02:35:00.000Z",
+   "net": "2026-12-17T02:21:00.000Z",
    "precision": {
     "kind": "minute",
     "exact": true,
@@ -540,16 +546,22 @@
     "name": "Minute"
    },
    "window": {
-    "start": "2026-12-16T02:35:00.000Z",
-    "end": "2026-12-16T06:35:00.000Z"
+    "start": "2026-12-17T02:21:00.000Z",
+    "end": "2026-12-17T06:21:00.000Z"
    },
-   "last_updated": "2026-12-07T18:11:29.000Z",
+   "last_updated": "2026-12-10T22:32:10.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/05ffd064-8ad7-417e-a36c-905f046c602f/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-16T02:35:00.000Z",
+    "previous_status": "To Be Confirmed",
+    "delta_minutes": 1426,
+    "detected_at": "2026-12-10T22:40:21.625Z"
+   }
   },
   {
    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
