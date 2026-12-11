@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-11T02:45:40.895Z",
+ "generated_at": "2026-12-11T03:45:00.299Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-11T02:45:40.895Z",
-  "sha256": "a0d65d2ba354a6f87e06dbaadb728f34ca589bd312b0ee07e8cc2c1ab37efa6f",
+  "retrieved_at": "2026-12-11T03:45:00.299Z",
+  "sha256": "a518aae1d2160f0aee1c4201475cf42fb23d21fbedcd6eaf09ed13cdc35d7ba8",
   "pages": 1,
   "upstream_count": 81,
   "upstream_records": 81,
@@ -29,14 +29,14 @@
  "stats": {
   "count": 153,
   "by_status": {
-   "success": 1,
-   "scheduled": 15,
+   "success": 2,
+   "scheduled": 14,
    "unconfirmed": 137
   },
   "by_precision": {
-   "minute": 11,
-   "hour": 6,
+   "minute": 12,
    "day": 5,
+   "hour": 5,
    "year": 73,
    "quarter": 33,
    "month": 25
@@ -103,12 +103,12 @@
   },
   {
    "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
-   "slug": "long-march-4b-unknown-payload",
-   "name": "Long March 4B | Unknown Payload",
-   "mission": "Unknown Payload",
-   "mission_type": "Unknown",
-   "mission_description": "Details TBD.",
-   "orbit": "Unknown",
+   "slug": "long-march-4b-gaofen-7-02",
+   "name": "Long March 4B | Gaofen 7-02",
+   "mission": "Gaofen 7-02",
+   "mission_type": "Earth Science",
+   "mission_description": "Gaofen 7-02 is an optical satellite for mapping purposes for the National Administration of Surveying, Mapping, and Geoinformation of China (NASMG). It is similar to the earlier Gaofen 7.",
+   "orbit": "Sun-Synchronous Orbit",
    "vehicle": "Long March 4B",
    "vehicle_family": "Long March",
    "provider": "China Aerospace Science and Technology Corporation",
@@ -124,32 +124,38 @@
     "longitude": 111.589567
    },
    "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go",
-    "description": "Current T-0 confirmed by official or reliable sources.",
-    "kind": "scheduled"
+    "id": 3,
+    "name": "Launch Successful",
+    "abbrev": "Success",
+    "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
+    "kind": "success"
    },
-   "net": "2026-12-11T03:10:00.000Z",
+   "net": "2026-12-11T03:11:00.000Z",
    "precision": {
-    "kind": "hour",
+    "kind": "minute",
     "exact": true,
     "dated": true,
     "countdown": true,
-    "id": 2,
-    "name": "Hour"
+    "id": 1,
+    "name": "Minute"
    },
    "window": {
     "start": "2026-12-11T03:03:00.000Z",
     "end": "2026-12-11T03:31:00.000Z"
    },
-   "last_updated": "2026-12-07T07:52:44.000Z",
+   "last_updated": "2026-12-11T03:41:38.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/4fa7ff46-0475-41a1-ab4b-3eeea7386f54/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-11T03:10:00.000Z",
+    "previous_status": "Go for Launch",
+    "delta_minutes": 1,
+    "detected_at": "2026-12-11T03:45:00.299Z"
+   }
   },
   {
    "id": "a2987e9d-6996-4d39-a386-4de61b3f122d",
@@ -799,13 +805,7 @@
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "postponed",
-    "previous_net": "2026-12-22T00:00:00.000Z",
-    "previous_status": "To Be Determined",
-    "delta_minutes": 1216,
-    "detected_at": "2026-12-11T02:45:40.895Z"
-   }
+   "change": null
   },
   {
    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
