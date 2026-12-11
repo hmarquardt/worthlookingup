@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-11T08:43:31.314Z",
+ "generated_at": "2026-12-11T11:40:26.188Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,89 +18,39 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-11T08:43:31.314Z",
-  "sha256": "59c5045ab78b5ade181668dc2f55c2d9a3891c75c1897e49f69da32034aaaf68",
+  "retrieved_at": "2026-12-11T11:40:26.188Z",
+  "sha256": "2dba0c6b2d7de826d020a6990bd02d11a9d8374f9968f58a0c6828707e8ffd85",
   "pages": 1,
-  "upstream_count": 81,
-  "upstream_records": 81,
+  "upstream_count": 80,
+  "upstream_records": 80,
   "announced_total": 476,
   "duplicates_removed": 0
  },
  "stats": {
-  "count": 153,
+  "count": 152,
   "by_status": {
-   "success": 2,
+   "success": 1,
    "scheduled": 14,
    "unconfirmed": 137
   },
   "by_precision": {
-   "minute": 12,
+   "minute": 11,
    "day": 5,
    "hour": 5,
    "year": 72,
    "quarter": 33,
    "month": 26
   },
-  "with_published_time": 17,
-  "with_published_date": 22,
+  "with_published_time": 16,
+  "with_published_date": 21,
   "period_only": 131,
   "sites": 23,
   "providers": 31,
-  "nearest_net": "2026-12-09T23:27:00.000Z",
+  "nearest_net": "2026-12-11T03:11:00.000Z",
   "window_days": 180,
   "announced_total": 476
  },
  "launches": [
-  {
-   "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
-   "slug": "long-march-4b-yaogan-56-22-to-27",
-   "name": "Long March 4B | Yaogan 56-22 to 27",
-   "mission": "Yaogan 56-22 to 27",
-   "mission_type": "Government/Top Secret",
-   "mission_description": "6 Chinese military “remote sensing” satellite of unknown purposes.",
-   "orbit": "Low Earth Orbit",
-   "vehicle": "Long March 4B",
-   "vehicle_family": "Long March",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "provider_abbrev": "CASC",
-   "site": {
-    "name": "Jiuquan Satellite Launch Center, People's Republic of China",
-    "timezone": "Asia/Shanghai",
-    "country": "China"
-   },
-   "pad": {
-    "name": "Launch Area 94 (SLS-2 / 603)",
-    "latitude": 40.960482,
-    "longitude": 100.298059
-   },
-   "status": {
-    "id": 3,
-    "name": "Launch Successful",
-    "abbrev": "Success",
-    "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
-    "kind": "success"
-   },
-   "net": "2026-12-09T23:27:00.000Z",
-   "precision": {
-    "kind": "minute",
-    "exact": true,
-    "dated": true,
-    "countdown": true,
-    "id": 1,
-    "name": "Minute"
-   },
-   "window": {
-    "start": "2026-12-09T23:19:00.000Z",
-    "end": "2026-12-09T23:41:00.000Z"
-   },
-   "last_updated": "2026-12-10T00:11:57.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/269aaac7-1875-4fd8-88df-dadfdea16c50/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
   {
    "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
    "slug": "long-march-4b-gaofen-7-02",
