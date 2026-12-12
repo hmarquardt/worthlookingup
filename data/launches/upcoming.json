@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-12T12:44:52.825Z",
+ "generated_at": "2026-12-12T15:39:18.531Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,90 +18,40 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-12T12:44:52.825Z",
-  "sha256": "e160a3e33b5067ee520f7731e8e05a6911010857ce61bbc8d8e39a4b92aaaa8a",
+  "retrieved_at": "2026-12-12T15:39:18.531Z",
+  "sha256": "fddc0760b530963a4cc19a3f3f9303a3cbe46adecadabacbf0c4d08a36b841bf",
   "pages": 1,
-  "upstream_count": 79,
-  "upstream_records": 79,
-  "announced_total": 475,
+  "upstream_count": 78,
+  "upstream_records": 78,
+  "announced_total": 473,
   "duplicates_removed": 0
  },
  "stats": {
-  "count": 152,
+  "count": 151,
   "by_status": {
-   "success": 3,
+   "success": 2,
    "scheduled": 13,
    "unconfirmed": 136
   },
   "by_precision": {
-   "minute": 10,
    "hour": 6,
    "second": 1,
+   "minute": 9,
    "day": 4,
    "year": 72,
    "quarter": 32,
    "month": 27
   },
-  "with_published_time": 17,
-  "with_published_date": 21,
+  "with_published_time": 16,
+  "with_published_date": 20,
   "period_only": 131,
-  "sites": 23,
+  "sites": 22,
   "providers": 31,
-  "nearest_net": "2026-12-11T03:11:00.000Z",
+  "nearest_net": "2026-12-11T13:30:00.000Z",
   "window_days": 180,
-  "announced_total": 475
+  "announced_total": 473
  },
  "launches": [
-  {
-   "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
-   "slug": "long-march-4b-gaofen-7-02",
-   "name": "Long March 4B | Gaofen 7-02",
-   "mission": "Gaofen 7-02",
-   "mission_type": "Earth Science",
-   "mission_description": "Gaofen 7-02 is an optical satellite for mapping purposes for the National Administration of Surveying, Mapping, and Geoinformation of China (NASMG). It is similar to the earlier Gaofen 7.",
-   "orbit": "Sun-Synchronous Orbit",
-   "vehicle": "Long March 4B",
-   "vehicle_family": "Long March",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "provider_abbrev": "CASC",
-   "site": {
-    "name": "Taiyuan Satellite Launch Center, People's Republic of China",
-    "timezone": "Asia/Shanghai",
-    "country": "China"
-   },
-   "pad": {
-    "name": "Launch Complex 9",
-    "latitude": 38.863128,
-    "longitude": 111.589567
-   },
-   "status": {
-    "id": 3,
-    "name": "Launch Successful",
-    "abbrev": "Success",
-    "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
-    "kind": "success"
-   },
-   "net": "2026-12-11T03:11:00.000Z",
-   "precision": {
-    "kind": "minute",
-    "exact": true,
-    "dated": true,
-    "countdown": true,
-    "id": 1,
-    "name": "Minute"
-   },
-   "window": {
-    "start": "2026-12-11T03:03:00.000Z",
-    "end": "2026-12-11T03:31:00.000Z"
-   },
-   "last_updated": "2026-12-11T23:54:15.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/4fa7ff46-0475-41a1-ab4b-3eeea7386f54/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
   {
    "id": "a2987e9d-6996-4d39-a386-4de61b3f122d",
    "slug": "angara-12-kosmos-unknown-payload",
