@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-13T18:42:25.041Z",
+ "generated_at": "2026-12-13T19:39:36.660Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-13T18:42:25.041Z",
-  "sha256": "579ab5d6582e3526e3bfa96f68203e9c4b5ea3a3579bdf01f6fdb6877e711d01",
+  "retrieved_at": "2026-12-13T19:39:36.660Z",
+  "sha256": "ddee3b25fbe14fd91d5cf90b9d19bac63eac86e7e9240cd1baaa39b8bd112eec",
   "pages": 1,
   "upstream_count": 75,
   "upstream_records": 75,
@@ -202,56 +202,6 @@
    "change": null
   },
   {
-   "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
-   "slug": "haste-blizzard",
-   "name": "HASTE | Blizzard",
-   "mission": "Blizzard",
-   "mission_type": "Government/Top Secret",
-   "mission_description": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
-   "orbit": "Suborbital",
-   "vehicle": "Electron",
-   "vehicle_family": null,
-   "provider": "Rocket Lab",
-   "provider_abbrev": "RL",
-   "site": {
-    "name": "Wallops Flight Facility, Virginia, USA",
-    "timezone": "America/New_York",
-    "country": "United States of America"
-   },
-   "pad": {
-    "name": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
-    "latitude": 37.833262,
-    "longitude": -75.488235
-   },
-   "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go",
-    "description": "Current T-0 confirmed by official or reliable sources.",
-    "kind": "scheduled"
-   },
-   "net": "2026-12-14T17:30:00.000Z",
-   "precision": {
-    "kind": "hour",
-    "exact": true,
-    "dated": true,
-    "countdown": true,
-    "id": 2,
-    "name": "Hour"
-   },
-   "window": {
-    "start": "2026-12-14T17:30:00.000Z",
-    "end": "2026-12-14T23:15:00.000Z"
-   },
-   "last_updated": "2026-12-09T15:42:42.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/04522dea-1450-48f5-bc9d-2d7f1e637f9b/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
-  {
    "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
    "slug": "kinetica-1-unknown-payload",
    "name": "Kinetica 1 | Unknown Payload",
@@ -300,6 +250,62 @@
     "webcast": []
    },
    "change": null
+  },
+  {
+   "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
+   "slug": "haste-blizzard",
+   "name": "HASTE | Blizzard",
+   "mission": "Blizzard",
+   "mission_type": "Government/Top Secret",
+   "mission_description": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
+   "orbit": "Suborbital",
+   "vehicle": "Electron",
+   "vehicle_family": null,
+   "provider": "Rocket Lab",
+   "provider_abbrev": "RL",
+   "site": {
+    "name": "Wallops Flight Facility, Virginia, USA",
+    "timezone": "America/New_York",
+    "country": "United States of America"
+   },
+   "pad": {
+    "name": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
+    "latitude": 37.833262,
+    "longitude": -75.488235
+   },
+   "status": {
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go",
+    "description": "Current T-0 confirmed by official or reliable sources.",
+    "kind": "scheduled"
+   },
+   "net": "2026-12-15T17:30:00.000Z",
+   "precision": {
+    "kind": "hour",
+    "exact": true,
+    "dated": true,
+    "countdown": true,
+    "id": 2,
+    "name": "Hour"
+   },
+   "window": {
+    "start": "2026-12-15T17:30:00.000Z",
+    "end": "2026-12-15T23:15:00.000Z"
+   },
+   "last_updated": "2026-12-13T19:21:41.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/04522dea-1450-48f5-bc9d-2d7f1e637f9b/",
+    "info": [],
+    "webcast": []
+   },
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-14T17:30:00.000Z",
+    "previous_status": "Go for Launch",
+    "delta_minutes": 1440,
+    "detected_at": "2026-12-13T19:39:36.660Z"
+   }
   },
   {
    "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
