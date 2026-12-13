@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-13T01:46:01.473Z",
+ "generated_at": "2026-12-13T02:44:31.153Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,23 +18,21 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-13T01:46:01.473Z",
-  "sha256": "8376c19ba9f53ab98a9cf9d6a85a10a7e9cae2707fcd108ade9b4c346c776a70",
+  "retrieved_at": "2026-12-13T02:44:31.153Z",
+  "sha256": "090a650c085ff70e3129bcb33976b75c63ad66649d89265d7939d1b8d0cd7eae",
   "pages": 1,
-  "upstream_count": 76,
-  "upstream_records": 76,
+  "upstream_count": 75,
+  "upstream_records": 75,
   "announced_total": 473,
   "duplicates_removed": 0
  },
  "stats": {
-  "count": 150,
+  "count": 149,
   "by_status": {
-   "success": 1,
    "scheduled": 13,
    "unconfirmed": 136
   },
   "by_precision": {
-   "second": 1,
    "hour": 5,
    "minute": 9,
    "day": 4,
@@ -42,66 +40,16 @@
    "quarter": 32,
    "month": 27
   },
-  "with_published_time": 15,
-  "with_published_date": 19,
+  "with_published_time": 14,
+  "with_published_date": 18,
   "period_only": 131,
   "sites": 21,
   "providers": 30,
-  "nearest_net": "2026-12-11T14:00:00.000Z",
+  "nearest_net": "2026-12-13T12:15:00.000Z",
   "window_days": 180,
   "announced_total": 473
  },
  "launches": [
-  {
-   "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
-   "slug": "falcon-9-block-5-nrol-53",
-   "name": "Falcon 9 Block 5 | NROL-53",
-   "mission": "NROL-53",
-   "mission_type": "Government/Top Secret",
-   "mission_description": "Classified payload for the National Reconnaissance Office. It is suspected to be a next-generation radar imaging satellite based on the launch azimuth that shows it being launched to a retrograde orbit.",
-   "orbit": "Unknown",
-   "vehicle": "Falcon 9 Block 5",
-   "vehicle_family": "Falcon",
-   "provider": "SpaceX",
-   "provider_abbrev": "SpX",
-   "site": {
-    "name": "Vandenberg SFB, CA, USA",
-    "timezone": "America/Los_Angeles",
-    "country": "United States of America"
-   },
-   "pad": {
-    "name": "Space Launch Complex 4E",
-    "latitude": 34.632,
-    "longitude": -120.611
-   },
-   "status": {
-    "id": 3,
-    "name": "Launch Successful",
-    "abbrev": "Success",
-    "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
-    "kind": "success"
-   },
-   "net": "2026-12-11T14:00:00.000Z",
-   "precision": {
-    "kind": "second",
-    "exact": true,
-    "dated": true,
-    "countdown": true,
-    "id": 0,
-    "name": "Second"
-   },
-   "window": {
-    "start": "2026-12-11T14:00:00.000Z",
-    "end": "2026-12-11T15:20:00.000Z"
-   },
-   "last_updated": "2026-12-12T00:00:45.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
   {
    "id": "548df42c-ae26-4cc9-921a-f0042941911a",
    "slug": "electron-blacksky-gen-3-6",
