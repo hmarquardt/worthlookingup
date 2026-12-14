@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-14T19:40:26.335Z",
+ "generated_at": "2026-12-14T20:40:18.573Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,7 +18,7 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-14T19:40:26.335Z",
+  "retrieved_at": "2026-12-14T20:40:18.573Z",
   "sha256": "64b7596baf091fb23f6da394d1850c082b8f65c47c74b45cb4c061d90ff8337f",
   "pages": 1,
   "upstream_count": 76,
@@ -300,13 +300,7 @@
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "postponed",
-    "previous_net": "2026-12-15T17:30:00.000Z",
-    "previous_status": "Go for Launch",
-    "delta_minutes": 1440,
-    "detected_at": "2026-12-14T19:40:26.335Z"
-   }
+   "change": null
   },
   {
    "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
@@ -606,13 +600,7 @@
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "advanced",
-    "previous_net": "2026-12-31T00:00:00.000Z",
-    "previous_status": "To Be Determined",
-    "delta_minutes": -14580,
-    "detected_at": "2026-12-14T19:40:26.335Z"
-   }
+   "change": null
   },
   {
    "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
