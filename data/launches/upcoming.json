@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-14T10:42:00.929Z",
+ "generated_at": "2026-12-14T12:48:51.140Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-14T10:42:00.929Z",
-  "sha256": "8cb4cce5d0ec65d650a7e0766987071887d49aed6441b0597cb3fb95c19d86fa",
+  "retrieved_at": "2026-12-14T12:48:51.140Z",
+  "sha256": "26401753ff13660283c446c5da529965b38cae086509df57facaf4e83612fb67",
   "pages": 1,
   "upstream_count": 76,
   "upstream_records": 76,
@@ -29,8 +29,7 @@
  "stats": {
   "count": 150,
   "by_status": {
-   "success": 1,
-   "unknown": 1,
+   "success": 2,
    "scheduled": 12,
    "unconfirmed": 136
   },
@@ -105,9 +104,9 @@
   },
   {
    "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
-   "slug": "long-march-12-satnet-leo-group-tbd",
-   "name": "Long March 12 | SatNet LEO Group TBD?",
-   "mission": "SatNet LEO Group TBD?",
+   "slug": "long-march-12-satnet-leo-group-31",
+   "name": "Long March 12 | SatNet LEO Group 31",
+   "mission": "SatNet LEO Group 31",
    "mission_type": "Communications",
    "mission_description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group. The constellation will eventually consists of 13000 satellites.",
    "orbit": "Low Earth Orbit",
@@ -126,11 +125,11 @@
     "longitude": 110.936481
    },
    "status": {
-    "id": 6,
-    "name": "Launch in Flight",
-    "abbrev": "In Flight",
-    "description": "The launch vehicle has lifted off from the launchpad.",
-    "kind": "unknown"
+    "id": 3,
+    "name": "Launch Successful",
+    "abbrev": "Success",
+    "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
+    "kind": "success"
    },
    "net": "2026-12-14T07:25:00.000Z",
    "precision": {
@@ -145,13 +144,19 @@
     "start": "2026-12-14T07:18:00.000Z",
     "end": "2026-12-14T07:48:00.000Z"
    },
-   "last_updated": "2026-12-14T07:31:41.000Z",
+   "last_updated": "2026-12-14T12:22:56.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/5ce59e3a-c343-430f-ae4e-e608ba536754/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "status",
+    "previous_status": "Launch in Flight",
+    "previous_net": "2026-12-14T07:25:00.000Z",
+    "delta_minutes": null,
+    "detected_at": "2026-12-14T12:48:51.140Z"
+   }
   },
   {
    "id": "548df42c-ae26-4cc9-921a-f0042941911a",
