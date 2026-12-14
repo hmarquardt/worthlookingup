@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-14T03:48:07.891Z",
+ "generated_at": "2026-12-14T04:47:29.793Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-14T03:48:07.891Z",
-  "sha256": "4ad6ab13bcc0fca5625f244d78b9143512685559e9a88399a63df9ab9741c76f",
+  "retrieved_at": "2026-12-14T04:47:29.793Z",
+  "sha256": "57320a91a16109fc9584db7865cfda718d4db782f607b0e7f5a0d6a8eeb9b054",
   "pages": 1,
   "upstream_count": 75,
   "upstream_records": 75,
@@ -29,7 +29,7 @@
  "stats": {
   "count": 149,
   "by_status": {
-   "unknown": 1,
+   "success": 1,
    "scheduled": 12,
    "unconfirmed": 136
   },
@@ -75,11 +75,11 @@
     "longitude": -120.611
    },
    "status": {
-    "id": 6,
-    "name": "Launch in Flight",
-    "abbrev": "In Flight",
-    "description": "The launch vehicle has lifted off from the launchpad.",
-    "kind": "unknown"
+    "id": 3,
+    "name": "Launch Successful",
+    "abbrev": "Success",
+    "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
+    "kind": "success"
    },
    "net": "2026-12-14T02:10:58.000Z",
    "precision": {
@@ -94,13 +94,19 @@
     "start": "2026-12-14T00:11:00.000Z",
     "end": "2026-12-14T04:11:00.000Z"
    },
-   "last_updated": "2026-12-14T02:30:51.000Z",
+   "last_updated": "2026-12-14T03:56:16.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/204d06d4-dc38-4551-9f8b-129db30504c5/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "status",
+    "previous_status": "Launch in Flight",
+    "previous_net": "2026-12-14T02:10:58.000Z",
+    "delta_minutes": null,
+    "detected_at": "2026-12-14T04:47:29.793Z"
+   }
   },
   {
    "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
@@ -144,7 +150,7 @@
     "start": "2026-12-14T07:18:00.000Z",
     "end": "2026-12-14T07:48:00.000Z"
    },
-   "last_updated": "2026-12-07T13:29:34.000Z",
+   "last_updated": "2026-12-14T04:21:58.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/5ce59e3a-c343-430f-ae4e-e608ba536754/",
     "info": [],
@@ -300,13 +306,7 @@
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "postponed",
-    "previous_net": "2026-12-15T03:15:00.000Z",
-    "previous_status": "Go for Launch",
-    "delta_minutes": 1440,
-    "detected_at": "2026-12-14T03:48:07.891Z"
-   }
+   "change": null
   },
   {
    "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
