@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-14T07:03:51.016Z",
+ "generated_at": "2026-12-14T07:49:43.567Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,38 +18,39 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-14T07:03:51.016Z",
-  "sha256": "dffdf907c1e16d69745579e72920ddbb460a29ada2b03ff74cb37b99a277a2cb",
+  "retrieved_at": "2026-12-14T07:49:43.567Z",
+  "sha256": "d1e6ccbaedf84c4e3bf37af39a879585e7f92818dac49584dcc7ae5cbadddbd1",
   "pages": 1,
-  "upstream_count": 75,
-  "upstream_records": 75,
-  "announced_total": 473,
+  "upstream_count": 76,
+  "upstream_records": 76,
+  "announced_total": 474,
   "duplicates_removed": 0
  },
  "stats": {
-  "count": 149,
+  "count": 150,
   "by_status": {
    "success": 1,
+   "unknown": 1,
    "scheduled": 12,
    "unconfirmed": 136
   },
   "by_precision": {
    "second": 1,
+   "minute": 11,
    "hour": 4,
-   "minute": 10,
    "year": 72,
    "quarter": 32,
    "month": 27,
    "day": 3
   },
-  "with_published_time": 15,
-  "with_published_date": 18,
+  "with_published_time": 16,
+  "with_published_date": 19,
   "period_only": 131,
-  "sites": 21,
+  "sites": 22,
   "providers": 30,
   "nearest_net": "2026-12-14T02:10:58.000Z",
   "window_days": 180,
-  "announced_total": 473
+  "announced_total": 474
  },
  "launches": [
   {
@@ -125,32 +126,38 @@
     "longitude": 110.936481
    },
    "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go",
-    "description": "Current T-0 confirmed by official or reliable sources.",
-    "kind": "scheduled"
+    "id": 6,
+    "name": "Launch in Flight",
+    "abbrev": "In Flight",
+    "description": "The launch vehicle has lifted off from the launchpad.",
+    "kind": "unknown"
    },
    "net": "2026-12-14T07:25:00.000Z",
    "precision": {
-    "kind": "hour",
+    "kind": "minute",
     "exact": true,
     "dated": true,
     "countdown": true,
-    "id": 2,
-    "name": "Hour"
+    "id": 1,
+    "name": "Minute"
    },
    "window": {
     "start": "2026-12-14T07:18:00.000Z",
     "end": "2026-12-14T07:48:00.000Z"
    },
-   "last_updated": "2026-12-14T07:03:46.000Z",
+   "last_updated": "2026-12-14T07:31:41.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/5ce59e3a-c343-430f-ae4e-e608ba536754/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "status",
+    "previous_status": "Go for Launch",
+    "previous_net": "2026-12-14T07:25:00.000Z",
+    "delta_minutes": null,
+    "detected_at": "2026-12-14T07:49:43.567Z"
+   }
   },
   {
    "id": "548df42c-ae26-4cc9-921a-f0042941911a",
@@ -200,13 +207,7 @@
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "postponed",
-    "previous_net": "2026-12-14T12:00:00.000Z",
-    "previous_status": "Go for Launch",
-    "delta_minutes": 15,
-    "detected_at": "2026-12-14T07:03:51.016Z"
-   }
+   "change": null
   },
   {
    "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
@@ -403,6 +404,56 @@
    "last_updated": "2026-12-10T16:52:15.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/",
+    "info": [],
+    "webcast": []
+   },
+   "change": null
+  },
+  {
+   "id": "71b49ac5-941f-4804-9943-e9346877914a",
+   "slug": "long-march-6a-unknown-payload",
+   "name": "Long March 6A | Unknown Payload",
+   "mission": "Unknown Payload",
+   "mission_type": "Unknown",
+   "mission_description": "Details TBD.",
+   "orbit": "Unknown",
+   "vehicle": "Long March 6A",
+   "vehicle_family": "Long March",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "provider_abbrev": "CASC",
+   "site": {
+    "name": "Taiyuan Satellite Launch Center, People's Republic of China",
+    "timezone": "Asia/Shanghai",
+    "country": "China"
+   },
+   "pad": {
+    "name": "Launch Complex 9A",
+    "latitude": 38.8583,
+    "longitude": 111.5802
+   },
+   "status": {
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go",
+    "description": "Current T-0 confirmed by official or reliable sources.",
+    "kind": "scheduled"
+   },
+   "net": "2026-12-18T17:10:00.000Z",
+   "precision": {
+    "kind": "hour",
+    "exact": true,
+    "dated": true,
+    "countdown": true,
+    "id": 2,
+    "name": "Hour"
+   },
+   "window": {
+    "start": "2026-12-18T17:04:00.000Z",
+    "end": "2026-12-18T17:25:00.000Z"
+   },
+   "last_updated": "2026-12-14T07:36:06.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/71b49ac5-941f-4804-9943-e9346877914a/",
     "info": [],
     "webcast": []
    },
@@ -656,13 +707,7 @@
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "postponed",
-    "previous_net": "2026-12-23T00:00:00.000Z",
-    "previous_status": "To Be Determined",
-    "delta_minutes": 584,
-    "detected_at": "2026-12-14T07:03:51.016Z"
-   }
+   "change": null
   },
   {
    "id": "0196fba7-dd6c-4ba0-bf71-e1460930ffde",
