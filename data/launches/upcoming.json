@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-15T11:40:56.875Z",
+ "generated_at": "2026-12-15T13:41:59.721Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,12 +18,12 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-15T11:40:56.875Z",
-  "sha256": "30ace86eca43490b1712a978455be8707a7c3f05830562eb5a45eaeb23365ba9",
+  "retrieved_at": "2026-12-15T13:41:59.721Z",
+  "sha256": "ef95024e37fc34c923597ea2c33ca16ec0ec93d15b13ffcc38bc5f3798b30dd5",
   "pages": 1,
   "upstream_count": 75,
   "upstream_records": 75,
-  "announced_total": 472,
+  "announced_total": 471,
   "duplicates_removed": 0
  },
  "stats": {
@@ -34,8 +34,8 @@
    "unconfirmed": 135
   },
   "by_precision": {
-   "second": 1,
-   "minute": 12,
+   "second": 2,
+   "minute": 11,
    "hour": 4,
    "year": 72,
    "quarter": 32,
@@ -49,7 +49,7 @@
   "providers": 30,
   "nearest_net": "2026-12-14T02:10:58.000Z",
   "window_days": 180,
-  "announced_total": 472
+  "announced_total": 471
  },
  "launches": [
   {
@@ -731,26 +731,32 @@
     "description": "Current T-0 confirmed by official or reliable sources.",
     "kind": "scheduled"
    },
-   "net": "2026-12-23T09:44:00.000Z",
+   "net": "2026-12-23T09:44:25.000Z",
    "precision": {
-    "kind": "minute",
+    "kind": "second",
     "exact": true,
     "dated": true,
     "countdown": true,
-    "id": 1,
-    "name": "Minute"
+    "id": 0,
+    "name": "Second"
    },
    "window": {
-    "start": "2026-12-23T09:44:00.000Z",
-    "end": "2026-12-23T09:44:00.000Z"
+    "start": "2026-12-23T09:44:25.000Z",
+    "end": "2026-12-23T09:44:25.000Z"
    },
-   "last_updated": "2026-12-15T10:08:52.000Z",
+   "last_updated": "2026-12-15T13:39:12.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-23T09:44:00.000Z",
+    "previous_status": "Go for Launch",
+    "delta_minutes": 0,
+    "detected_at": "2026-12-15T13:41:59.721Z"
+   }
   },
   {
    "id": "0196fba7-dd6c-4ba0-bf71-e1460930ffde",
