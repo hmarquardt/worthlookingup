@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-15T09:43:08.596Z",
+ "generated_at": "2026-12-15T10:41:48.652Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-15T09:43:08.596Z",
-  "sha256": "f52145cd9fa6b2d5ef7fb7fdc75636187f99e24208bee9524df60dc46d789331",
+  "retrieved_at": "2026-12-15T10:41:48.652Z",
+  "sha256": "30ace86eca43490b1712a978455be8707a7c3f05830562eb5a45eaeb23365ba9",
   "pages": 1,
   "upstream_count": 75,
   "upstream_records": 75,
@@ -30,8 +30,8 @@
   "count": 150,
   "by_status": {
    "success": 3,
-   "scheduled": 11,
-   "unconfirmed": 136
+   "scheduled": 12,
+   "unconfirmed": 135
   },
   "by_precision": {
    "second": 1,
@@ -708,7 +708,7 @@
    "name": "Vega-C | IRIDE 1",
    "mission": "IRIDE 1",
    "mission_type": "Earth Science",
-   "mission_description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six satellites onboard.",
+   "mission_description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
    "orbit": "Sun-Synchronous Orbit",
    "vehicle": "Vega-C",
    "vehicle_family": "Vega",
@@ -725,11 +725,11 @@
     "longitude": -52.775
    },
    "status": {
-    "id": 8,
-    "name": "To Be Confirmed",
-    "abbrev": "TBC",
-    "description": "Awaiting official confirmation - current date is known with some certainty.",
-    "kind": "unconfirmed"
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go",
+    "description": "Current T-0 confirmed by official or reliable sources.",
+    "kind": "scheduled"
    },
    "net": "2026-12-23T09:44:00.000Z",
    "precision": {
@@ -744,13 +744,19 @@
     "start": "2026-12-23T09:44:00.000Z",
     "end": "2026-12-23T09:44:00.000Z"
    },
-   "last_updated": "2026-12-14T06:59:06.000Z",
+   "last_updated": "2026-12-15T10:08:52.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "status",
+    "previous_status": "To Be Confirmed",
+    "previous_net": "2026-12-23T09:44:00.000Z",
+    "delta_minutes": null,
+    "detected_at": "2026-12-15T10:41:48.652Z"
+   }
   },
   {
    "id": "0196fba7-dd6c-4ba0-bf71-e1460930ffde",
