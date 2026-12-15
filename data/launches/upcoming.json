@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-15T17:40:23.470Z",
+ "generated_at": "2026-12-15T18:45:12.302Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-15T17:40:23.470Z",
-  "sha256": "f501e7e613625c1ce4bc972baddb299b822449085fc60179b4008cb4f9190f92",
+  "retrieved_at": "2026-12-15T18:45:12.302Z",
+  "sha256": "6694023290938880b2a221655111fea58273cc5edd0f45d2a0fbfbed3a795a80",
   "pages": 1,
   "upstream_count": 74,
   "upstream_records": 74,
@@ -5568,11 +5568,11 @@
   },
   {
    "id": "a5e81552-ecdd-4d89-b6bd-b594e22ca891",
-   "slug": "new-glenn-blue-ring-1",
-   "name": "New Glenn | Blue Ring-1",
-   "mission": "Blue Ring-1",
+   "slug": "new-glenn-raven-1",
+   "name": "New Glenn | Raven-1",
+   "mission": "Raven-1",
    "mission_type": "Space Situational Awareness",
-   "mission_description": "The first mission of Blue Ring, Blue Origin's all-in-one, high-powered hybrid solar electric and chemical propelled spacecraft, will test the spacecraft's operations in Geostationary Transfer Orbit (GTO), as well as subsequent operations after reaching Geostationary Orbit (GEO). It will carry one of Scout Space's flagship next-generation space domain awareness (SDA) Owl sensors, which is designed…",
+   "mission_description": "The first mission of Raven (formerly known as Blue Ring), Blue Origin's all-in-one, high-powered hybrid solar electric and chemical propelled spacecraft, will test the spacecraft's operations in Geostationary Transfer Orbit (GTO), as well as subsequent operations after reaching Geostationary Orbit (GEO). It will carry one of Scout Space's flagship next-generation space domain awareness (SDA) Owl…",
    "orbit": "Geostationary Transfer Orbit",
    "vehicle": "New Glenn",
    "vehicle_family": "New Glenn",
@@ -5608,7 +5608,7 @@
     "start": "2027-01-31T00:00:00.000Z",
     "end": "2027-01-31T00:00:00.000Z"
    },
-   "last_updated": "2026-11-05T18:10:53.000Z",
+   "last_updated": "2026-12-15T18:21:10.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/a5e81552-ecdd-4d89-b6bd-b594e22ca891/",
     "info": [],
