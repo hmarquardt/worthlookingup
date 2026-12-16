@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-15T23:40:33.655Z",
+ "generated_at": "2026-12-16T00:48:56.706Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,90 +18,39 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-15T23:40:33.655Z",
-  "sha256": "ca2a5604388edb4eaf059c84cd57512bb31467a1662c2c29333e52a01f250850",
+  "retrieved_at": "2026-12-16T00:48:56.706Z",
+  "sha256": "8ffe11428af1b6669d1cce74a345c136d8621bc0d8d455deedd012dee8e9ccc4",
   "pages": 1,
-  "upstream_count": 73,
-  "upstream_records": 73,
+  "upstream_count": 72,
+  "upstream_records": 72,
   "announced_total": 471,
   "duplicates_removed": 0
  },
  "stats": {
-  "count": 148,
+  "count": 147,
   "by_status": {
-   "success": 1,
    "scheduled": 13,
    "unconfirmed": 134
   },
   "by_precision": {
-   "minute": 10,
    "hour": 4,
+   "minute": 9,
    "second": 1,
    "year": 72,
    "quarter": 32,
    "month": 26,
    "day": 3
   },
-  "with_published_time": 15,
-  "with_published_date": 18,
+  "with_published_time": 14,
+  "with_published_date": 17,
   "period_only": 130,
   "sites": 22,
   "providers": 30,
-  "nearest_net": "2026-12-14T12:34:00.000Z",
+  "nearest_net": "2026-12-16T03:15:00.000Z",
   "window_days": 180,
   "announced_total": 471
  },
  "launches": [
-  {
-   "id": "548df42c-ae26-4cc9-921a-f0042941911a",
-   "slug": "electron-insight-in-shining-armor-blacksky-gen-3-6",
-   "name": "Electron | Insight In Shining Armor (BlackSky Gen-3 6)",
-   "mission": "Insight In Shining Armor (BlackSky Gen-3 6)",
-   "mission_type": "Earth Science",
-   "mission_description": "Note: Payload and customer identities were not publicly announced. 6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
-   "orbit": "Low Earth Orbit",
-   "vehicle": "Electron",
-   "vehicle_family": null,
-   "provider": "Rocket Lab",
-   "provider_abbrev": "RL",
-   "site": {
-    "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-    "timezone": "Pacific/Auckland",
-    "country": "New Zealand"
-   },
-   "pad": {
-    "name": "Rocket Lab Launch Complex 1A",
-    "latitude": -39.262833,
-    "longitude": 177.864469
-   },
-   "status": {
-    "id": 3,
-    "name": "Launch Successful",
-    "abbrev": "Success",
-    "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
-    "kind": "success"
-   },
-   "net": "2026-12-14T12:34:00.000Z",
-   "precision": {
-    "kind": "minute",
-    "exact": true,
-    "dated": true,
-    "countdown": true,
-    "id": 1,
-    "name": "Minute"
-   },
-   "window": {
-    "start": "2026-12-14T11:45:00.000Z",
-    "end": "2026-12-14T14:35:00.000Z"
-   },
-   "last_updated": "2026-12-14T22:32:13.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
   {
    "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
    "slug": "kinetica-1-unknown-payload",
