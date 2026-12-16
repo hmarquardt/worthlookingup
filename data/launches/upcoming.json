@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-16T11:39:43.349Z",
+ "generated_at": "2026-12-16T15:38:52.718Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-16T11:39:43.349Z",
-  "sha256": "88280c035013b88b7c7339d4fb2e815091c129ecd5752e4024fe8836390b9cb8",
+  "retrieved_at": "2026-12-16T15:38:52.718Z",
+  "sha256": "41c96f4cfea92cb1cccc5f3b6184646c4f08a894a00062b92b325913c223780e",
   "pages": 1,
   "upstream_count": 72,
   "upstream_records": 72,
@@ -58,7 +58,7 @@
    "name": "Kinetica 1 | 2 satellites",
    "mission": "2 satellites",
    "mission_type": "Earth Science",
-   "mission_description": "2 satellites launched on ride-share to 530 km, 55° LEO: * Taijing-6 * China Mobile 03",
+   "mission_description": "2 satellites launched on ride-share to 530 km, 55° LEO: * Taijing-6 SAR Earth observation satellite * China Mobile 03 prototype LEO communications satellite",
    "orbit": "Low Earth Orbit",
    "vehicle": "Kinetica 1",
    "vehicle_family": null,
@@ -94,7 +94,7 @@
     "start": "2026-12-16T03:11:00.000Z",
     "end": "2026-12-16T04:26:00.000Z"
    },
-   "last_updated": "2026-12-16T03:58:17.000Z",
+   "last_updated": "2026-12-16T15:14:07.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/987c220c-0e1f-41ed-95b4-5980efa8e907/",
     "info": [],
