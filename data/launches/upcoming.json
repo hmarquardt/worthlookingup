@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-16T15:38:52.718Z",
+ "generated_at": "2026-12-16T16:39:09.501Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-16T15:38:52.718Z",
-  "sha256": "41c96f4cfea92cb1cccc5f3b6184646c4f08a894a00062b92b325913c223780e",
+  "retrieved_at": "2026-12-16T16:39:09.501Z",
+  "sha256": "39321b8e5cbeb22ac61c00790ec98a7330373dc01407086ea91495f2dc47d5e7",
   "pages": 1,
   "upstream_count": 72,
   "upstream_records": 72,
@@ -34,9 +34,9 @@
    "unconfirmed": 134
   },
   "by_precision": {
-   "minute": 11,
+   "minute": 10,
    "hour": 3,
-   "second": 1,
+   "second": 2,
    "year": 71,
    "quarter": 32,
    "month": 26,
@@ -181,26 +181,32 @@
     "description": "Current T-0 confirmed by official or reliable sources.",
     "kind": "scheduled"
    },
-   "net": "2026-12-17T02:21:00.000Z",
+   "net": "2026-12-17T02:25:37.000Z",
    "precision": {
-    "kind": "minute",
+    "kind": "second",
     "exact": true,
     "dated": true,
     "countdown": true,
-    "id": 1,
-    "name": "Minute"
+    "id": 0,
+    "name": "Second"
    },
    "window": {
     "start": "2026-12-17T02:21:00.000Z",
     "end": "2026-12-17T06:21:00.000Z"
    },
-   "last_updated": "2026-12-13T22:28:44.000Z",
+   "last_updated": "2026-12-16T15:57:28.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/05ffd064-8ad7-417e-a36c-905f046c602f/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-17T02:21:00.000Z",
+    "previous_status": "Go for Launch",
+    "delta_minutes": 5,
+    "detected_at": "2026-12-16T16:39:09.501Z"
+   }
   },
   {
    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -394,7 +400,7 @@
     "start": "2026-12-19T16:35:00.000Z",
     "end": "2026-12-19T20:35:00.000Z"
    },
-   "last_updated": "2026-12-13T22:29:21.000Z",
+   "last_updated": "2026-12-16T16:35:21.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
     "info": [],
