@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-16T00:48:56.706Z",
+ "generated_at": "2026-12-16T01:40:22.323Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-16T00:48:56.706Z",
-  "sha256": "8ffe11428af1b6669d1cce74a345c136d8621bc0d8d455deedd012dee8e9ccc4",
+  "retrieved_at": "2026-12-16T01:40:22.323Z",
+  "sha256": "5dc64a009920a5e48a2fb49a4ef2e2ae66e3a3bbb1d5ac97e4e6c67cd72736ed",
   "pages": 1,
   "upstream_count": 72,
   "upstream_records": 72,
@@ -34,16 +34,16 @@
   },
   "by_precision": {
    "hour": 4,
-   "minute": 9,
+   "minute": 10,
    "second": 1,
-   "year": 72,
+   "year": 71,
    "quarter": 32,
    "month": 26,
    "day": 3
   },
-  "with_published_time": 14,
-  "with_published_date": 17,
-  "period_only": 130,
+  "with_published_time": 15,
+  "with_published_date": 18,
+  "period_only": 129,
   "sites": 22,
   "providers": 30,
   "nearest_net": "2026-12-16T03:15:00.000Z",
@@ -500,6 +500,62 @@
     "webcast": []
    },
    "change": null
+  },
+  {
+   "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
+   "slug": "electron-loxsat-1",
+   "name": "Electron | LOXSAT 1",
+   "mission": "LOXSAT 1",
+   "mission_type": "Technology",
+   "mission_description": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program. The system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta Sp…",
+   "orbit": "Low Earth Orbit",
+   "vehicle": "Electron",
+   "vehicle_family": null,
+   "provider": "Rocket Lab",
+   "provider_abbrev": "RL",
+   "site": {
+    "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+    "timezone": "Pacific/Auckland",
+    "country": "New Zealand"
+   },
+   "pad": {
+    "name": "Unknown Pad",
+    "latitude": -39.260881,
+    "longitude": 177.865826
+   },
+   "status": {
+    "id": 8,
+    "name": "To Be Confirmed",
+    "abbrev": "TBC",
+    "description": "Awaiting official confirmation - current date is known with some certainty.",
+    "kind": "unconfirmed"
+   },
+   "net": "2026-12-21T01:45:00.000Z",
+   "precision": {
+    "kind": "minute",
+    "exact": true,
+    "dated": true,
+    "countdown": true,
+    "id": 1,
+    "name": "Minute"
+   },
+   "window": {
+    "start": "2026-12-21T01:45:00.000Z",
+    "end": "2026-12-21T01:45:00.000Z"
+   },
+   "last_updated": "2026-12-16T00:55:49.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/599ba2df-7483-4b2f-a083-2b5ddc06e069/",
+    "info": [],
+    "webcast": []
+   },
+   "change": {
+    "kind": "advanced",
+    "previous_net": "2026-12-31T00:00:00.000Z",
+    "previous_status": "To Be Determined",
+    "delta_minutes": -14295,
+    "detected_at": "2026-12-16T01:40:22.323Z"
+   }
   },
   {
    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
@@ -2250,56 +2306,6 @@
    "last_updated": "2025-11-14T15:27:42.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/581d1d85-bbe8-48f1-9dac-5b4e63503896/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
-  {
-   "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
-   "slug": "electron-loxsat-1",
-   "name": "Electron | LOXSAT 1",
-   "mission": "LOXSAT 1",
-   "mission_type": "Technology",
-   "mission_description": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program. The system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta Sp…",
-   "orbit": "Low Earth Orbit",
-   "vehicle": "Electron",
-   "vehicle_family": null,
-   "provider": "Rocket Lab",
-   "provider_abbrev": "RL",
-   "site": {
-    "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-    "timezone": "Pacific/Auckland",
-    "country": "New Zealand"
-   },
-   "pad": {
-    "name": "Unknown Pad",
-    "latitude": -39.260881,
-    "longitude": 177.865826
-   },
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD",
-    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
-    "kind": "unconfirmed"
-   },
-   "net": "2026-12-31T00:00:00.000Z",
-   "precision": {
-    "kind": "year",
-    "exact": false,
-    "dated": false,
-    "countdown": false,
-    "id": 14,
-    "name": "Year"
-   },
-   "window": {
-    "start": "2026-12-31T00:00:00.000Z",
-    "end": "2026-12-31T00:00:00.000Z"
-   },
-   "last_updated": "2026-09-19T04:23:05.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/599ba2df-7483-4b2f-a083-2b5ddc06e069/",
     "info": [],
     "webcast": []
    },
