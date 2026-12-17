@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-17T06:41:55.709Z",
+ "generated_at": "2026-12-17T07:39:17.044Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,7 +18,7 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-17T06:41:55.709Z",
+  "retrieved_at": "2026-12-17T07:39:17.044Z",
   "sha256": "c5aabe95a3d11418ddf3b760b9c9490ce00228d5cb15a07dc244d3ac851d4498",
   "pages": 1,
   "upstream_count": 72,
@@ -201,13 +201,7 @@
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "status",
-    "previous_status": "Go for Launch",
-    "previous_net": "2026-12-17T06:19:16.000Z",
-    "delta_minutes": null,
-    "detected_at": "2026-12-17T06:41:55.709Z"
-   }
+   "change": null
   },
   {
    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
