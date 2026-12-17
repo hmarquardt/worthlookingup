@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-17T14:39:01.822Z",
+ "generated_at": "2026-12-17T15:38:52.361Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,24 +18,24 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-17T14:39:01.822Z",
-  "sha256": "03d71dd0f5c82a96f6bb3e04274d723b528328c59e4f9ac3697e1016c584da36",
+  "retrieved_at": "2026-12-17T15:38:52.361Z",
+  "sha256": "afebea30875000167e1b8a494aa76e045f409ce0d50a6ff9b3936ddef447af9d",
   "pages": 1,
-  "upstream_count": 72,
-  "upstream_records": 72,
+  "upstream_count": 71,
+  "upstream_records": 71,
   "announced_total": 471,
   "duplicates_removed": 0
  },
  "stats": {
-  "count": 147,
+  "count": 146,
   "by_status": {
-   "success": 2,
    "unknown": 1,
+   "success": 1,
    "scheduled": 10,
    "unconfirmed": 134
   },
   "by_precision": {
-   "minute": 11,
+   "minute": 10,
    "second": 2,
    "hour": 2,
    "year": 71,
@@ -43,66 +43,16 @@
    "month": 26,
    "day": 3
   },
-  "with_published_time": 15,
-  "with_published_date": 18,
+  "with_published_time": 14,
+  "with_published_date": 17,
   "period_only": 129,
   "sites": 22,
-  "providers": 30,
-  "nearest_net": "2026-12-16T03:21:00.000Z",
+  "providers": 29,
+  "nearest_net": "2026-12-16T20:39:00.000Z",
   "window_days": 180,
   "announced_total": 471
  },
  "launches": [
-  {
-   "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
-   "slug": "kinetica-1-2-satellites",
-   "name": "Kinetica 1 | 2 satellites",
-   "mission": "2 satellites",
-   "mission_type": "Earth Science",
-   "mission_description": "2 satellites launched on ride-share to 530 km, 55° LEO: * Taijing-6 SAR Earth observation satellite * China Mobile 03 prototype LEO communications satellite",
-   "orbit": "Low Earth Orbit",
-   "vehicle": "Kinetica 1",
-   "vehicle_family": null,
-   "provider": "CAS Space",
-   "provider_abbrev": "CAS",
-   "site": {
-    "name": "Haiyang Oriental Spaceport",
-    "timezone": "Asia/Shanghai",
-    "country": "China"
-   },
-   "pad": {
-    "name": "Yellow Sea (launch location 6)",
-    "latitude": 35.15,
-    "longitude": 120.766667
-   },
-   "status": {
-    "id": 3,
-    "name": "Launch Successful",
-    "abbrev": "Success",
-    "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
-    "kind": "success"
-   },
-   "net": "2026-12-16T03:21:00.000Z",
-   "precision": {
-    "kind": "minute",
-    "exact": true,
-    "dated": true,
-    "countdown": true,
-    "id": 1,
-    "name": "Minute"
-   },
-   "window": {
-    "start": "2026-12-16T03:11:00.000Z",
-    "end": "2026-12-16T04:26:00.000Z"
-   },
-   "last_updated": "2026-12-16T17:42:20.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/987c220c-0e1f-41ed-95b4-5980efa8e907/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
   {
    "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
    "slug": "haste-blizzard",
