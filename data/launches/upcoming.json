@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-17T17:39:09.910Z",
+ "generated_at": "2026-12-17T18:38:49.757Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-17T17:39:09.910Z",
-  "sha256": "afebea30875000167e1b8a494aa76e045f409ce0d50a6ff9b3936ddef447af9d",
+  "retrieved_at": "2026-12-17T18:38:49.757Z",
+  "sha256": "da0e57b041ac9bfb92a08f27ee1a54016b7d2c58ff732b4c9d6193e383d014e6",
   "pages": 1,
   "upstream_count": 71,
   "upstream_records": 71,
@@ -35,15 +35,15 @@
    "unconfirmed": 134
   },
   "by_precision": {
-   "minute": 10,
+   "minute": 11,
    "second": 2,
    "hour": 2,
    "year": 71,
    "quarter": 32,
    "month": 26,
-   "day": 3
+   "day": 2
   },
-  "with_published_time": 14,
+  "with_published_time": 15,
   "with_published_date": 17,
   "period_only": 129,
   "sites": 22,
@@ -195,7 +195,7 @@
     "start": "2026-12-18T00:36:00.000Z",
     "end": "2026-12-18T00:36:00.000Z"
    },
-   "last_updated": "2026-12-15T00:36:06.000Z",
+   "last_updated": "2026-12-17T18:24:25.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/",
     "info": [],
@@ -5139,32 +5139,38 @@
     "longitude": -80.58303644
    },
    "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD",
-    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "id": 8,
+    "name": "To Be Confirmed",
+    "abbrev": "TBC",
+    "description": "Awaiting official confirmation - current date is known with some certainty.",
     "kind": "unconfirmed"
    },
-   "net": "2027-01-14T00:00:00.000Z",
+   "net": "2027-01-19T19:35:00.000Z",
    "precision": {
-    "kind": "day",
-    "exact": false,
+    "kind": "minute",
+    "exact": true,
     "dated": true,
-    "countdown": false,
-    "id": 5,
-    "name": "Day"
+    "countdown": true,
+    "id": 1,
+    "name": "Minute"
    },
    "window": {
-    "start": "2027-01-14T00:00:00.000Z",
-    "end": "2027-01-14T00:00:00.000Z"
+    "start": "2027-01-19T19:35:00.000Z",
+    "end": "2027-01-19T19:35:00.000Z"
    },
-   "last_updated": "2026-10-06T23:27:12.000Z",
+   "last_updated": "2026-12-17T18:23:38.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2027-01-14T00:00:00.000Z",
+    "previous_status": "To Be Determined",
+    "delta_minutes": 8375,
+    "detected_at": "2026-12-17T18:38:49.757Z"
+   }
   },
   {
    "id": "7149bbf6-bf27-4115-bb19-8c7c7b93fad9",
@@ -5412,56 +5418,6 @@
    "last_updated": "2026-02-24T17:09:27.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/542a51bb-2351-48b9-98c5-9db130fb4c29/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
-  {
-   "id": "a5e81552-ecdd-4d89-b6bd-b594e22ca891",
-   "slug": "new-glenn-raven-1",
-   "name": "New Glenn | Raven-1",
-   "mission": "Raven-1",
-   "mission_type": "Space Situational Awareness",
-   "mission_description": "The first mission of Raven (formerly known as Blue Ring), Blue Origin's all-in-one, high-powered hybrid solar electric and chemical propelled spacecraft, will test the spacecraft's operations in Geostationary Transfer Orbit (GTO), as well as subsequent operations after reaching Geostationary Orbit (GEO). It will carry one of Scout Space's flagship next-generation space domain awareness (SDA) Owl…",
-   "orbit": "Geostationary Transfer Orbit",
-   "vehicle": "New Glenn",
-   "vehicle_family": "New Glenn",
-   "provider": "Blue Origin",
-   "provider_abbrev": "BO",
-   "site": {
-    "name": "Cape Canaveral SFS, FL, USA",
-    "timezone": "America/New_York",
-    "country": "United States of America"
-   },
-   "pad": {
-    "name": "Launch Complex 36A",
-    "latitude": 28.4705556,
-    "longitude": -80.542194
-   },
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD",
-    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
-    "kind": "unconfirmed"
-   },
-   "net": "2027-01-31T00:00:00.000Z",
-   "precision": {
-    "kind": "month",
-    "exact": false,
-    "dated": false,
-    "countdown": false,
-    "id": 7,
-    "name": "Month"
-   },
-   "window": {
-    "start": "2027-01-31T00:00:00.000Z",
-    "end": "2027-01-31T00:00:00.000Z"
-   },
-   "last_updated": "2026-12-15T18:21:10.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/a5e81552-ecdd-4d89-b6bd-b594e22ca891/",
     "info": [],
     "webcast": []
    },
@@ -6016,6 +5972,62 @@
     "webcast": []
    },
    "change": null
+  },
+  {
+   "id": "a5e81552-ecdd-4d89-b6bd-b594e22ca891",
+   "slug": "new-glenn-raven-1",
+   "name": "New Glenn | Raven-1",
+   "mission": "Raven-1",
+   "mission_type": "Space Situational Awareness",
+   "mission_description": "The first mission of Raven (formerly known as Blue Ring), Blue Origin's all-in-one, high-powered hybrid solar electric and chemical propelled spacecraft, will test the spacecraft's operations in Geostationary Transfer Orbit (GTO), as well as subsequent operations after reaching Geostationary Orbit (GEO). It will carry one of Scout Space's flagship next-generation space domain awareness (SDA) Owl…",
+   "orbit": "Geostationary Transfer Orbit",
+   "vehicle": "New Glenn",
+   "vehicle_family": "New Glenn",
+   "provider": "Blue Origin",
+   "provider_abbrev": "BO",
+   "site": {
+    "name": "Cape Canaveral SFS, FL, USA",
+    "timezone": "America/New_York",
+    "country": "United States of America"
+   },
+   "pad": {
+    "name": "Launch Complex 36A",
+    "latitude": 28.4705556,
+    "longitude": -80.542194
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-02-28T00:00:00.000Z",
+   "precision": {
+    "kind": "month",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "id": 7,
+    "name": "Month"
+   },
+   "window": {
+    "start": "2027-02-28T00:00:00.000Z",
+    "end": "2027-02-28T00:00:00.000Z"
+   },
+   "last_updated": "2026-12-17T18:12:45.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/a5e81552-ecdd-4d89-b6bd-b594e22ca891/",
+    "info": [],
+    "webcast": []
+   },
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2027-01-31T00:00:00.000Z",
+    "previous_status": "To Be Determined",
+    "delta_minutes": 40320,
+    "detected_at": "2026-12-17T18:38:49.757Z"
+   }
   },
   {
    "id": "c71bc50d-de5f-48ea-8a74-0503871eaaf7",
