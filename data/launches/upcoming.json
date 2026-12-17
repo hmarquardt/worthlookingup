@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-17T18:38:49.757Z",
+ "generated_at": "2026-12-17T19:39:20.251Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,39 +18,39 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-17T18:38:49.757Z",
-  "sha256": "da0e57b041ac9bfb92a08f27ee1a54016b7d2c58ff732b4c9d6193e383d014e6",
+  "retrieved_at": "2026-12-17T19:39:20.251Z",
+  "sha256": "dd0df232bd9144ba655d61627ff76d9aa87defabf9c129eb2b42eeb954311d4e",
   "pages": 1,
   "upstream_count": 71,
   "upstream_records": 71,
-  "announced_total": 471,
+  "announced_total": null,
   "duplicates_removed": 0
  },
  "stats": {
-  "count": 146,
+  "count": 150,
   "by_status": {
    "unknown": 1,
    "success": 1,
-   "scheduled": 10,
-   "unconfirmed": 134
+   "scheduled": 13,
+   "unconfirmed": 135
   },
   "by_precision": {
    "minute": 11,
    "second": 2,
-   "hour": 2,
+   "hour": 6,
    "year": 71,
    "quarter": 32,
    "month": 26,
    "day": 2
   },
-  "with_published_time": 15,
-  "with_published_date": 17,
+  "with_published_time": 19,
+  "with_published_date": 21,
   "period_only": 129,
-  "sites": 22,
-  "providers": 29,
+  "sites": 23,
+  "providers": 30,
   "nearest_net": "2026-12-16T20:39:00.000Z",
   "window_days": 180,
-  "announced_total": 471
+  "announced_total": null
  },
  "launches": [
   {
@@ -426,13 +426,13 @@
     "longitude": 110.930753
    },
    "status": {
-    "id": 8,
-    "name": "To Be Confirmed",
-    "abbrev": "TBC",
-    "description": "Awaiting official confirmation - current date is known with some certainty.",
-    "kind": "unconfirmed"
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go",
+    "description": "Current T-0 confirmed by official or reliable sources.",
+    "kind": "scheduled"
    },
-   "net": "2026-12-20T23:00:00.000Z",
+   "net": "2026-12-21T00:40:00.000Z",
    "precision": {
     "kind": "hour",
     "exact": true,
@@ -442,16 +442,22 @@
     "name": "Hour"
    },
    "window": {
-    "start": "2026-12-20T23:00:00.000Z",
-    "end": "2026-12-21T02:00:00.000Z"
+    "start": "2026-12-21T00:35:00.000Z",
+    "end": "2026-12-21T01:00:00.000Z"
    },
-   "last_updated": "2026-12-09T16:04:13.000Z",
+   "last_updated": "2026-12-17T18:46:28.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/b6d8c3ba-e676-4366-b3fe-5769486a91ce/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-20T23:00:00.000Z",
+    "previous_status": "To Be Confirmed",
+    "delta_minutes": 100,
+    "detected_at": "2026-12-17T19:39:20.251Z"
+   }
   },
   {
    "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
@@ -498,6 +504,56 @@
    "last_updated": "2026-12-16T00:55:49.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/599ba2df-7483-4b2f-a083-2b5ddc06e069/",
+    "info": [],
+    "webcast": []
+   },
+   "change": null
+  },
+  {
+   "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
+   "slug": "kuaizhou-11-unknown-payload",
+   "name": "Kuaizhou 11 | Unknown Payload",
+   "mission": "Unknown Payload",
+   "mission_type": "Unknown",
+   "mission_description": "Details TBD.",
+   "orbit": "Unknown",
+   "vehicle": "Kuaizhou 11",
+   "vehicle_family": "Kuaizhou",
+   "provider": "ExPace",
+   "provider_abbrev": "EP",
+   "site": {
+    "name": "Jiuquan Satellite Launch Center, People's Republic of China",
+    "timezone": "Asia/Shanghai",
+    "country": "China"
+   },
+   "pad": {
+    "name": "Launch Area 95A",
+    "latitude": 40.969117,
+    "longitude": 100.343333
+   },
+   "status": {
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go",
+    "description": "Current T-0 confirmed by official or reliable sources.",
+    "kind": "scheduled"
+   },
+   "net": "2026-12-21T18:35:00.000Z",
+   "precision": {
+    "kind": "hour",
+    "exact": true,
+    "dated": true,
+    "countdown": true,
+    "id": 2,
+    "name": "Hour"
+   },
+   "window": {
+    "start": "2026-12-21T18:28:00.000Z",
+    "end": "2026-12-21T18:50:00.000Z"
+   },
+   "last_updated": "2026-12-17T19:06:39.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/",
     "info": [],
     "webcast": []
    },
@@ -598,6 +654,156 @@
    "last_updated": "2026-12-15T14:23:58.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
+    "info": [],
+    "webcast": []
+   },
+   "change": null
+  },
+  {
+   "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
+   "slug": "long-march-2c-unknown-payload",
+   "name": "Long March 2C | Unknown Payload",
+   "mission": "Unknown Payload",
+   "mission_type": "Unknown",
+   "mission_description": "Details TBD.",
+   "orbit": "Unknown",
+   "vehicle": "Long March 2C",
+   "vehicle_family": "Long March",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "provider_abbrev": "CASC",
+   "site": {
+    "name": "Xichang Satellite Launch Center, People's Republic of China",
+    "timezone": "Asia/Shanghai",
+    "country": "China"
+   },
+   "pad": {
+    "name": "Launch Complex 3 (LC-3/LA-1)",
+    "latitude": 28.247059,
+    "longitude": 102.029008
+   },
+   "status": {
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go",
+    "description": "Current T-0 confirmed by official or reliable sources.",
+    "kind": "scheduled"
+   },
+   "net": "2026-12-24T14:25:00.000Z",
+   "precision": {
+    "kind": "hour",
+    "exact": true,
+    "dated": true,
+    "countdown": true,
+    "id": 2,
+    "name": "Hour"
+   },
+   "window": {
+    "start": "2026-12-24T14:21:00.000Z",
+    "end": "2026-12-24T14:46:00.000Z"
+   },
+   "last_updated": "2026-12-17T19:06:47.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/",
+    "info": [],
+    "webcast": []
+   },
+   "change": null
+  },
+  {
+   "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
+   "slug": "long-march-4b-unknown-payload",
+   "name": "Long March 4B | Unknown Payload",
+   "mission": "Unknown Payload",
+   "mission_type": "Unknown",
+   "mission_description": "Details TBD.",
+   "orbit": "Unknown",
+   "vehicle": "Long March 4B",
+   "vehicle_family": "Long March",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "provider_abbrev": "CASC",
+   "site": {
+    "name": "Jiuquan Satellite Launch Center, People's Republic of China",
+    "timezone": "Asia/Shanghai",
+    "country": "China"
+   },
+   "pad": {
+    "name": "Launch Area 94 (SLS-2 / 603)",
+    "latitude": 40.960482,
+    "longitude": 100.298059
+   },
+   "status": {
+    "id": 8,
+    "name": "To Be Confirmed",
+    "abbrev": "TBC",
+    "description": "Awaiting official confirmation - current date is known with some certainty.",
+    "kind": "unconfirmed"
+   },
+   "net": "2026-12-26T10:00:00.000Z",
+   "precision": {
+    "kind": "hour",
+    "exact": true,
+    "dated": true,
+    "countdown": true,
+    "id": 2,
+    "name": "Hour"
+   },
+   "window": {
+    "start": "2026-12-26T10:00:00.000Z",
+    "end": "2026-12-26T13:00:00.000Z"
+   },
+   "last_updated": "2026-12-17T19:06:55.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/",
+    "info": [],
+    "webcast": []
+   },
+   "change": null
+  },
+  {
+   "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
+   "slug": "long-march-12-satnet-leo-group-tbd",
+   "name": "Long March 12 | SatNet LEO Group TBD?",
+   "mission": "SatNet LEO Group TBD?",
+   "mission_type": "Communications",
+   "mission_description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group. The constellation will eventually consists of 13000 satellites.",
+   "orbit": "Low Earth Orbit",
+   "vehicle": "Long March 12",
+   "vehicle_family": "Long March",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "provider_abbrev": "CASC",
+   "site": {
+    "name": "Wenchang Space Launch Site, People's Republic of China",
+    "timezone": "Asia/Shanghai",
+    "country": "China"
+   },
+   "pad": {
+    "name": "Commercial LC-2",
+    "latitude": 19.59755,
+    "longitude": 110.936481
+   },
+   "status": {
+    "id": 8,
+    "name": "To Be Confirmed",
+    "abbrev": "TBC",
+    "description": "Awaiting official confirmation - current date is known with some certainty.",
+    "kind": "unconfirmed"
+   },
+   "net": "2026-12-28T20:00:00.000Z",
+   "precision": {
+    "kind": "hour",
+    "exact": true,
+    "dated": true,
+    "countdown": true,
+    "id": 2,
+    "name": "Hour"
+   },
+   "window": {
+    "start": "2026-12-28T20:00:00.000Z",
+    "end": "2026-12-28T23:00:00.000Z"
+   },
+   "last_updated": "2026-12-17T19:07:02.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/2827cda3-4066-4607-a3f5-2baac564cafd/",
     "info": [],
     "webcast": []
    },
@@ -5164,13 +5370,7 @@
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "postponed",
-    "previous_net": "2027-01-14T00:00:00.000Z",
-    "previous_status": "To Be Determined",
-    "delta_minutes": 8375,
-    "detected_at": "2026-12-17T18:38:49.757Z"
-   }
+   "change": null
   },
   {
    "id": "7149bbf6-bf27-4115-bb19-8c7c7b93fad9",
@@ -6021,13 +6221,7 @@
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "postponed",
-    "previous_net": "2027-01-31T00:00:00.000Z",
-    "previous_status": "To Be Determined",
-    "delta_minutes": 40320,
-    "detected_at": "2026-12-17T18:38:49.757Z"
-   }
+   "change": null
   },
   {
    "id": "c71bc50d-de5f-48ea-8a74-0503871eaaf7",
