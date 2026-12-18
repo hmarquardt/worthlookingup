@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-18T14:39:06.087Z",
+ "generated_at": "2026-12-18T15:39:02.021Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-18T14:39:06.087Z",
-  "sha256": "5cd20d0637c6e92ea04e6c252440c7a42f02fcd0ae1c77bc8f4c74c5b97b5bca",
+  "retrieved_at": "2026-12-18T15:39:02.021Z",
+  "sha256": "f0d4c1e41885d01d1d25d6db1857980e35f5a58c79e4cbcebd2b7dc680c8d43c",
   "pages": 1,
   "upstream_count": 65,
   "upstream_records": 65,
@@ -1551,13 +1551,7 @@
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "postponed",
-    "previous_net": "2026-12-19T00:37:05.000Z",
-    "previous_status": "To Be Confirmed",
-    "delta_minutes": 17243,
-    "detected_at": "2026-12-18T14:39:06.087Z"
-   }
+   "change": null
   },
   {
    "id": "280fba47-8e6e-4a4f-8bdd-b9687d99a9c5",
@@ -5213,19 +5207,13 @@
     "start": "2027-01-03T08:50:00.000Z",
     "end": "2027-01-03T12:50:00.000Z"
    },
-   "last_updated": "2026-12-18T14:15:06.000Z",
+   "last_updated": "2026-12-18T14:49:18.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/",
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "postponed",
-    "previous_net": "2026-12-31T00:00:00.000Z",
-    "previous_status": "To Be Determined",
-    "delta_minutes": 4850,
-    "detected_at": "2026-12-18T14:39:06.087Z"
-   }
+   "change": null
   },
   {
    "id": "21561fba-dc41-41b3-9d18-e13339fc3396",
@@ -5319,7 +5307,7 @@
     "start": "2027-01-19T19:35:00.000Z",
     "end": "2027-01-19T19:35:00.000Z"
    },
-   "last_updated": "2026-12-17T18:23:38.000Z",
+   "last_updated": "2026-12-18T14:58:50.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/",
     "info": [],
@@ -7140,13 +7128,7 @@
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "postponed",
-    "previous_net": "2026-12-31T00:00:00.000Z",
-    "previous_status": "To Be Determined",
-    "delta_minutes": 129600,
-    "detected_at": "2026-12-18T14:39:06.087Z"
-   }
+   "change": null
   },
   {
    "id": "dfac5ab7-7017-454f-b6cf-eeed277a97b5",
@@ -7299,13 +7281,7 @@
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "postponed",
-    "previous_net": "2026-12-31T00:00:00.000Z",
-    "previous_status": "To Be Determined",
-    "delta_minutes": 129600,
-    "detected_at": "2026-12-18T14:39:06.087Z"
-   }
+   "change": null
   },
   {
    "id": "eda0f3bb-3a5e-438f-bdba-9dab2a86c281",
