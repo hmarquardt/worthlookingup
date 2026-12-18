@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-18T01:39:46.759Z",
+ "generated_at": "2026-12-18T02:38:58.883Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-18T01:39:46.759Z",
-  "sha256": "571ba65630e27e0c5473a192011c9d2080b2094b0869832def913ef55a409bc4",
+  "retrieved_at": "2026-12-18T02:38:58.883Z",
+  "sha256": "7b828064176cf782a9e702dc0eddc18e1e47eb62a51ed5356dc34c04a8ca7559",
   "pages": 1,
   "upstream_count": 71,
   "upstream_records": 71,
@@ -351,13 +351,7 @@
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "postponed",
-    "previous_net": "2026-12-19T16:35:00.000Z",
-    "previous_status": "Go for Launch",
-    "delta_minutes": 1690,
-    "detected_at": "2026-12-18T01:39:46.759Z"
-   }
+   "change": null
   },
   {
    "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
@@ -460,62 +454,6 @@
    "change": null
   },
   {
-   "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
-   "slug": "electron-loxsat-1",
-   "name": "Electron | LOXSAT 1",
-   "mission": "LOXSAT 1",
-   "mission_type": "Technology",
-   "mission_description": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program. The system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta Sp…",
-   "orbit": "Low Earth Orbit",
-   "vehicle": "Electron",
-   "vehicle_family": null,
-   "provider": "Rocket Lab",
-   "provider_abbrev": "RL",
-   "site": {
-    "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-    "timezone": "Pacific/Auckland",
-    "country": "New Zealand"
-   },
-   "pad": {
-    "name": "Unknown Pad",
-    "latitude": -39.260881,
-    "longitude": 177.865826
-   },
-   "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go",
-    "description": "Current T-0 confirmed by official or reliable sources.",
-    "kind": "scheduled"
-   },
-   "net": "2026-12-21T01:45:00.000Z",
-   "precision": {
-    "kind": "minute",
-    "exact": true,
-    "dated": true,
-    "countdown": true,
-    "id": 1,
-    "name": "Minute"
-   },
-   "window": {
-    "start": "2026-12-21T01:45:00.000Z",
-    "end": "2026-12-21T01:45:00.000Z"
-   },
-   "last_updated": "2026-12-18T00:51:39.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/599ba2df-7483-4b2f-a083-2b5ddc06e069/",
-    "info": [],
-    "webcast": []
-   },
-   "change": {
-    "kind": "status",
-    "previous_status": "To Be Confirmed",
-    "previous_net": "2026-12-21T01:45:00.000Z",
-    "delta_minutes": null,
-    "detected_at": "2026-12-18T01:39:46.759Z"
-   }
-  },
-  {
    "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
    "slug": "kuaizhou-11-unknown-payload",
    "name": "Kuaizhou 11 | Unknown Payload",
@@ -564,6 +502,62 @@
     "webcast": []
    },
    "change": null
+  },
+  {
+   "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
+   "slug": "electron-loxsat-1",
+   "name": "Electron | LOXSAT 1",
+   "mission": "LOXSAT 1",
+   "mission_type": "Technology",
+   "mission_description": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program. The system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta Sp…",
+   "orbit": "Low Earth Orbit",
+   "vehicle": "Electron",
+   "vehicle_family": null,
+   "provider": "Rocket Lab",
+   "provider_abbrev": "RL",
+   "site": {
+    "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+    "timezone": "Pacific/Auckland",
+    "country": "New Zealand"
+   },
+   "pad": {
+    "name": "Unknown Pad",
+    "latitude": -39.260881,
+    "longitude": 177.865826
+   },
+   "status": {
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go",
+    "description": "Current T-0 confirmed by official or reliable sources.",
+    "kind": "scheduled"
+   },
+   "net": "2026-12-22T01:45:00.000Z",
+   "precision": {
+    "kind": "minute",
+    "exact": true,
+    "dated": true,
+    "countdown": true,
+    "id": 1,
+    "name": "Minute"
+   },
+   "window": {
+    "start": "2026-12-22T01:45:00.000Z",
+    "end": "2026-12-22T01:45:00.000Z"
+   },
+   "last_updated": "2026-12-18T01:51:21.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/599ba2df-7483-4b2f-a083-2b5ddc06e069/",
+    "info": [],
+    "webcast": []
+   },
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-21T01:45:00.000Z",
+    "previous_status": "Go for Launch",
+    "delta_minutes": 1440,
+    "detected_at": "2026-12-18T02:38:58.883Z"
+   }
   },
   {
    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
