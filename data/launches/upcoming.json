@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-18T06:43:24.122Z",
+ "generated_at": "2026-12-18T09:39:01.977Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,91 +18,40 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-18T06:43:24.122Z",
-  "sha256": "7f63109006438ecb3b2b956f19890a2f5a6204fdb72a709224c87ea9ac1dc704",
+  "retrieved_at": "2026-12-18T09:39:01.977Z",
+  "sha256": "d507eb0946688cebfc4215ce19f5112a50435b4f1be3734e136886d231651129",
   "pages": 1,
-  "upstream_count": 72,
-  "upstream_records": 72,
+  "upstream_count": 71,
+  "upstream_records": 71,
   "announced_total": 474,
   "duplicates_removed": 0
  },
  "stats": {
-  "count": 151,
+  "count": 150,
   "by_status": {
-   "unknown": 1,
    "success": 1,
    "scheduled": 13,
    "unconfirmed": 136
   },
   "by_precision": {
-   "minute": 10,
    "second": 3,
    "hour": 7,
+   "minute": 9,
    "year": 71,
    "quarter": 32,
    "month": 26,
    "day": 2
   },
-  "with_published_time": 20,
-  "with_published_date": 22,
+  "with_published_time": 19,
+  "with_published_date": 21,
   "period_only": 129,
   "sites": 23,
   "providers": 31,
-  "nearest_net": "2026-12-16T20:39:00.000Z",
+  "nearest_net": "2026-12-17T06:19:16.000Z",
   "window_days": 180,
   "announced_total": 474
  },
  "launches": [
-  {
-   "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
-   "slug": "haste-blizzard",
-   "name": "HASTE | Blizzard",
-   "mission": "Blizzard",
-   "mission_type": "Government/Top Secret",
-   "mission_description": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
-   "orbit": "Suborbital",
-   "vehicle": "Electron",
-   "vehicle_family": null,
-   "provider": "Rocket Lab",
-   "provider_abbrev": "RL",
-   "site": {
-    "name": "Wallops Flight Facility, Virginia, USA",
-    "timezone": "America/New_York",
-    "country": "United States of America"
-   },
-   "pad": {
-    "name": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
-    "latitude": 37.833262,
-    "longitude": -75.488235
-   },
-   "status": {
-    "id": 9,
-    "name": "Payload Deployed",
-    "abbrev": "Deployed",
-    "description": "Deployment of the payload(s) has been confirmed.",
-    "kind": "unknown"
-   },
-   "net": "2026-12-16T20:39:00.000Z",
-   "precision": {
-    "kind": "minute",
-    "exact": true,
-    "dated": true,
-    "countdown": true,
-    "id": 1,
-    "name": "Minute"
-   },
-   "window": {
-    "start": "2026-12-16T17:30:00.000Z",
-    "end": "2026-12-16T23:15:00.000Z"
-   },
-   "last_updated": "2026-12-16T21:46:45.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/04522dea-1450-48f5-bc9d-2d7f1e637f9b/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
   {
    "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
    "slug": "falcon-9-block-5-ussf-491",
