@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-18T17:39:12.247Z",
+ "generated_at": "2026-12-18T18:38:59.570Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,98 +18,48 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-18T17:39:12.247Z",
-  "sha256": "1c7c460998183507b4ccb1ae7139c8d66126efef210c7ded869dee68c8a0bb92",
+  "retrieved_at": "2026-12-18T18:38:59.570Z",
+  "sha256": "2d15e070f6957c83b65dab3ceef637cec47c7cbc7cf5f0f6826a8be4f3d15d12",
   "pages": 1,
-  "upstream_count": 65,
-  "upstream_records": 65,
+  "upstream_count": 64,
+  "upstream_records": 64,
   "announced_total": 475,
   "duplicates_removed": 0
  },
  "stats": {
-  "count": 151,
+  "count": 150,
   "by_status": {
    "success": 1,
-   "scheduled": 13,
+   "scheduled": 12,
    "unconfirmed": 137
   },
   "by_precision": {
-   "second": 2,
-   "hour": 7,
-   "minute": 11,
+   "minute": 12,
+   "hour": 6,
+   "second": 1,
    "year": 70,
    "quarter": 34,
    "month": 25,
    "day": 2
   },
-  "with_published_time": 20,
-  "with_published_date": 22,
+  "with_published_time": 19,
+  "with_published_date": 21,
   "period_only": 129,
   "sites": 23,
   "providers": 31,
-  "nearest_net": "2026-12-17T06:19:16.000Z",
+  "nearest_net": "2026-12-18T17:12:00.000Z",
   "window_days": 180,
   "announced_total": 475
  },
  "launches": [
   {
-   "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
-   "slug": "falcon-9-block-5-ussf-491",
-   "name": "Falcon 9 Block 5 | USSF-491",
-   "mission": "USSF-491",
-   "mission_type": "Government/Top Secret",
-   "mission_description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program. The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongsi…",
-   "orbit": "Low Earth Orbit",
-   "vehicle": "Falcon 9 Block 5",
-   "vehicle_family": "Falcon",
-   "provider": "SpaceX",
-   "provider_abbrev": "SpX",
-   "site": {
-    "name": "Vandenberg SFB, CA, USA",
-    "timezone": "America/Los_Angeles",
-    "country": "United States of America"
-   },
-   "pad": {
-    "name": "Space Launch Complex 4E",
-    "latitude": 34.632,
-    "longitude": -120.611
-   },
-   "status": {
-    "id": 3,
-    "name": "Launch Successful",
-    "abbrev": "Success",
-    "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
-    "kind": "success"
-   },
-   "net": "2026-12-17T06:19:16.000Z",
-   "precision": {
-    "kind": "second",
-    "exact": true,
-    "dated": true,
-    "countdown": true,
-    "id": 0,
-    "name": "Second"
-   },
-   "window": {
-    "start": "2026-12-17T02:21:00.000Z",
-    "end": "2026-12-17T06:21:00.000Z"
-   },
-   "last_updated": "2026-12-17T13:42:21.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/05ffd064-8ad7-417e-a36c-905f046c602f/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
-  {
    "id": "71b49ac5-941f-4804-9943-e9346877914a",
-   "slug": "long-march-6a-unknown-payload",
-   "name": "Long March 6A | Unknown Payload",
-   "mission": "Unknown Payload",
-   "mission_type": "Unknown",
-   "mission_description": "Details TBD.",
-   "orbit": "Unknown",
+   "slug": "long-march-6a-yaogan-50-05",
+   "name": "Long March 6A | Yaogan 50-05",
+   "mission": "Yaogan 50-05",
+   "mission_type": "Government/Top Secret",
+   "mission_description": "The Yaogan 50-05 is a Chinese military “remote sensing” satellite of unknown purposes.",
+   "orbit": "Low Earth Orbit",
    "vehicle": "Long March 6A",
    "vehicle_family": "Long March",
    "provider": "China Aerospace Science and Technology Corporation",
@@ -125,32 +75,38 @@
     "longitude": 111.5802
    },
    "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go",
-    "description": "Current T-0 confirmed by official or reliable sources.",
-    "kind": "scheduled"
+    "id": 3,
+    "name": "Launch Successful",
+    "abbrev": "Success",
+    "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
+    "kind": "success"
    },
-   "net": "2026-12-18T17:10:00.000Z",
+   "net": "2026-12-18T17:12:00.000Z",
    "precision": {
-    "kind": "hour",
+    "kind": "minute",
     "exact": true,
     "dated": true,
     "countdown": true,
-    "id": 2,
-    "name": "Hour"
+    "id": 1,
+    "name": "Minute"
    },
    "window": {
     "start": "2026-12-18T17:04:00.000Z",
     "end": "2026-12-18T17:25:00.000Z"
    },
-   "last_updated": "2026-12-14T07:36:06.000Z",
+   "last_updated": "2026-12-18T18:11:20.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/71b49ac5-941f-4804-9943-e9346877914a/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-18T17:10:00.000Z",
+    "previous_status": "Go for Launch",
+    "delta_minutes": 2,
+    "detected_at": "2026-12-18T18:38:59.570Z"
+   }
   },
   {
    "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -453,56 +409,6 @@
    "change": null
   },
   {
-   "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
-   "slug": "falcon-9-block-5-starlink-group-15-19",
-   "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-   "mission": "Starlink Group 15-19",
-   "mission_type": "Communications",
-   "mission_description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-   "orbit": "Low Earth Orbit",
-   "vehicle": "Falcon 9 Block 5",
-   "vehicle_family": "Falcon",
-   "provider": "SpaceX",
-   "provider_abbrev": "SpX",
-   "site": {
-    "name": "Vandenberg SFB, CA, USA",
-    "timezone": "America/Los_Angeles",
-    "country": "United States of America"
-   },
-   "pad": {
-    "name": "Space Launch Complex 4E",
-    "latitude": 34.632,
-    "longitude": -120.611
-   },
-   "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go",
-    "description": "Current T-0 confirmed by official or reliable sources.",
-    "kind": "scheduled"
-   },
-   "net": "2026-12-22T20:16:00.000Z",
-   "precision": {
-    "kind": "minute",
-    "exact": true,
-    "dated": true,
-    "countdown": true,
-    "id": 1,
-    "name": "Minute"
-   },
-   "window": {
-    "start": "2026-12-22T20:16:00.000Z",
-    "end": "2026-12-23T00:16:00.000Z"
-   },
-   "last_updated": "2026-12-13T22:29:37.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
-  {
    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
    "slug": "vega-c-iride-1",
    "name": "Vega-C | IRIDE 1",
@@ -551,6 +457,62 @@
     "webcast": []
    },
    "change": null
+  },
+  {
+   "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+   "slug": "falcon-9-block-5-starlink-group-15-19",
+   "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+   "mission": "Starlink Group 15-19",
+   "mission_type": "Communications",
+   "mission_description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+   "orbit": "Low Earth Orbit",
+   "vehicle": "Falcon 9 Block 5",
+   "vehicle_family": "Falcon",
+   "provider": "SpaceX",
+   "provider_abbrev": "SpX",
+   "site": {
+    "name": "Vandenberg SFB, CA, USA",
+    "timezone": "America/Los_Angeles",
+    "country": "United States of America"
+   },
+   "pad": {
+    "name": "Space Launch Complex 4E",
+    "latitude": 34.632,
+    "longitude": -120.611
+   },
+   "status": {
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go",
+    "description": "Current T-0 confirmed by official or reliable sources.",
+    "kind": "scheduled"
+   },
+   "net": "2026-12-23T20:02:00.000Z",
+   "precision": {
+    "kind": "minute",
+    "exact": true,
+    "dated": true,
+    "countdown": true,
+    "id": 1,
+    "name": "Minute"
+   },
+   "window": {
+    "start": "2026-12-23T20:02:00.000Z",
+    "end": "2026-12-24T00:02:00.000Z"
+   },
+   "last_updated": "2026-12-18T18:27:28.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/",
+    "info": [],
+    "webcast": []
+   },
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-22T20:16:00.000Z",
+    "previous_status": "Go for Launch",
+    "delta_minutes": 1426,
+    "detected_at": "2026-12-18T18:38:59.570Z"
+   }
   },
   {
    "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
