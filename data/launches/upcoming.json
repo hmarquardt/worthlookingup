@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-18T03:39:20.713Z",
+ "generated_at": "2026-12-18T04:39:22.694Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,39 +18,39 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-18T03:39:20.713Z",
-  "sha256": "7b828064176cf782a9e702dc0eddc18e1e47eb62a51ed5356dc34c04a8ca7559",
+  "retrieved_at": "2026-12-18T04:39:22.694Z",
+  "sha256": "7f63109006438ecb3b2b956f19890a2f5a6204fdb72a709224c87ea9ac1dc704",
   "pages": 1,
-  "upstream_count": 71,
-  "upstream_records": 71,
-  "announced_total": 474,
+  "upstream_count": 72,
+  "upstream_records": 72,
+  "announced_total": 475,
   "duplicates_removed": 0
  },
  "stats": {
-  "count": 150,
+  "count": 151,
   "by_status": {
    "unknown": 1,
    "success": 1,
    "scheduled": 13,
-   "unconfirmed": 135
+   "unconfirmed": 136
   },
   "by_precision": {
    "minute": 10,
    "second": 3,
-   "hour": 6,
+   "hour": 7,
    "year": 71,
    "quarter": 32,
    "month": 26,
    "day": 2
   },
-  "with_published_time": 19,
-  "with_published_date": 21,
+  "with_published_time": 20,
+  "with_published_date": 22,
   "period_only": 129,
   "sites": 23,
-  "providers": 30,
+  "providers": 31,
   "nearest_net": "2026-12-16T20:39:00.000Z",
   "window_days": 180,
-  "announced_total": 474
+  "announced_total": 475
  },
  "launches": [
   {
@@ -748,6 +748,56 @@
    "last_updated": "2026-12-17T19:06:55.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/",
+    "info": [],
+    "webcast": []
+   },
+   "change": null
+  },
+  {
+   "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
+   "slug": "smart-dragon-3-unknown-payload",
+   "name": "Smart Dragon 3 | Unknown Payload",
+   "mission": "Unknown Payload",
+   "mission_type": "Unknown",
+   "mission_description": "Details TBD.",
+   "orbit": "Unknown",
+   "vehicle": "Smart Dragon 3",
+   "vehicle_family": "Smart Dragon",
+   "provider": "China Rocket Co. Ltd.",
+   "provider_abbrev": "CHNR",
+   "site": {
+    "name": "Haiyang Oriental Spaceport",
+    "timezone": "Asia/Shanghai",
+    "country": "China"
+   },
+   "pad": {
+    "name": "Rizhao offshore launch location",
+    "latitude": 35.391667,
+    "longitude": 119.598667
+   },
+   "status": {
+    "id": 8,
+    "name": "To Be Confirmed",
+    "abbrev": "TBC",
+    "description": "Awaiting official confirmation - current date is known with some certainty.",
+    "kind": "unconfirmed"
+   },
+   "net": "2026-12-27T00:00:00.000Z",
+   "precision": {
+    "kind": "hour",
+    "exact": true,
+    "dated": true,
+    "countdown": true,
+    "id": 2,
+    "name": "Hour"
+   },
+   "window": {
+    "start": "2026-12-27T00:00:00.000Z",
+    "end": "2026-12-27T04:00:00.000Z"
+   },
+   "last_updated": "2026-12-18T03:48:53.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/",
     "info": [],
     "webcast": []
    },
