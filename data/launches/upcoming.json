@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-17T22:38:54.194Z",
+ "generated_at": "2026-12-18T00:46:38.588Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-17T22:38:54.194Z",
-  "sha256": "dd0df232bd9144ba655d61627ff76d9aa87defabf9c129eb2b42eeb954311d4e",
+  "retrieved_at": "2026-12-18T00:46:38.588Z",
+  "sha256": "1b884a6de890722f33172c60b3dcf88f50971e259470f423aa0af23065e79a23",
   "pages": 1,
   "upstream_count": 71,
   "upstream_records": 71,
@@ -31,12 +31,12 @@
   "by_status": {
    "unknown": 1,
    "success": 1,
-   "scheduled": 13,
-   "unconfirmed": 135
+   "scheduled": 12,
+   "unconfirmed": 136
   },
   "by_precision": {
-   "minute": 11,
-   "second": 2,
+   "minute": 10,
+   "second": 3,
    "hour": 6,
    "year": 71,
    "quarter": 32,
@@ -154,56 +154,6 @@
    "change": null
   },
   {
-   "id": "22e117bf-041c-49d5-9d09-7b180036e143",
-   "slug": "ariane-62-metop-sg-b1",
-   "name": "Ariane 62 | Metop-SG B1",
-   "mission": "Metop-SG B1",
-   "mission_type": "Earth Science",
-   "mission_description": "Second of EUMETSAT's second generation of Metop weather satellites.",
-   "orbit": "Sun-Synchronous Orbit",
-   "vehicle": "Ariane 62",
-   "vehicle_family": "Ariane",
-   "provider": "Arianespace",
-   "provider_abbrev": "ASA",
-   "site": {
-    "name": "Guiana Space Centre, French Guiana",
-    "timezone": "America/Cayenne",
-    "country": "French Guiana"
-   },
-   "pad": {
-    "name": "Ariane Launch Area 4",
-    "latitude": 5.256319,
-    "longitude": -52.786838
-   },
-   "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go",
-    "description": "Current T-0 confirmed by official or reliable sources.",
-    "kind": "scheduled"
-   },
-   "net": "2026-12-18T00:36:00.000Z",
-   "precision": {
-    "kind": "minute",
-    "exact": true,
-    "dated": true,
-    "countdown": true,
-    "id": 1,
-    "name": "Minute"
-   },
-   "window": {
-    "start": "2026-12-18T00:36:00.000Z",
-    "end": "2026-12-18T00:36:00.000Z"
-   },
-   "last_updated": "2026-12-17T18:24:25.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
-  {
    "id": "71b49ac5-941f-4804-9943-e9346877914a",
    "slug": "long-march-6a-unknown-payload",
    "name": "Long March 6A | Unknown Payload",
@@ -252,6 +202,62 @@
     "webcast": []
    },
    "change": null
+  },
+  {
+   "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+   "slug": "ariane-62-metop-sg-b1",
+   "name": "Ariane 62 | Metop-SG B1",
+   "mission": "Metop-SG B1",
+   "mission_type": "Earth Science",
+   "mission_description": "Second of EUMETSAT's second generation of Metop weather satellites.",
+   "orbit": "Sun-Synchronous Orbit",
+   "vehicle": "Ariane 62",
+   "vehicle_family": "Ariane",
+   "provider": "Arianespace",
+   "provider_abbrev": "ASA",
+   "site": {
+    "name": "Guiana Space Centre, French Guiana",
+    "timezone": "America/Cayenne",
+    "country": "French Guiana"
+   },
+   "pad": {
+    "name": "Ariane Launch Area 4",
+    "latitude": 5.256319,
+    "longitude": -52.786838
+   },
+   "status": {
+    "id": 8,
+    "name": "To Be Confirmed",
+    "abbrev": "TBC",
+    "description": "Awaiting official confirmation - current date is known with some certainty.",
+    "kind": "unconfirmed"
+   },
+   "net": "2026-12-19T00:37:05.000Z",
+   "precision": {
+    "kind": "second",
+    "exact": true,
+    "dated": true,
+    "countdown": true,
+    "id": 0,
+    "name": "Second"
+   },
+   "window": {
+    "start": "2026-12-19T00:37:05.000Z",
+    "end": "2026-12-19T00:37:05.000Z"
+   },
+   "last_updated": "2026-12-18T00:46:32.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/",
+    "info": [],
+    "webcast": []
+   },
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-18T00:36:00.000Z",
+    "previous_status": "Go for Launch",
+    "delta_minutes": 1441,
+    "detected_at": "2026-12-18T00:46:38.588Z"
+   }
   },
   {
    "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -345,7 +351,7 @@
     "start": "2026-12-19T16:35:00.000Z",
     "end": "2026-12-19T20:35:00.000Z"
    },
-   "last_updated": "2026-12-16T16:35:21.000Z",
+   "last_updated": "2026-12-18T00:30:21.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
     "info": [],
