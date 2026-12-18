@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-18T00:46:38.588Z",
+ "generated_at": "2026-12-18T01:39:46.759Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-18T00:46:38.588Z",
-  "sha256": "1b884a6de890722f33172c60b3dcf88f50971e259470f423aa0af23065e79a23",
+  "retrieved_at": "2026-12-18T01:39:46.759Z",
+  "sha256": "571ba65630e27e0c5473a192011c9d2080b2094b0869832def913ef55a409bc4",
   "pages": 1,
   "upstream_count": 71,
   "upstream_records": 71,
@@ -31,8 +31,8 @@
   "by_status": {
    "unknown": 1,
    "success": 1,
-   "scheduled": 12,
-   "unconfirmed": 136
+   "scheduled": 13,
+   "unconfirmed": 135
   },
   "by_precision": {
    "minute": 10,
@@ -245,19 +245,13 @@
     "start": "2026-12-19T00:37:05.000Z",
     "end": "2026-12-19T00:37:05.000Z"
    },
-   "last_updated": "2026-12-18T00:46:32.000Z",
+   "last_updated": "2026-12-18T00:55:06.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/",
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "postponed",
-    "previous_net": "2026-12-18T00:36:00.000Z",
-    "previous_status": "Go for Launch",
-    "delta_minutes": 1441,
-    "detected_at": "2026-12-18T00:46:38.588Z"
-   }
+   "change": null
   },
   {
    "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -338,7 +332,7 @@
     "description": "Current T-0 confirmed by official or reliable sources.",
     "kind": "scheduled"
    },
-   "net": "2026-12-19T16:35:00.000Z",
+   "net": "2026-12-20T20:45:00.000Z",
    "precision": {
     "kind": "minute",
     "exact": true,
@@ -348,16 +342,22 @@
     "name": "Minute"
    },
    "window": {
-    "start": "2026-12-19T16:35:00.000Z",
-    "end": "2026-12-19T20:35:00.000Z"
+    "start": "2026-12-20T20:45:00.000Z",
+    "end": "2026-12-21T00:45:00.000Z"
    },
-   "last_updated": "2026-12-18T00:30:21.000Z",
+   "last_updated": "2026-12-18T01:12:25.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-19T16:35:00.000Z",
+    "previous_status": "Go for Launch",
+    "delta_minutes": 1690,
+    "detected_at": "2026-12-18T01:39:46.759Z"
+   }
   },
   {
    "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
@@ -482,11 +482,11 @@
     "longitude": 177.865826
    },
    "status": {
-    "id": 8,
-    "name": "To Be Confirmed",
-    "abbrev": "TBC",
-    "description": "Awaiting official confirmation - current date is known with some certainty.",
-    "kind": "unconfirmed"
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go",
+    "description": "Current T-0 confirmed by official or reliable sources.",
+    "kind": "scheduled"
    },
    "net": "2026-12-21T01:45:00.000Z",
    "precision": {
@@ -501,13 +501,19 @@
     "start": "2026-12-21T01:45:00.000Z",
     "end": "2026-12-21T01:45:00.000Z"
    },
-   "last_updated": "2026-12-16T00:55:49.000Z",
+   "last_updated": "2026-12-18T00:51:39.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/599ba2df-7483-4b2f-a083-2b5ddc06e069/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "status",
+    "previous_status": "To Be Confirmed",
+    "previous_net": "2026-12-21T01:45:00.000Z",
+    "delta_minutes": null,
+    "detected_at": "2026-12-18T01:39:46.759Z"
+   }
   },
   {
    "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
