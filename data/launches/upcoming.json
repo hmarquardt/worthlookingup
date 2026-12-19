@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-19T22:39:15.553Z",
+ "generated_at": "2026-12-19T23:38:55.556Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-19T22:39:15.553Z",
-  "sha256": "bba103682123f29d62a2a39e3be40e8ec949cd29859ce0286536265575089715",
+  "retrieved_at": "2026-12-19T23:38:55.556Z",
+  "sha256": "2dac82b9b15ff8c997a299b41fa530f12dff613a68c7af2fe26ca65cb6c36efc",
   "pages": 1,
   "upstream_count": 64,
   "upstream_records": 64,
@@ -153,56 +153,6 @@
    "change": null
   },
   {
-   "id": "22e117bf-041c-49d5-9d09-7b180036e143",
-   "slug": "ariane-62-metop-sg-b1",
-   "name": "Ariane 62 | Metop-SG B1",
-   "mission": "Metop-SG B1",
-   "mission_type": "Earth Science",
-   "mission_description": "Second of EUMETSAT's second generation of Metop weather satellites.",
-   "orbit": "Sun-Synchronous Orbit",
-   "vehicle": "Ariane 62",
-   "vehicle_family": "Ariane",
-   "provider": "Arianespace",
-   "provider_abbrev": "ASA",
-   "site": {
-    "name": "Guiana Space Centre, French Guiana",
-    "timezone": "America/Cayenne",
-    "country": "French Guiana"
-   },
-   "pad": {
-    "name": "Ariane Launch Area 4",
-    "latitude": 5.256319,
-    "longitude": -52.786838
-   },
-   "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go",
-    "description": "Current T-0 confirmed by official or reliable sources.",
-    "kind": "scheduled"
-   },
-   "net": "2026-12-20T00:36:00.000Z",
-   "precision": {
-    "kind": "minute",
-    "exact": true,
-    "dated": true,
-    "countdown": true,
-    "id": 1,
-    "name": "Minute"
-   },
-   "window": {
-    "start": "2026-12-20T00:36:00.000Z",
-    "end": "2026-12-20T00:36:00.000Z"
-   },
-   "last_updated": "2026-12-19T08:57:35.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
-  {
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
    "slug": "falcon-9-block-5-starlink-group-15-21",
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
@@ -244,7 +194,7 @@
     "start": "2026-12-20T20:45:00.000Z",
     "end": "2026-12-21T00:45:00.000Z"
    },
-   "last_updated": "2026-12-18T21:47:31.000Z",
+   "last_updated": "2026-12-19T23:18:32.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
     "info": [],
@@ -294,7 +244,7 @@
     "start": "2026-12-20T21:00:00.000Z",
     "end": "2026-12-20T22:15:00.000Z"
    },
-   "last_updated": "2026-12-17T00:17:08.000Z",
+   "last_updated": "2026-12-19T23:29:09.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
     "info": [],
@@ -403,6 +353,62 @@
    "change": null
   },
   {
+   "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+   "slug": "ariane-62-metop-sg-b1",
+   "name": "Ariane 62 | Metop-SG B1",
+   "mission": "Metop-SG B1",
+   "mission_type": "Earth Science",
+   "mission_description": "Second of EUMETSAT's second generation of Metop weather satellites.",
+   "orbit": "Sun-Synchronous Orbit",
+   "vehicle": "Ariane 62",
+   "vehicle_family": "Ariane",
+   "provider": "Arianespace",
+   "provider_abbrev": "ASA",
+   "site": {
+    "name": "Guiana Space Centre, French Guiana",
+    "timezone": "America/Cayenne",
+    "country": "French Guiana"
+   },
+   "pad": {
+    "name": "Ariane Launch Area 4",
+    "latitude": 5.256319,
+    "longitude": -52.786838
+   },
+   "status": {
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go",
+    "description": "Current T-0 confirmed by official or reliable sources.",
+    "kind": "scheduled"
+   },
+   "net": "2026-12-22T00:36:00.000Z",
+   "precision": {
+    "kind": "minute",
+    "exact": true,
+    "dated": true,
+    "countdown": true,
+    "id": 1,
+    "name": "Minute"
+   },
+   "window": {
+    "start": "2026-12-22T00:36:00.000Z",
+    "end": "2026-12-22T00:36:00.000Z"
+   },
+   "last_updated": "2026-12-19T23:08:25.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/",
+    "info": [],
+    "webcast": []
+   },
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-20T00:36:00.000Z",
+    "previous_status": "Go for Launch",
+    "delta_minutes": 2880,
+    "detected_at": "2026-12-19T23:38:55.556Z"
+   }
+  },
+  {
    "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
    "slug": "electron-loxd-loaded-loxsat-1",
    "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
@@ -450,13 +456,7 @@
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "advanced",
-    "previous_net": "2026-12-31T00:00:00.000Z",
-    "previous_status": "To Be Determined",
-    "delta_minutes": -12855,
-    "detected_at": "2026-12-19T22:39:15.553Z"
-   }
+   "change": null
   },
   {
    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
