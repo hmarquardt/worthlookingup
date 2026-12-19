@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-19T16:39:10.403Z",
+ "generated_at": "2026-12-19T17:39:02.563Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,21 +18,20 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-19T16:39:10.403Z",
-  "sha256": "140606783ab709a061622c9d9f26998359a63b79c39e9337dadae23df10df7ac",
+  "retrieved_at": "2026-12-19T17:39:02.563Z",
+  "sha256": "7c2de351f49f14bc112888d38981a086784a9232f15d148fcfcb013cad2db494",
   "pages": 1,
-  "upstream_count": 64,
-  "upstream_records": 64,
-  "announced_total": 475,
+  "upstream_count": 65,
+  "upstream_records": 65,
+  "announced_total": 474,
   "duplicates_removed": 0
  },
  "stats": {
-  "count": 150,
+  "count": 151,
   "by_status": {
-   "success": 1,
-   "unknown": 1,
+   "success": 2,
    "scheduled": 13,
-   "unconfirmed": 135
+   "unconfirmed": 136
   },
   "by_precision": {
    "minute": 12,
@@ -40,17 +39,17 @@
    "second": 1,
    "year": 70,
    "quarter": 34,
-   "month": 25,
+   "month": 26,
    "day": 2
   },
   "with_published_time": 19,
   "with_published_date": 21,
-  "period_only": 129,
+  "period_only": 130,
   "sites": 23,
   "providers": 31,
   "nearest_net": "2026-12-18T17:12:00.000Z",
   "window_days": 180,
-  "announced_total": 475
+  "announced_total": 474
  },
  "launches": [
   {
@@ -95,7 +94,7 @@
     "start": "2026-12-18T17:04:00.000Z",
     "end": "2026-12-18T17:25:00.000Z"
    },
-   "last_updated": "2026-12-18T18:11:20.000Z",
+   "last_updated": "2026-12-19T17:06:23.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/71b49ac5-941f-4804-9943-e9346877914a/",
     "info": [],
@@ -126,11 +125,11 @@
     "longitude": -80.57735736
    },
    "status": {
-    "id": 6,
-    "name": "Launch in Flight",
-    "abbrev": "In Flight",
-    "description": "The launch vehicle has lifted off from the launchpad.",
-    "kind": "unknown"
+    "id": 3,
+    "name": "Launch Successful",
+    "abbrev": "Success",
+    "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
+    "kind": "success"
    },
    "net": "2026-12-19T11:18:00.000Z",
    "precision": {
@@ -145,13 +144,19 @@
     "start": "2026-12-19T08:54:00.000Z",
     "end": "2026-12-19T11:18:00.000Z"
    },
-   "last_updated": "2026-12-19T11:40:12.000Z",
+   "last_updated": "2026-12-19T17:06:24.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/9b9db235-8ffb-4569-b09b-0e852ad231a0/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "status",
+    "previous_status": "Launch in Flight",
+    "previous_net": "2026-12-19T11:18:00.000Z",
+    "delta_minutes": null,
+    "detected_at": "2026-12-19T17:39:02.563Z"
+   }
   },
   {
    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -5518,10 +5523,10 @@
    "change": null
   },
   {
-   "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
-   "slug": "falcon-9-block-5-amazon-leo-lf-05",
-   "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
-   "mission": "Amazon Leo (LF-05)",
+   "id": "602dd99f-c8da-43cb-b984-424ce57a50de",
+   "slug": "falcon-9-block-5-amazon-leo-lf-06",
+   "name": "Falcon 9 Block 5 | Amazon Leo (LF-06)",
+   "mission": "Amazon Leo (LF-06)",
    "mission_type": "Communications",
    "mission_description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
    "orbit": "Low Earth Orbit",
@@ -5535,9 +5540,9 @@
     "country": "United States of America"
    },
    "pad": {
-    "name": "Unknown Pad",
-    "latitude": 28.458,
-    "longitude": -80.528
+    "name": "Space Launch Complex 40",
+    "latitude": 28.56194122,
+    "longitude": -80.57735736
    },
    "status": {
     "id": 2,
@@ -5559,7 +5564,57 @@
     "start": "2027-01-31T00:00:00.000Z",
     "end": "2027-01-31T00:00:00.000Z"
    },
-   "last_updated": "2026-11-29T17:22:58.000Z",
+   "last_updated": "2026-12-19T16:57:39.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/602dd99f-c8da-43cb-b984-424ce57a50de/",
+    "info": [],
+    "webcast": []
+   },
+   "change": null
+  },
+  {
+   "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
+   "slug": "falcon-9-block-5-amazon-leo-lf-05",
+   "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
+   "mission": "Amazon Leo (LF-05)",
+   "mission_type": "Communications",
+   "mission_description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
+   "orbit": "Low Earth Orbit",
+   "vehicle": "Falcon 9 Block 5",
+   "vehicle_family": "Falcon",
+   "provider": "SpaceX",
+   "provider_abbrev": "SpX",
+   "site": {
+    "name": "Cape Canaveral SFS, FL, USA",
+    "timezone": "America/New_York",
+    "country": "United States of America"
+   },
+   "pad": {
+    "name": "Space Launch Complex 40",
+    "latitude": 28.56194122,
+    "longitude": -80.57735736
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-01-31T00:00:00.000Z",
+   "precision": {
+    "kind": "month",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "id": 7,
+    "name": "Month"
+   },
+   "window": {
+    "start": "2027-01-31T00:00:00.000Z",
+    "end": "2027-01-31T00:00:00.000Z"
+   },
+   "last_updated": "2026-12-19T16:58:31.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/",
     "info": [],
