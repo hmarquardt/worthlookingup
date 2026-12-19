@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-19T10:39:10.402Z",
+ "generated_at": "2026-12-19T11:39:03.873Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-19T10:39:10.402Z",
-  "sha256": "bca105e879f81bcc0db44c995aa6e48be39c478e277ec1aa1ea8cd6a0aa08c99",
+  "retrieved_at": "2026-12-19T11:39:03.873Z",
+  "sha256": "f625ad0962d7834cfc73812994d9a1aeb3cdd6932bbdbdf7a41ca01dcdc4f83d",
   "pages": 1,
   "upstream_count": 64,
   "upstream_records": 64,
@@ -30,7 +30,8 @@
   "count": 150,
   "by_status": {
    "success": 1,
-   "scheduled": 14,
+   "unknown": 1,
+   "scheduled": 13,
    "unconfirmed": 135
   },
   "by_precision": {
@@ -125,11 +126,11 @@
     "longitude": -80.57735736
    },
    "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go",
-    "description": "Current T-0 confirmed by official or reliable sources.",
-    "kind": "scheduled"
+    "id": 6,
+    "name": "Launch in Flight",
+    "abbrev": "In Flight",
+    "description": "The launch vehicle has lifted off from the launchpad.",
+    "kind": "unknown"
    },
    "net": "2026-12-19T11:18:00.000Z",
    "precision": {
@@ -144,18 +145,18 @@
     "start": "2026-12-19T08:54:00.000Z",
     "end": "2026-12-19T11:18:00.000Z"
    },
-   "last_updated": "2026-12-19T10:36:38.000Z",
+   "last_updated": "2026-12-19T11:38:11.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/9b9db235-8ffb-4569-b09b-0e852ad231a0/",
     "info": [],
     "webcast": []
    },
    "change": {
-    "kind": "postponed",
-    "previous_net": "2026-12-19T10:52:00.000Z",
+    "kind": "status",
     "previous_status": "Go for Launch",
-    "delta_minutes": 26,
-    "detected_at": "2026-12-19T10:39:10.402Z"
+    "previous_net": "2026-12-19T11:18:00.000Z",
+    "delta_minutes": null,
+    "detected_at": "2026-12-19T11:39:03.873Z"
    }
   },
   {
@@ -606,13 +607,7 @@
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "postponed",
-    "previous_net": "2026-12-26T10:00:00.000Z",
-    "previous_status": "To Be Confirmed",
-    "delta_minutes": 100,
-    "detected_at": "2026-12-19T10:39:10.402Z"
-   }
+   "change": null
   },
   {
    "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
