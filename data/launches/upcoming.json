@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-19T09:39:22.144Z",
+ "generated_at": "2026-12-19T10:39:10.402Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-19T09:39:22.144Z",
-  "sha256": "2c1c10545cc2146219f82c87cbffb9d75be52588686e849c32c36251d4947a83",
+  "retrieved_at": "2026-12-19T10:39:10.402Z",
+  "sha256": "bca105e879f81bcc0db44c995aa6e48be39c478e277ec1aa1ea8cd6a0aa08c99",
   "pages": 1,
   "upstream_count": 64,
   "upstream_records": 64,
@@ -30,8 +30,8 @@
   "count": 150,
   "by_status": {
    "success": 1,
-   "scheduled": 13,
-   "unconfirmed": 136
+   "scheduled": 14,
+   "unconfirmed": 135
   },
   "by_precision": {
    "minute": 12,
@@ -131,7 +131,7 @@
     "description": "Current T-0 confirmed by official or reliable sources.",
     "kind": "scheduled"
    },
-   "net": "2026-12-19T10:52:00.000Z",
+   "net": "2026-12-19T11:18:00.000Z",
    "precision": {
     "kind": "minute",
     "exact": true,
@@ -144,7 +144,7 @@
     "start": "2026-12-19T08:54:00.000Z",
     "end": "2026-12-19T11:18:00.000Z"
    },
-   "last_updated": "2026-12-19T08:51:31.000Z",
+   "last_updated": "2026-12-19T10:36:38.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/9b9db235-8ffb-4569-b09b-0e852ad231a0/",
     "info": [],
@@ -152,10 +152,10 @@
    },
    "change": {
     "kind": "postponed",
-    "previous_net": "2026-12-19T09:19:00.000Z",
+    "previous_net": "2026-12-19T10:52:00.000Z",
     "previous_status": "Go for Launch",
-    "delta_minutes": 93,
-    "detected_at": "2026-12-19T09:39:22.144Z"
+    "delta_minutes": 26,
+    "detected_at": "2026-12-19T10:39:10.402Z"
    }
   },
   {
@@ -581,13 +581,13 @@
     "longitude": 100.298059
    },
    "status": {
-    "id": 8,
-    "name": "To Be Confirmed",
-    "abbrev": "TBC",
-    "description": "Awaiting official confirmation - current date is known with some certainty.",
-    "kind": "unconfirmed"
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go",
+    "description": "Current T-0 confirmed by official or reliable sources.",
+    "kind": "scheduled"
    },
-   "net": "2026-12-26T10:00:00.000Z",
+   "net": "2026-12-26T11:40:00.000Z",
    "precision": {
     "kind": "hour",
     "exact": true,
@@ -597,16 +597,22 @@
     "name": "Hour"
    },
    "window": {
-    "start": "2026-12-26T10:00:00.000Z",
-    "end": "2026-12-26T13:00:00.000Z"
+    "start": "2026-12-26T11:32:00.000Z",
+    "end": "2026-12-26T11:54:00.000Z"
    },
-   "last_updated": "2026-12-17T19:06:55.000Z",
+   "last_updated": "2026-12-19T10:26:05.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-26T10:00:00.000Z",
+    "previous_status": "To Be Confirmed",
+    "delta_minutes": 100,
+    "detected_at": "2026-12-19T10:39:10.402Z"
+   }
   },
   {
    "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
