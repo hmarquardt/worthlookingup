@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-20T22:40:38.490Z",
+ "generated_at": "2026-12-20T23:39:06.886Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,90 +18,39 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-20T22:40:38.490Z",
-  "sha256": "a537e62677d86c6e245cdd2a2d27c57c89f99918e1a5d1985c3fbe0219ab1d96",
+  "retrieved_at": "2026-12-20T23:39:06.886Z",
+  "sha256": "26124191c9fedd843ee49446461572f01550a064ec2217d9a56baaf8659c1868",
   "pages": 1,
-  "upstream_count": 63,
-  "upstream_records": 63,
+  "upstream_count": 62,
+  "upstream_records": 62,
   "announced_total": 473,
   "duplicates_removed": 0
  },
  "stats": {
-  "count": 150,
+  "count": 149,
   "by_status": {
-   "success": 1,
    "scheduled": 14,
    "unconfirmed": 135
   },
   "by_precision": {
-   "minute": 12,
    "hour": 6,
+   "minute": 11,
    "second": 1,
    "year": 70,
    "quarter": 34,
    "month": 25,
    "day": 2
   },
-  "with_published_time": 19,
-  "with_published_date": 21,
+  "with_published_time": 18,
+  "with_published_date": 20,
   "period_only": 129,
   "sites": 22,
   "providers": 31,
-  "nearest_net": "2026-12-19T11:18:00.000Z",
+  "nearest_net": "2026-12-21T00:40:00.000Z",
   "window_days": 180,
   "announced_total": 473
  },
  "launches": [
-  {
-   "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
-   "slug": "falcon-9-block-5-amazon-leo-lf-04",
-   "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-   "mission": "Amazon Leo (LF-04)",
-   "mission_type": "Communications",
-   "mission_description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.…",
-   "orbit": "Low Earth Orbit",
-   "vehicle": "Falcon 9 Block 5",
-   "vehicle_family": "Falcon",
-   "provider": "SpaceX",
-   "provider_abbrev": "SpX",
-   "site": {
-    "name": "Cape Canaveral SFS, FL, USA",
-    "timezone": "America/New_York",
-    "country": "United States of America"
-   },
-   "pad": {
-    "name": "Space Launch Complex 40",
-    "latitude": 28.56194122,
-    "longitude": -80.57735736
-   },
-   "status": {
-    "id": 3,
-    "name": "Launch Successful",
-    "abbrev": "Success",
-    "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
-    "kind": "success"
-   },
-   "net": "2026-12-19T11:18:00.000Z",
-   "precision": {
-    "kind": "minute",
-    "exact": true,
-    "dated": true,
-    "countdown": true,
-    "id": 1,
-    "name": "Minute"
-   },
-   "window": {
-    "start": "2026-12-19T08:54:00.000Z",
-    "end": "2026-12-19T11:18:00.000Z"
-   },
-   "last_updated": "2026-12-19T17:06:24.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/9b9db235-8ffb-4569-b09b-0e852ad231a0/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
   {
    "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
    "slug": "long-march-8a-satnet-leo-group-tbd",
@@ -144,7 +93,7 @@
     "start": "2026-12-21T00:35:00.000Z",
     "end": "2026-12-21T01:00:00.000Z"
    },
-   "last_updated": "2026-12-17T18:46:28.000Z",
+   "last_updated": "2026-12-20T23:35:14.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/b6d8c3ba-e676-4366-b3fe-5769486a91ce/",
     "info": [],
