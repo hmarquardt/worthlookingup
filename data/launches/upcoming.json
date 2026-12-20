@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-20T16:41:15.111Z",
+ "generated_at": "2026-12-20T17:41:59.667Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-20T16:41:15.111Z",
-  "sha256": "6460564ed4f42e04934a77ac6002aac9bc416126127bc5bcda675b81eb7ef693",
+  "retrieved_at": "2026-12-20T17:41:59.667Z",
+  "sha256": "b372355bcbeb39cef7b09110527caea617a178f08208fe1533baa9f0bfe5218b",
   "pages": 1,
   "upstream_count": 63,
   "upstream_records": 63,
@@ -103,56 +103,6 @@
    "change": null
   },
   {
-   "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-   "slug": "falcon-9-block-5-starlink-group-15-21",
-   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "mission": "Starlink Group 15-21",
-   "mission_type": "Communications",
-   "mission_description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-   "orbit": "Low Earth Orbit",
-   "vehicle": "Falcon 9 Block 5",
-   "vehicle_family": "Falcon",
-   "provider": "SpaceX",
-   "provider_abbrev": "SpX",
-   "site": {
-    "name": "Vandenberg SFB, CA, USA",
-    "timezone": "America/Los_Angeles",
-    "country": "United States of America"
-   },
-   "pad": {
-    "name": "Space Launch Complex 4E",
-    "latitude": 34.632,
-    "longitude": -120.611
-   },
-   "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go",
-    "description": "Current T-0 confirmed by official or reliable sources.",
-    "kind": "scheduled"
-   },
-   "net": "2026-12-20T20:59:29.000Z",
-   "precision": {
-    "kind": "second",
-    "exact": true,
-    "dated": true,
-    "countdown": true,
-    "id": 0,
-    "name": "Second"
-   },
-   "window": {
-    "start": "2026-12-20T20:45:00.000Z",
-    "end": "2026-12-21T00:45:00.000Z"
-   },
-   "last_updated": "2026-12-20T08:22:21.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
-  {
    "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
    "slug": "starship-starlink-group-31-3-starship-flight-16",
    "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
@@ -181,26 +131,32 @@
     "description": "Current T-0 confirmed by official or reliable sources.",
     "kind": "scheduled"
    },
-   "net": "2026-12-20T21:00:00.000Z",
+   "net": "2026-12-20T21:01:29.000Z",
    "precision": {
-    "kind": "minute",
+    "kind": "second",
     "exact": true,
     "dated": true,
     "countdown": true,
-    "id": 1,
-    "name": "Minute"
+    "id": 0,
+    "name": "Second"
    },
    "window": {
     "start": "2026-12-20T21:00:00.000Z",
     "end": "2026-12-20T22:15:00.000Z"
    },
-   "last_updated": "2026-12-20T16:24:24.000Z",
+   "last_updated": "2026-12-20T17:06:28.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-20T21:00:00.000Z",
+    "previous_status": "Go for Launch",
+    "delta_minutes": 1,
+    "detected_at": "2026-12-20T17:41:59.667Z"
+   }
   },
   {
    "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
@@ -453,10 +409,10 @@
    "change": null
   },
   {
-   "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
-   "slug": "falcon-9-block-5-starlink-group-15-19",
-   "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-   "mission": "Starlink Group 15-19",
+   "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+   "slug": "falcon-9-block-5-starlink-group-15-21",
+   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+   "mission": "Starlink Group 15-21",
    "mission_type": "Communications",
    "mission_description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
    "orbit": "Low Earth Orbit",
@@ -494,13 +450,19 @@
     "start": "2026-12-23T20:02:00.000Z",
     "end": "2026-12-24T00:02:00.000Z"
    },
-   "last_updated": "2026-12-18T21:47:31.000Z",
+   "last_updated": "2026-12-20T16:57:20.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-20T20:59:29.000Z",
+    "previous_status": "Go for Launch",
+    "delta_minutes": 4263,
+    "detected_at": "2026-12-20T17:41:59.667Z"
+   }
   },
   {
    "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
@@ -751,6 +713,62 @@
     "webcast": []
    },
    "change": null
+  },
+  {
+   "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+   "slug": "falcon-9-block-5-starlink-group-15-19",
+   "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+   "mission": "Starlink Group 15-19",
+   "mission_type": "Communications",
+   "mission_description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+   "orbit": "Low Earth Orbit",
+   "vehicle": "Falcon 9 Block 5",
+   "vehicle_family": "Falcon",
+   "provider": "SpaceX",
+   "provider_abbrev": "SpX",
+   "site": {
+    "name": "Vandenberg SFB, CA, USA",
+    "timezone": "America/Los_Angeles",
+    "country": "United States of America"
+   },
+   "pad": {
+    "name": "Space Launch Complex 4E",
+    "latitude": 34.632,
+    "longitude": -120.611
+   },
+   "status": {
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go",
+    "description": "Current T-0 confirmed by official or reliable sources.",
+    "kind": "scheduled"
+   },
+   "net": "2026-12-30T18:21:00.000Z",
+   "precision": {
+    "kind": "minute",
+    "exact": true,
+    "dated": true,
+    "countdown": true,
+    "id": 1,
+    "name": "Minute"
+   },
+   "window": {
+    "start": "2026-12-30T18:21:00.000Z",
+    "end": "2026-12-30T22:21:00.000Z"
+   },
+   "last_updated": "2026-12-20T17:22:33.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/",
+    "info": [],
+    "webcast": []
+   },
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-23T20:02:00.000Z",
+    "previous_status": "Go for Launch",
+    "delta_minutes": 9979,
+    "detected_at": "2026-12-20T17:41:59.667Z"
+   }
   },
   {
    "id": "0196fba7-dd6c-4ba0-bf71-e1460930ffde",
