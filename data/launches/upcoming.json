@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-21T20:39:09.297Z",
+ "generated_at": "2026-12-21T21:38:45.717Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-21T20:39:09.297Z",
-  "sha256": "afc9d82ef543c9a035a9373406807cb54f6d0cd50a71921411a0045491a39398",
+  "retrieved_at": "2026-12-21T21:38:45.717Z",
+  "sha256": "907ea58e8f92e8ca6e2f2fe252bfbea001065f3bccaa4efd5c44bf81555ccef3",
   "pages": 1,
   "upstream_count": 62,
   "upstream_records": 62,
@@ -30,7 +30,8 @@
   "count": 149,
   "by_status": {
    "success": 2,
-   "scheduled": 11,
+   "unknown": 1,
+   "scheduled": 10,
    "unconfirmed": 136
   },
   "by_precision": {
@@ -150,13 +151,7 @@
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "postponed",
-    "previous_net": "2026-12-21T18:35:00.000Z",
-    "previous_status": "Go for Launch",
-    "delta_minutes": 2,
-    "detected_at": "2026-12-21T20:39:09.297Z"
-   }
+   "change": null
   },
   {
    "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
@@ -181,13 +176,13 @@
     "longitude": -97.15799
    },
    "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go",
-    "description": "Current T-0 confirmed by official or reliable sources.",
-    "kind": "scheduled"
+    "id": 6,
+    "name": "Launch in Flight",
+    "abbrev": "In Flight",
+    "description": "The launch vehicle has lifted off from the launchpad.",
+    "kind": "unknown"
    },
-   "net": "2026-12-21T21:10:35.000Z",
+   "net": "2026-12-21T21:13:56.000Z",
    "precision": {
     "kind": "second",
     "exact": true,
@@ -200,13 +195,19 @@
     "start": "2026-12-21T21:00:00.000Z",
     "end": "2026-12-21T22:15:00.000Z"
    },
-   "last_updated": "2026-12-21T20:27:18.000Z",
+   "last_updated": "2026-12-21T21:23:02.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-21T21:10:35.000Z",
+    "previous_status": "Go for Launch",
+    "delta_minutes": 3,
+    "detected_at": "2026-12-21T21:38:45.717Z"
+   }
   },
   {
    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -256,13 +257,7 @@
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "postponed",
-    "previous_net": "2026-12-22T00:36:00.000Z",
-    "previous_status": "Go for Launch",
-    "delta_minutes": 1440,
-    "detected_at": "2026-12-21T20:39:09.297Z"
-   }
+   "change": null
   },
   {
    "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
@@ -462,13 +457,7 @@
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "postponed",
-    "previous_net": "2026-12-23T09:44:25.000Z",
-    "previous_status": "Go for Launch",
-    "delta_minutes": 4320,
-    "detected_at": "2026-12-21T20:39:09.297Z"
-   }
+   "change": null
   },
   {
    "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
