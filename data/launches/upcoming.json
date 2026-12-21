@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-21T01:44:54.674Z",
+ "generated_at": "2026-12-21T02:39:08.497Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-21T01:44:54.674Z",
-  "sha256": "0192a6927c43e7e33569ace9bf35c6974af6f1fe1f821bd25af0c8d1ebe42b53",
+  "retrieved_at": "2026-12-21T02:39:08.497Z",
+  "sha256": "0f6c10931111166961c74f85dfaf5d6be93e5a93178494321acbadfa3e686c05",
   "pages": 1,
   "upstream_count": 62,
   "upstream_records": 62,
@@ -29,7 +29,7 @@
  "stats": {
   "count": 149,
   "by_status": {
-   "unknown": 1,
+   "success": 1,
    "scheduled": 13,
    "unconfirmed": 135
   },
@@ -54,9 +54,9 @@
  "launches": [
   {
    "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
-   "slug": "long-march-8a-satnet-leo-group-tbd",
-   "name": "Long March 8A | SatNet LEO Group TBD?",
-   "mission": "SatNet LEO Group TBD?",
+   "slug": "long-march-8a-satnet-leo-group-32",
+   "name": "Long March 8A | SatNet LEO Group 32",
+   "mission": "SatNet LEO Group 32",
    "mission_type": "Communications",
    "mission_description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group. The constellation will eventually consists of 13000 satellites.",
    "orbit": "Low Earth Orbit",
@@ -75,11 +75,11 @@
     "longitude": 110.930753
    },
    "status": {
-    "id": 6,
-    "name": "Launch in Flight",
-    "abbrev": "In Flight",
-    "description": "The launch vehicle has lifted off from the launchpad.",
-    "kind": "unknown"
+    "id": 3,
+    "name": "Launch Successful",
+    "abbrev": "Success",
+    "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
+    "kind": "success"
    },
    "net": "2026-12-21T00:46:00.000Z",
    "precision": {
@@ -94,13 +94,19 @@
     "start": "2026-12-21T00:35:00.000Z",
     "end": "2026-12-21T01:00:00.000Z"
    },
-   "last_updated": "2026-12-21T01:00:36.000Z",
+   "last_updated": "2026-12-21T02:29:28.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/b6d8c3ba-e676-4366-b3fe-5769486a91ce/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "status",
+    "previous_status": "Launch in Flight",
+    "previous_net": "2026-12-21T00:46:00.000Z",
+    "delta_minutes": null,
+    "detected_at": "2026-12-21T02:39:08.497Z"
+   }
   },
   {
    "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
@@ -300,13 +306,7 @@
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "postponed",
-    "previous_net": "2026-12-22T01:45:00.000Z",
-    "previous_status": "Go for Launch",
-    "delta_minutes": 1440,
-    "detected_at": "2026-12-21T01:44:54.674Z"
-   }
+   "change": null
   },
   {
    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
