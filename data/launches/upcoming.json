@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-21T17:39:07.641Z",
+ "generated_at": "2026-12-21T18:39:12.465Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-21T17:39:07.641Z",
-  "sha256": "00815624a7973ba9290a54346ebf85f6b2aa3552f16975cbc2b6587dbef289de",
+  "retrieved_at": "2026-12-21T18:39:12.465Z",
+  "sha256": "05e59e5659b27d4ef3b8837a94486f37b8bdb38a7ebc06dd157742171ee17876",
   "pages": 1,
   "upstream_count": 62,
   "upstream_records": 62,
@@ -181,7 +181,7 @@
     "description": "Current T-0 confirmed by official or reliable sources.",
     "kind": "scheduled"
    },
-   "net": "2026-12-21T21:01:35.000Z",
+   "net": "2026-12-21T21:10:35.000Z",
    "precision": {
     "kind": "second",
     "exact": true,
@@ -194,13 +194,19 @@
     "start": "2026-12-21T21:00:00.000Z",
     "end": "2026-12-21T22:15:00.000Z"
    },
-   "last_updated": "2026-12-21T17:00:08.000Z",
+   "last_updated": "2026-12-21T18:33:13.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-21T21:01:35.000Z",
+    "previous_status": "Go for Launch",
+    "delta_minutes": 9,
+    "detected_at": "2026-12-21T18:39:12.465Z"
+   }
   },
   {
    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
