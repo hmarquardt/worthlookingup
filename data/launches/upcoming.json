@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-20T23:39:06.886Z",
+ "generated_at": "2026-12-21T00:56:39.150Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-20T23:39:06.886Z",
-  "sha256": "26124191c9fedd843ee49446461572f01550a064ec2217d9a56baaf8659c1868",
+  "retrieved_at": "2026-12-21T00:56:39.150Z",
+  "sha256": "4357557c1253e57f23d21b4eff51fb9ec4de72b0db647c30909af6e6533141fe",
   "pages": 1,
   "upstream_count": 62,
   "upstream_records": 62,
@@ -29,12 +29,13 @@
  "stats": {
   "count": 149,
   "by_status": {
-   "scheduled": 14,
+   "unknown": 1,
+   "scheduled": 13,
    "unconfirmed": 135
   },
   "by_precision": {
-   "hour": 6,
-   "minute": 11,
+   "minute": 12,
+   "hour": 5,
    "second": 1,
    "year": 70,
    "quarter": 34,
@@ -46,7 +47,7 @@
   "period_only": 129,
   "sites": 22,
   "providers": 31,
-  "nearest_net": "2026-12-21T00:40:00.000Z",
+  "nearest_net": "2026-12-21T00:46:00.000Z",
   "window_days": 180,
   "announced_total": 473
  },
@@ -74,32 +75,38 @@
     "longitude": 110.930753
    },
    "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go",
-    "description": "Current T-0 confirmed by official or reliable sources.",
-    "kind": "scheduled"
+    "id": 6,
+    "name": "Launch in Flight",
+    "abbrev": "In Flight",
+    "description": "The launch vehicle has lifted off from the launchpad.",
+    "kind": "unknown"
    },
-   "net": "2026-12-21T00:40:00.000Z",
+   "net": "2026-12-21T00:46:00.000Z",
    "precision": {
-    "kind": "hour",
+    "kind": "minute",
     "exact": true,
     "dated": true,
     "countdown": true,
-    "id": 2,
-    "name": "Hour"
+    "id": 1,
+    "name": "Minute"
    },
    "window": {
     "start": "2026-12-21T00:35:00.000Z",
     "end": "2026-12-21T01:00:00.000Z"
    },
-   "last_updated": "2026-12-20T23:35:14.000Z",
+   "last_updated": "2026-12-21T00:52:30.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/b6d8c3ba-e676-4366-b3fe-5769486a91ce/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-21T00:40:00.000Z",
+    "previous_status": "Go for Launch",
+    "delta_minutes": 6,
+    "detected_at": "2026-12-21T00:56:39.150Z"
+   }
   },
   {
    "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
