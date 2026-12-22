@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-22T15:39:28.783Z",
+ "generated_at": "2026-12-22T16:39:13.514Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,39 +18,39 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-22T15:39:28.783Z",
-  "sha256": "c83cddc9bbff5aee1b45f44d86048c484b6a0bd2cf8e934c9976ce39fb06b6d3",
+  "retrieved_at": "2026-12-22T16:39:13.514Z",
+  "sha256": "5dd61df09eb273a69ca2c44e154e1cf412ea3a38734e74e5bf9b18cb61f1ecd9",
   "pages": 1,
-  "upstream_count": 61,
-  "upstream_records": 61,
-  "announced_total": 472,
+  "upstream_count": 62,
+  "upstream_records": 62,
+  "announced_total": 473,
   "duplicates_removed": 0
  },
  "stats": {
-  "count": 148,
+  "count": 149,
   "by_status": {
    "success": 1,
    "unknown": 1,
    "scheduled": 12,
-   "unconfirmed": 134
+   "unconfirmed": 135
   },
   "by_precision": {
-   "minute": 12,
-   "second": 2,
+   "minute": 11,
+   "second": 1,
+   "day": 3,
    "hour": 5,
    "year": 70,
    "quarter": 32,
-   "month": 25,
-   "day": 2
+   "month": 27
   },
-  "with_published_time": 19,
-  "with_published_date": 21,
-  "period_only": 127,
-  "sites": 22,
-  "providers": 31,
+  "with_published_time": 17,
+  "with_published_date": 20,
+  "period_only": 129,
+  "sites": 23,
+  "providers": 32,
   "nearest_net": "2026-12-21T18:37:00.000Z",
   "window_days": 180,
-  "announced_total": 472
+  "announced_total": 473
  },
  "launches": [
   {
@@ -97,7 +97,7 @@
    },
    "last_updated": "2026-12-21T20:05:30.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/?format=json",
     "info": [],
     "webcast": []
    },
@@ -147,33 +147,33 @@
    },
    "last_updated": "2026-12-22T14:46:48.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/?format=json",
     "info": [],
     "webcast": []
    },
    "change": null
   },
   {
-   "id": "22e117bf-041c-49d5-9d09-7b180036e143",
-   "slug": "ariane-62-metop-sg-b1",
-   "name": "Ariane 62 | Metop-SG B1",
-   "mission": "Metop-SG B1",
-   "mission_type": "Earth Science",
-   "mission_description": "Second of EUMETSAT's second generation of Metop weather satellites.",
-   "orbit": "Sun-Synchronous Orbit",
-   "vehicle": "Ariane 62",
-   "vehicle_family": "Ariane",
-   "provider": "Arianespace",
-   "provider_abbrev": "ASA",
+   "id": "82949491-5117-4e7c-8d48-10304d2868ca",
+   "slug": "soyuz-21bfregat-kosmos-eks-7tundra-7",
+   "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
+   "mission": "Kosmos (EKS 7/Tundra 7?)",
+   "mission_type": "Government/Top Secret",
+   "mission_description": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC. The Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
+   "orbit": "Elliptical Orbit",
+   "vehicle": "Soyuz 2.1b Fregat",
+   "vehicle_family": "Soyuz",
+   "provider": "Russian Space Forces",
+   "provider_abbrev": "VKS",
    "site": {
-    "name": "Guiana Space Centre, French Guiana",
-    "timezone": "America/Cayenne",
-    "country": "French Guiana"
+    "name": "Plesetsk Cosmodrome, Russian Federation",
+    "timezone": "Europe/Moscow",
+    "country": "Russia"
    },
    "pad": {
-    "name": "Ariane Launch Area 4",
-    "latitude": 5.256319,
-    "longitude": -52.786838
+    "name": "Unknown Pad",
+    "latitude": 62.925556,
+    "longitude": 40.577778
    },
    "status": {
     "id": 1,
@@ -182,22 +182,22 @@
     "description": "Current T-0 confirmed by official or reliable sources.",
     "kind": "scheduled"
    },
-   "net": "2026-12-23T00:36:00.000Z",
+   "net": "2026-12-22T21:00:00.000Z",
    "precision": {
-    "kind": "minute",
-    "exact": true,
+    "kind": "day",
+    "exact": false,
     "dated": true,
-    "countdown": true,
-    "id": 1,
-    "name": "Minute"
+    "countdown": false,
+    "id": 5,
+    "name": "Day"
    },
    "window": {
-    "start": "2026-12-23T00:36:00.000Z",
-    "end": "2026-12-23T00:36:00.000Z"
+    "start": "2026-12-22T21:00:00.000Z",
+    "end": "2026-12-23T09:00:00.000Z"
    },
-   "last_updated": "2026-12-21T20:36:24.000Z",
+   "last_updated": "2026-12-22T16:20:59.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/82949491-5117-4e7c-8d48-10304d2868ca/?format=json",
     "info": [],
     "webcast": []
    },
@@ -247,7 +247,7 @@
    },
    "last_updated": "2026-12-21T01:24:36.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/599ba2df-7483-4b2f-a083-2b5ddc06e069/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/599ba2df-7483-4b2f-a083-2b5ddc06e069/?format=json",
     "info": [],
     "webcast": []
    },
@@ -295,9 +295,9 @@
     "start": "2026-12-23T20:02:00.000Z",
     "end": "2026-12-24T00:02:00.000Z"
    },
-   "last_updated": "2026-12-20T20:02:13.000Z",
+   "last_updated": "2026-12-22T15:42:26.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/?format=json",
     "info": [],
     "webcast": []
    },
@@ -347,7 +347,7 @@
    },
    "last_updated": "2026-12-17T19:06:47.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/?format=json",
     "info": [],
     "webcast": []
    },
@@ -397,57 +397,7 @@
    },
    "last_updated": "2026-12-22T03:01:44.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
-  {
-   "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-   "slug": "vega-c-iride-1",
-   "name": "Vega-C | IRIDE 1",
-   "mission": "IRIDE 1",
-   "mission_type": "Earth Science",
-   "mission_description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
-   "orbit": "Low Earth Orbit",
-   "vehicle": "Vega-C",
-   "vehicle_family": "Vega",
-   "provider": "Avio S.p.A",
-   "provider_abbrev": "Avio",
-   "site": {
-    "name": "Guiana Space Centre, French Guiana",
-    "timezone": "America/Cayenne",
-    "country": "French Guiana"
-   },
-   "pad": {
-    "name": "Ariane Launch Area 1 (ELV)",
-    "latitude": 5.236,
-    "longitude": -52.775
-   },
-   "status": {
-    "id": 8,
-    "name": "To Be Confirmed",
-    "abbrev": "TBC",
-    "description": "Awaiting official confirmation - current date is known with some certainty.",
-    "kind": "unconfirmed"
-   },
-   "net": "2026-12-26T09:44:25.000Z",
-   "precision": {
-    "kind": "second",
-    "exact": true,
-    "dated": true,
-    "countdown": true,
-    "id": 0,
-    "name": "Second"
-   },
-   "window": {
-    "start": "2026-12-26T09:44:25.000Z",
-    "end": "2026-12-26T09:44:25.000Z"
-   },
-   "last_updated": "2026-12-21T19:53:55.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/?format=json",
     "info": [],
     "webcast": []
    },
@@ -497,7 +447,7 @@
    },
    "last_updated": "2026-12-19T10:26:05.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/?format=json",
     "info": [],
     "webcast": []
    },
@@ -547,7 +497,7 @@
    },
    "last_updated": "2026-12-22T05:14:11.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/?format=json",
     "info": [],
     "webcast": []
    },
@@ -597,7 +547,7 @@
    },
    "last_updated": "2026-12-19T23:48:02.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/?format=json",
     "info": [],
     "webcast": []
    },
@@ -647,7 +597,7 @@
    },
    "last_updated": "2026-12-17T19:07:02.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/2827cda3-4066-4607-a3f5-2baac564cafd/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/2827cda3-4066-4607-a3f5-2baac564cafd/?format=json",
     "info": [],
     "webcast": []
    },
@@ -697,7 +647,7 @@
    },
    "last_updated": "2026-12-20T17:22:33.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/?format=json",
     "info": [],
     "webcast": []
    },
@@ -1403,6 +1353,62 @@
     "webcast": []
    },
    "change": null
+  },
+  {
+   "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+   "slug": "ariane-62-metop-sg-b1",
+   "name": "Ariane 62 | Metop-SG B1",
+   "mission": "Metop-SG B1",
+   "mission_type": "Earth Science",
+   "mission_description": "Second of EUMETSAT's second generation of Metop weather satellites.",
+   "orbit": "Sun-Synchronous Orbit",
+   "vehicle": "Ariane 62",
+   "vehicle_family": "Ariane",
+   "provider": "Arianespace",
+   "provider_abbrev": "ASA",
+   "site": {
+    "name": "Guiana Space Centre, French Guiana",
+    "timezone": "America/Cayenne",
+    "country": "French Guiana"
+   },
+   "pad": {
+    "name": "Ariane Launch Area 4",
+    "latitude": 5.256319,
+    "longitude": -52.786838
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2026-12-31T00:00:00.000Z",
+   "precision": {
+    "kind": "month",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "id": 7,
+    "name": "Month"
+   },
+   "window": {
+    "start": "2026-12-31T00:00:00.000Z",
+    "end": "2026-12-31T00:00:00.000Z"
+   },
+   "last_updated": "2026-12-22T15:43:49.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/?format=json",
+    "info": [],
+    "webcast": []
+   },
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-23T00:36:00.000Z",
+    "previous_status": "Go for Launch",
+    "delta_minutes": 11484,
+    "detected_at": "2026-12-22T16:39:13.514Z"
+   }
   },
   {
    "id": "280fba47-8e6e-4a4f-8bdd-b9687d99a9c5",
@@ -2858,6 +2864,62 @@
     "webcast": []
    },
    "change": null
+  },
+  {
+   "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+   "slug": "vega-c-iride-1",
+   "name": "Vega-C | IRIDE 1",
+   "mission": "IRIDE 1",
+   "mission_type": "Earth Science",
+   "mission_description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
+   "orbit": "Low Earth Orbit",
+   "vehicle": "Vega-C",
+   "vehicle_family": "Vega",
+   "provider": "Avio S.p.A",
+   "provider_abbrev": "Avio",
+   "site": {
+    "name": "Guiana Space Centre, French Guiana",
+    "timezone": "America/Cayenne",
+    "country": "French Guiana"
+   },
+   "pad": {
+    "name": "Ariane Launch Area 1 (ELV)",
+    "latitude": 5.236,
+    "longitude": -52.775
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2026-12-31T00:00:00.000Z",
+   "precision": {
+    "kind": "month",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "id": 7,
+    "name": "Month"
+   },
+   "window": {
+    "start": "2026-12-31T00:00:00.000Z",
+    "end": "2026-12-31T00:00:00.000Z"
+   },
+   "last_updated": "2026-12-22T15:45:10.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/?format=json",
+    "info": [],
+    "webcast": []
+   },
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-26T09:44:25.000Z",
+    "previous_status": "To Be Confirmed",
+    "delta_minutes": 6616,
+    "detected_at": "2026-12-22T16:39:13.514Z"
+   }
   },
   {
    "id": "91b13c6c-4525-496d-997b-3521bb6a4cd8",
@@ -4458,7 +4520,7 @@
    },
    "last_updated": "2026-10-26T12:51:11.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/dc570565-4dcf-4ab9-8174-bf88efef477f/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/dc570565-4dcf-4ab9-8174-bf88efef477f/?format=json",
     "info": [],
     "webcast": []
    },
@@ -5009,7 +5071,7 @@
    },
    "last_updated": "2026-12-18T14:49:18.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/?format=json",
     "info": [],
     "webcast": []
    },
@@ -5059,7 +5121,7 @@
    },
    "last_updated": "2026-12-07T16:58:06.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/21561fba-dc41-41b3-9d18-e13339fc3396/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/21561fba-dc41-41b3-9d18-e13339fc3396/?format=json",
     "info": [],
     "webcast": []
    },
@@ -5109,7 +5171,7 @@
    },
    "last_updated": "2026-12-18T14:58:50.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/?format=json",
     "info": [],
     "webcast": []
    },
@@ -5159,7 +5221,7 @@
    },
    "last_updated": "2026-11-24T11:40:25.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/7149bbf6-bf27-4115-bb19-8c7c7b93fad9/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/7149bbf6-bf27-4115-bb19-8c7c7b93fad9/?format=json",
     "info": [],
     "webcast": []
    },
@@ -5209,7 +5271,7 @@
    },
    "last_updated": "2026-08-13T14:29:16.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/0d6ad64c-3aed-4041-b095-e1d951bc6d29/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/0d6ad64c-3aed-4041-b095-e1d951bc6d29/?format=json",
     "info": [],
     "webcast": []
    },
@@ -5310,7 +5372,7 @@
    },
    "last_updated": "2025-04-10T05:43:50.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/5276b922-e440-466b-9b19-5851a2d67e75/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/5276b922-e440-466b-9b19-5851a2d67e75/?format=api",
     "info": [],
     "webcast": []
    },
@@ -5960,7 +6022,7 @@
    },
    "last_updated": "2025-04-10T05:45:58.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/3624047e-9891-420b-820f-7db4a7570383/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/3624047e-9891-420b-820f-7db4a7570383/?format=api",
     "info": [],
     "webcast": []
    },
@@ -6922,7 +6984,7 @@
    },
    "last_updated": "2025-04-10T05:47:42.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/cedcc397-f2c2-439f-9bed-b983669fc205/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/cedcc397-f2c2-439f-9bed-b983669fc205/?format=api",
     "info": [],
     "webcast": []
    },
