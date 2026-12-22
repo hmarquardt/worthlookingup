@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-22T02:38:59.682Z",
+ "generated_at": "2026-12-22T03:39:20.434Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-22T02:38:59.682Z",
-  "sha256": "78057f62961f6d9891e1a45a1bf43895c9920541a345b93f020860469e3d84a0",
+  "retrieved_at": "2026-12-22T03:39:20.434Z",
+  "sha256": "9e6925a37afc16addc7dd93a0f260a0f273d971b839e694ccab19164ef6b849b",
   "pages": 1,
   "upstream_count": 62,
   "upstream_records": 62,
@@ -37,15 +37,15 @@
   "by_precision": {
    "minute": 13,
    "second": 2,
-   "hour": 4,
+   "hour": 5,
    "year": 70,
-   "quarter": 33,
+   "quarter": 32,
    "month": 25,
    "day": 2
   },
-  "with_published_time": 19,
-  "with_published_date": 21,
-  "period_only": 128,
+  "with_published_time": 20,
+  "with_published_date": 22,
+  "period_only": 127,
   "sites": 22,
   "providers": 31,
   "nearest_net": "2026-12-21T00:46:00.000Z",
@@ -402,6 +402,62 @@
     "webcast": []
    },
    "change": null
+  },
+  {
+   "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+   "slug": "electron-blacksky-gen-3-7",
+   "name": "Electron | BlackSky Gen-3 7",
+   "mission": "BlackSky Gen-3 7",
+   "mission_type": "Earth Science",
+   "mission_description": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC. 7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+   "orbit": "Low Earth Orbit",
+   "vehicle": "Electron",
+   "vehicle_family": null,
+   "provider": "Rocket Lab",
+   "provider_abbrev": "RL",
+   "site": {
+    "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+    "timezone": "Pacific/Auckland",
+    "country": "New Zealand"
+   },
+   "pad": {
+    "name": "Unknown Pad",
+    "latitude": -39.260881,
+    "longitude": 177.865826
+   },
+   "status": {
+    "id": 8,
+    "name": "To Be Confirmed",
+    "abbrev": "TBC",
+    "description": "Awaiting official confirmation - current date is known with some certainty.",
+    "kind": "unconfirmed"
+   },
+   "net": "2026-12-26T05:15:00.000Z",
+   "precision": {
+    "kind": "hour",
+    "exact": true,
+    "dated": true,
+    "countdown": true,
+    "id": 2,
+    "name": "Hour"
+   },
+   "window": {
+    "start": "2026-12-26T05:15:00.000Z",
+    "end": "2026-12-26T15:00:00.000Z"
+   },
+   "last_updated": "2026-12-22T03:01:44.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/",
+    "info": [],
+    "webcast": []
+   },
+   "change": {
+    "kind": "advanced",
+    "previous_net": "2026-12-31T00:00:00.000Z",
+    "previous_status": "To Be Determined",
+    "delta_minutes": -6885,
+    "detected_at": "2026-12-22T03:39:20.434Z"
+   }
   },
   {
    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -2302,57 +2358,6 @@
    "last_updated": "2025-11-14T15:27:42.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/581d1d85-bbe8-48f1-9dac-5b4e63503896/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
-  {
-   "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-   "slug": "electron-blacksky-gen-3-7",
-   "name": "Electron | BlackSky Gen-3 7",
-   "mission": "BlackSky Gen-3 7",
-   "mission_type": "Earth Science",
-   "mission_description": "BlackSky Gen-3 Earth-imaging satellites",
-   "orbit": "Low Earth Orbit",
-   "vehicle": "Electron",
-   "vehicle_family": null,
-   "provider": "Rocket Lab",
-   "provider_abbrev": "RL",
-   "site": {
-    "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-    "timezone": "Pacific/Auckland",
-    "country": "New Zealand"
-   },
-   "pad": {
-    "name": "Unknown Pad",
-    "latitude": -39.260881,
-    "longitude": 177.865826
-   },
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD",
-    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
-    "kind": "unconfirmed"
-   },
-   "net": "2026-12-31T00:00:00.000Z",
-   "precision": {
-    "kind": "quarter",
-    "exact": false,
-    "dated": false,
-    "countdown": false,
-    "quarter": 4,
-    "id": 11,
-    "name": "Quarter 4"
-   },
-   "window": {
-    "start": "2026-12-31T00:00:00.000Z",
-    "end": "2026-12-31T00:00:00.000Z"
-   },
-   "last_updated": "2026-11-05T21:45:56.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/",
     "info": [],
     "webcast": []
    },
@@ -5865,13 +5870,7 @@
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "postponed",
-    "previous_net": "2027-02-27T00:00:00.000Z",
-    "previous_status": "To Be Determined",
-    "delta_minutes": 410,
-    "detected_at": "2026-12-22T02:38:59.682Z"
-   }
+   "change": null
   },
   {
    "id": "0b85fcca-5252-48d7-9ccb-c10b1da9d183",
