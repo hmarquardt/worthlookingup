@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-22T04:38:56.738Z",
+ "generated_at": "2026-12-22T05:38:58.297Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-22T04:38:56.738Z",
-  "sha256": "9e6925a37afc16addc7dd93a0f260a0f273d971b839e694ccab19164ef6b849b",
+  "retrieved_at": "2026-12-22T05:38:58.297Z",
+  "sha256": "3c7da17eb2381cdb693aa499b4b0594dc4f2903bd45f0a2204f05f7db6d6483d",
   "pages": 1,
   "upstream_count": 62,
   "upstream_records": 62,
@@ -31,8 +31,8 @@
   "by_status": {
    "success": 2,
    "unknown": 1,
-   "scheduled": 11,
-   "unconfirmed": 135
+   "scheduled": 12,
+   "unconfirmed": 134
   },
   "by_precision": {
    "minute": 13,
@@ -555,12 +555,12 @@
   },
   {
    "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
-   "slug": "smart-dragon-3-unknown-payload",
-   "name": "Smart Dragon 3 | Unknown Payload",
-   "mission": "Unknown Payload",
-   "mission_type": "Unknown",
-   "mission_description": "Details TBD.",
-   "orbit": "Unknown",
+   "slug": "smart-dragon-3-geely-constellation-group-07",
+   "name": "Smart Dragon 3 | Geely Constellation Group 07?",
+   "mission": "Geely Constellation Group 07?",
+   "mission_type": "Communications",
+   "mission_description": "12 LEO communications satellites for Chinese car manufacturer Geely Automotive for testing autonomous driving/inter-vehicle communication services. They also carry payloads for ocean observation.",
+   "orbit": "Low Earth Orbit",
    "vehicle": "Smart Dragon 3",
    "vehicle_family": "Smart Dragon",
    "provider": "China Rocket Co. Ltd.",
@@ -571,18 +571,18 @@
     "country": "China"
    },
    "pad": {
-    "name": "Rizhao offshore launch location",
-    "latitude": 35.391667,
-    "longitude": 119.598667
+    "name": "Haiyang offshore launch location",
+    "latitude": 36.631333,
+    "longitude": 121.198361
    },
    "status": {
-    "id": 8,
-    "name": "To Be Confirmed",
-    "abbrev": "TBC",
-    "description": "Awaiting official confirmation - current date is known with some certainty.",
-    "kind": "unconfirmed"
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go",
+    "description": "Current T-0 confirmed by official or reliable sources.",
+    "kind": "scheduled"
    },
-   "net": "2026-12-27T00:00:00.000Z",
+   "net": "2026-12-27T00:50:00.000Z",
    "precision": {
     "kind": "hour",
     "exact": true,
@@ -592,16 +592,22 @@
     "name": "Hour"
    },
    "window": {
-    "start": "2026-12-27T00:00:00.000Z",
-    "end": "2026-12-27T04:00:00.000Z"
+    "start": "2026-12-27T00:41:00.000Z",
+    "end": "2026-12-27T01:02:00.000Z"
    },
-   "last_updated": "2026-12-18T03:48:53.000Z",
+   "last_updated": "2026-12-22T05:14:11.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-27T00:00:00.000Z",
+    "previous_status": "To Be Confirmed",
+    "delta_minutes": 50,
+    "detected_at": "2026-12-22T05:38:58.297Z"
+   }
   },
   {
    "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
