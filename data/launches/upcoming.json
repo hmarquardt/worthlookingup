@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-23T08:39:14.935Z",
+ "generated_at": "2026-12-23T09:38:56.080Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,23 +18,22 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-23T08:39:14.935Z",
-  "sha256": "a677157163501e16bac0a1e5b0d15ef7bcca6b8cc869ca2371a72471bd022d74",
+  "retrieved_at": "2026-12-23T09:38:56.080Z",
+  "sha256": "bff67cd55c13414afbeefa1392c11b50fdff39e057775a37d374cdf59305764b",
   "pages": 1,
-  "upstream_count": 61,
-  "upstream_records": 61,
+  "upstream_count": 60,
+  "upstream_records": 60,
   "announced_total": 471,
   "duplicates_removed": 0
  },
  "stats": {
-  "count": 148,
+  "count": 147,
   "by_status": {
-   "success": 2,
    "scheduled": 11,
+   "success": 1,
    "unconfirmed": 135
   },
   "by_precision": {
-   "second": 1,
    "day": 3,
    "minute": 10,
    "hour": 5,
@@ -42,66 +41,16 @@
    "quarter": 32,
    "month": 27
   },
-  "with_published_time": 16,
-  "with_published_date": 19,
+  "with_published_time": 15,
+  "with_published_date": 18,
   "period_only": 129,
-  "sites": 23,
+  "sites": 22,
   "providers": 31,
-  "nearest_net": "2026-12-21T21:13:57.000Z",
+  "nearest_net": "2026-12-22T21:00:00.000Z",
   "window_days": 180,
   "announced_total": 471
  },
  "launches": [
-  {
-   "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-   "slug": "starship-starlink-group-31-3-starship-flight-16",
-   "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-   "mission": "Starlink Group 31-3 (Starship Flight 16)",
-   "mission_type": "Communications",
-   "mission_description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching. The ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 1…",
-   "orbit": "Low Earth Orbit",
-   "vehicle": "Starship V3",
-   "vehicle_family": "Starship",
-   "provider": "SpaceX",
-   "provider_abbrev": "SpX",
-   "site": {
-    "name": "SpaceX Starbase, TX, USA",
-    "timezone": "America/Chicago",
-    "country": "United States of America"
-   },
-   "pad": {
-    "name": "Orbital Launch Pad 2",
-    "latitude": 25.99677,
-    "longitude": -97.15799
-   },
-   "status": {
-    "id": 3,
-    "name": "Launch Successful",
-    "abbrev": "Success",
-    "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
-    "kind": "success"
-   },
-   "net": "2026-12-21T21:13:57.000Z",
-   "precision": {
-    "kind": "second",
-    "exact": true,
-    "dated": true,
-    "countdown": true,
-    "id": 0,
-    "name": "Second"
-   },
-   "window": {
-    "start": "2026-12-21T21:00:00.000Z",
-    "end": "2026-12-21T22:15:00.000Z"
-   },
-   "last_updated": "2026-12-22T19:51:54.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/?format=json",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
   {
    "id": "82949491-5117-4e7c-8d48-10304d2868ca",
    "slug": "soyuz-21bfregat-kosmos-eks-7tundra-7",
@@ -146,7 +95,7 @@
    },
    "last_updated": "2026-12-22T16:20:59.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/82949491-5117-4e7c-8d48-10304d2868ca/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/82949491-5117-4e7c-8d48-10304d2868ca/",
     "info": [],
     "webcast": []
    },
@@ -196,7 +145,7 @@
    },
    "last_updated": "2026-12-23T06:46:06.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/599ba2df-7483-4b2f-a083-2b5ddc06e069/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/599ba2df-7483-4b2f-a083-2b5ddc06e069/",
     "info": [],
     "webcast": []
    },
@@ -246,7 +195,7 @@
    },
    "last_updated": "2026-12-22T15:42:26.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
     "info": [],
     "webcast": []
    },
@@ -296,7 +245,7 @@
    },
    "last_updated": "2026-12-17T19:06:47.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/",
     "info": [],
     "webcast": []
    },
@@ -346,7 +295,7 @@
    },
    "last_updated": "2026-12-22T03:01:44.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/",
     "info": [],
     "webcast": []
    },
@@ -396,7 +345,7 @@
    },
    "last_updated": "2026-12-19T10:26:05.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/",
     "info": [],
     "webcast": []
    },
@@ -446,7 +395,7 @@
    },
    "last_updated": "2026-12-22T05:14:11.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/",
     "info": [],
     "webcast": []
    },
@@ -496,7 +445,7 @@
    },
    "last_updated": "2026-12-19T23:48:02.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/",
     "info": [],
     "webcast": []
    },
@@ -546,7 +495,7 @@
    },
    "last_updated": "2026-12-17T19:07:02.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/2827cda3-4066-4607-a3f5-2baac564cafd/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/2827cda3-4066-4607-a3f5-2baac564cafd/",
     "info": [],
     "webcast": []
    },
@@ -596,7 +545,7 @@
    },
    "last_updated": "2026-12-20T17:22:33.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/",
     "info": [],
     "webcast": []
    },
@@ -4958,7 +4907,7 @@
    },
    "last_updated": "2026-12-18T14:49:18.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/",
     "info": [],
     "webcast": []
    },
@@ -5008,7 +4957,7 @@
    },
    "last_updated": "2026-12-07T16:58:06.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/21561fba-dc41-41b3-9d18-e13339fc3396/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/21561fba-dc41-41b3-9d18-e13339fc3396/",
     "info": [],
     "webcast": []
    },
@@ -5058,7 +5007,7 @@
    },
    "last_updated": "2026-12-18T14:58:50.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/",
     "info": [],
     "webcast": []
    },
@@ -5108,7 +5057,7 @@
    },
    "last_updated": "2026-11-24T11:40:25.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/7149bbf6-bf27-4115-bb19-8c7c7b93fad9/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/7149bbf6-bf27-4115-bb19-8c7c7b93fad9/",
     "info": [],
     "webcast": []
    },
@@ -5158,7 +5107,7 @@
    },
    "last_updated": "2026-08-13T14:29:16.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/0d6ad64c-3aed-4041-b095-e1d951bc6d29/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/0d6ad64c-3aed-4041-b095-e1d951bc6d29/",
     "info": [],
     "webcast": []
    },
@@ -5208,7 +5157,7 @@
    },
    "last_updated": "2026-12-22T20:03:46.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/",
     "info": [],
     "webcast": []
    },
@@ -5409,7 +5358,7 @@
    },
    "last_updated": "2026-12-19T16:57:39.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/602dd99f-c8da-43cb-b984-424ce57a50de/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/602dd99f-c8da-43cb-b984-424ce57a50de/",
     "info": [],
     "webcast": []
    },
@@ -5459,7 +5408,7 @@
    },
    "last_updated": "2026-12-19T16:58:31.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/",
     "info": [],
     "webcast": []
    },
@@ -5759,7 +5708,7 @@
    },
    "last_updated": "2026-09-11T21:29:13.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/d1a3807e-f304-467c-a095-e08b86924347/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/d1a3807e-f304-467c-a095-e08b86924347/?format=json",
     "info": [],
     "webcast": []
    },
