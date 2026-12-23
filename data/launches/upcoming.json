@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-23T06:43:24.489Z",
+ "generated_at": "2026-12-23T07:39:33.800Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-23T06:43:24.489Z",
-  "sha256": "73b933154348dba1dda924885395b3822b62d358a9fc9d5cfe0ebdc762f01ba1",
+  "retrieved_at": "2026-12-23T07:39:33.800Z",
+  "sha256": "5c6ff04939d84c81d1897e21f46c63978d33f4489cdab433f0159b8a7855cedf",
   "pages": 1,
   "upstream_count": 61,
   "upstream_records": 61,
@@ -29,9 +29,8 @@
  "stats": {
   "count": 148,
   "by_status": {
-   "success": 1,
+   "success": 2,
    "scheduled": 11,
-   "unknown": 1,
    "unconfirmed": 135
   },
   "by_precision": {
@@ -176,11 +175,11 @@
     "longitude": 177.864469
    },
    "status": {
-    "id": 9,
-    "name": "Payload Deployed",
-    "abbrev": "Deployed",
-    "description": "Deployment of the payload(s) has been confirmed.",
-    "kind": "unknown"
+    "id": 3,
+    "name": "Launch Successful",
+    "abbrev": "Success",
+    "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
+    "kind": "success"
    },
    "net": "2026-12-23T05:16:00.000Z",
    "precision": {
@@ -195,7 +194,7 @@
     "start": "2026-12-23T05:16:00.000Z",
     "end": "2026-12-23T05:16:00.000Z"
    },
-   "last_updated": "2026-12-23T06:36:57.000Z",
+   "last_updated": "2026-12-23T06:46:06.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/599ba2df-7483-4b2f-a083-2b5ddc06e069/",
     "info": [],
@@ -203,10 +202,10 @@
    },
    "change": {
     "kind": "status",
-    "previous_status": "Launch in Flight",
+    "previous_status": "Payload Deployed",
     "previous_net": "2026-12-23T05:16:00.000Z",
     "delta_minutes": null,
-    "detected_at": "2026-12-23T06:43:24.489Z"
+    "detected_at": "2026-12-23T07:39:33.800Z"
    }
   },
   {
@@ -253,7 +252,7 @@
    },
    "last_updated": "2026-12-22T15:42:26.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
     "info": [],
     "webcast": []
    },
@@ -503,7 +502,7 @@
    },
    "last_updated": "2026-12-19T23:48:02.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/",
     "info": [],
     "webcast": []
    },
