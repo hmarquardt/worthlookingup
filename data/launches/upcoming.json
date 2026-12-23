@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-23T05:38:54.199Z",
+ "generated_at": "2026-12-23T06:43:24.489Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,91 +18,41 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-23T05:38:54.199Z",
-  "sha256": "e082b97c17d9a922a95db35ebdea4cd8da4bc3af671af806554b8c3a08ddab70",
+  "retrieved_at": "2026-12-23T06:43:24.489Z",
+  "sha256": "73b933154348dba1dda924885395b3822b62d358a9fc9d5cfe0ebdc762f01ba1",
   "pages": 1,
-  "upstream_count": 62,
-  "upstream_records": 62,
+  "upstream_count": 61,
+  "upstream_records": 61,
   "announced_total": 471,
   "duplicates_removed": 0
  },
  "stats": {
-  "count": 149,
+  "count": 148,
   "by_status": {
-   "success": 2,
+   "success": 1,
    "scheduled": 11,
    "unknown": 1,
    "unconfirmed": 135
   },
   "by_precision": {
-   "minute": 11,
    "second": 1,
    "day": 3,
+   "minute": 10,
    "hour": 5,
    "year": 70,
    "quarter": 32,
    "month": 27
   },
-  "with_published_time": 17,
-  "with_published_date": 20,
+  "with_published_time": 16,
+  "with_published_date": 19,
   "period_only": 129,
   "sites": 23,
-  "providers": 32,
-  "nearest_net": "2026-12-21T18:37:00.000Z",
+  "providers": 31,
+  "nearest_net": "2026-12-21T21:13:57.000Z",
   "window_days": 180,
   "announced_total": 471
  },
  "launches": [
-  {
-   "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
-   "slug": "kuaizhou-1a-centispace-1-group-07-01-02",
-   "name": "Kuaizhou 1A | CentiSpace-1 Group 07-01 & 02",
-   "mission": "CentiSpace-1 Group 07-01 & 02",
-   "mission_type": "Navigation",
-   "mission_description": "2 Chinese commercial small satellites by Beijing-based company Future Navigation for providing GNSS augmentation signals services from LEO. They are part of a planned 160 satellites constellation.",
-   "orbit": "Low Earth Orbit",
-   "vehicle": "Kuaizhou 1A",
-   "vehicle_family": "Kuaizhou",
-   "provider": "ExPace",
-   "provider_abbrev": "EP",
-   "site": {
-    "name": "Jiuquan Satellite Launch Center, People's Republic of China",
-    "timezone": "Asia/Shanghai",
-    "country": "China"
-   },
-   "pad": {
-    "name": "Launch Area 95A",
-    "latitude": 40.969117,
-    "longitude": 100.343333
-   },
-   "status": {
-    "id": 3,
-    "name": "Launch Successful",
-    "abbrev": "Success",
-    "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
-    "kind": "success"
-   },
-   "net": "2026-12-21T18:37:00.000Z",
-   "precision": {
-    "kind": "minute",
-    "exact": true,
-    "dated": true,
-    "countdown": true,
-    "id": 1,
-    "name": "Minute"
-   },
-   "window": {
-    "start": "2026-12-21T18:28:00.000Z",
-    "end": "2026-12-21T18:50:00.000Z"
-   },
-   "last_updated": "2026-12-21T20:05:30.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
   {
    "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
    "slug": "starship-starlink-group-31-3-starship-flight-16",
@@ -226,10 +176,10 @@
     "longitude": 177.864469
    },
    "status": {
-    "id": 6,
-    "name": "Launch in Flight",
-    "abbrev": "In Flight",
-    "description": "The launch vehicle has lifted off from the launchpad.",
+    "id": 9,
+    "name": "Payload Deployed",
+    "abbrev": "Deployed",
+    "description": "Deployment of the payload(s) has been confirmed.",
     "kind": "unknown"
    },
    "net": "2026-12-23T05:16:00.000Z",
@@ -245,7 +195,7 @@
     "start": "2026-12-23T05:16:00.000Z",
     "end": "2026-12-23T05:16:00.000Z"
    },
-   "last_updated": "2026-12-23T05:36:20.000Z",
+   "last_updated": "2026-12-23T06:36:57.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/599ba2df-7483-4b2f-a083-2b5ddc06e069/",
     "info": [],
@@ -253,10 +203,10 @@
    },
    "change": {
     "kind": "status",
-    "previous_status": "Go for Launch",
+    "previous_status": "Launch in Flight",
     "previous_net": "2026-12-23T05:16:00.000Z",
     "delta_minutes": null,
-    "detected_at": "2026-12-23T05:38:54.199Z"
+    "detected_at": "2026-12-23T06:43:24.489Z"
    }
   },
   {
@@ -303,7 +253,7 @@
    },
    "last_updated": "2026-12-22T15:42:26.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/?format=json",
     "info": [],
     "webcast": []
    },
@@ -553,7 +503,7 @@
    },
    "last_updated": "2026-12-19T23:48:02.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/?format=json",
     "info": [],
     "webcast": []
    },
