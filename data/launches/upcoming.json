@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-23T01:40:31.230Z",
+ "generated_at": "2026-12-23T04:39:10.308Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-23T01:40:31.230Z",
-  "sha256": "4bcfe2ed7e83954e1ca70396c9261bbacbf79cfdaa7c9979b8c43b446ff75120",
+  "retrieved_at": "2026-12-23T04:39:10.308Z",
+  "sha256": "80c82955b81c9fbc73a2c7ba402d0f89b7843f63fb83a863aaad2ca6a0bf6e97",
   "pages": 1,
   "upstream_count": 62,
   "upstream_records": 62,
@@ -231,7 +231,7 @@
     "description": "Current T-0 confirmed by official or reliable sources.",
     "kind": "scheduled"
    },
-   "net": "2026-12-23T04:45:00.000Z",
+   "net": "2026-12-23T05:16:00.000Z",
    "precision": {
     "kind": "minute",
     "exact": true,
@@ -241,16 +241,22 @@
     "name": "Minute"
    },
    "window": {
-    "start": "2026-12-23T04:45:00.000Z",
-    "end": "2026-12-23T04:45:00.000Z"
+    "start": "2026-12-23T05:16:00.000Z",
+    "end": "2026-12-23T05:16:00.000Z"
    },
-   "last_updated": "2026-12-22T21:04:50.000Z",
+   "last_updated": "2026-12-23T04:22:09.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/599ba2df-7483-4b2f-a083-2b5ddc06e069/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-23T04:45:00.000Z",
+    "previous_status": "Go for Launch",
+    "delta_minutes": 31,
+    "detected_at": "2026-12-23T04:39:10.308Z"
+   }
   },
   {
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
@@ -296,7 +302,7 @@
    },
    "last_updated": "2026-12-22T15:42:26.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
     "info": [],
     "webcast": []
    },
@@ -546,7 +552,7 @@
    },
    "last_updated": "2026-12-19T23:48:02.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/",
     "info": [],
     "webcast": []
    },
@@ -646,7 +652,7 @@
    },
    "last_updated": "2026-12-20T17:22:33.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/",
     "info": [],
     "webcast": []
    },
@@ -7022,7 +7028,7 @@
    },
    "last_updated": "2026-12-18T14:34:02.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/cf2647a7-e99a-4cbe-acab-a206a2f2fc3a/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/cf2647a7-e99a-4cbe-acab-a206a2f2fc3a/?format=json",
     "info": [],
     "webcast": []
    },
@@ -7124,7 +7130,7 @@
    },
    "last_updated": "2026-12-02T03:01:06.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/dff42a2e-f047-48d7-b260-3888d3a4fe33/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/dff42a2e-f047-48d7-b260-3888d3a4fe33/?format=json",
     "info": [],
     "webcast": []
    },
@@ -7327,7 +7333,7 @@
    },
    "last_updated": "2026-11-09T18:35:26.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/0d7dd3ae-0750-49be-a6ef-db40fd6ec5a5/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/0d7dd3ae-0750-49be-a6ef-db40fd6ec5a5/?format=json",
     "info": [],
     "webcast": []
    },
@@ -7428,7 +7434,7 @@
    },
    "last_updated": "2026-08-31T09:17:09.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/91f5f940-da5a-44de-a10a-b44c59066285/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/91f5f940-da5a-44de-a10a-b44c59066285/?format=json",
     "info": [],
     "webcast": []
    },
@@ -7478,7 +7484,7 @@
    },
    "last_updated": "2026-09-30T06:31:06.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/d89815f1-7cc8-4dad-b3c4-5db80a9f4c01/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/d89815f1-7cc8-4dad-b3c4-5db80a9f4c01/?format=json",
     "info": [],
     "webcast": []
    },
@@ -7528,7 +7534,7 @@
    },
    "last_updated": "2026-02-24T17:09:53.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/71f2a458-f872-4f82-80d7-c07f9e0a1f97/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/71f2a458-f872-4f82-80d7-c07f9e0a1f97/?format=json",
     "info": [],
     "webcast": []
    },
