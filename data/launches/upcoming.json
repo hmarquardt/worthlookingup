@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-23T04:39:10.308Z",
+ "generated_at": "2026-12-23T05:38:54.199Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-23T04:39:10.308Z",
-  "sha256": "80c82955b81c9fbc73a2c7ba402d0f89b7843f63fb83a863aaad2ca6a0bf6e97",
+  "retrieved_at": "2026-12-23T05:38:54.199Z",
+  "sha256": "e082b97c17d9a922a95db35ebdea4cd8da4bc3af671af806554b8c3a08ddab70",
   "pages": 1,
   "upstream_count": 62,
   "upstream_records": 62,
@@ -30,7 +30,8 @@
   "count": 149,
   "by_status": {
    "success": 2,
-   "scheduled": 12,
+   "scheduled": 11,
+   "unknown": 1,
    "unconfirmed": 135
   },
   "by_precision": {
@@ -225,11 +226,11 @@
     "longitude": 177.864469
    },
    "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go",
-    "description": "Current T-0 confirmed by official or reliable sources.",
-    "kind": "scheduled"
+    "id": 6,
+    "name": "Launch in Flight",
+    "abbrev": "In Flight",
+    "description": "The launch vehicle has lifted off from the launchpad.",
+    "kind": "unknown"
    },
    "net": "2026-12-23T05:16:00.000Z",
    "precision": {
@@ -244,18 +245,18 @@
     "start": "2026-12-23T05:16:00.000Z",
     "end": "2026-12-23T05:16:00.000Z"
    },
-   "last_updated": "2026-12-23T04:22:09.000Z",
+   "last_updated": "2026-12-23T05:36:20.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/599ba2df-7483-4b2f-a083-2b5ddc06e069/",
     "info": [],
     "webcast": []
    },
    "change": {
-    "kind": "postponed",
-    "previous_net": "2026-12-23T04:45:00.000Z",
+    "kind": "status",
     "previous_status": "Go for Launch",
-    "delta_minutes": 31,
-    "detected_at": "2026-12-23T04:39:10.308Z"
+    "previous_net": "2026-12-23T05:16:00.000Z",
+    "delta_minutes": null,
+    "detected_at": "2026-12-23T05:38:54.199Z"
    }
   },
   {
@@ -7028,7 +7029,7 @@
    },
    "last_updated": "2026-12-18T14:34:02.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/cf2647a7-e99a-4cbe-acab-a206a2f2fc3a/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/cf2647a7-e99a-4cbe-acab-a206a2f2fc3a/",
     "info": [],
     "webcast": []
    },
@@ -7130,7 +7131,7 @@
    },
    "last_updated": "2026-12-02T03:01:06.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/dff42a2e-f047-48d7-b260-3888d3a4fe33/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/dff42a2e-f047-48d7-b260-3888d3a4fe33/",
     "info": [],
     "webcast": []
    },
@@ -7333,7 +7334,7 @@
    },
    "last_updated": "2026-11-09T18:35:26.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/0d7dd3ae-0750-49be-a6ef-db40fd6ec5a5/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/0d7dd3ae-0750-49be-a6ef-db40fd6ec5a5/",
     "info": [],
     "webcast": []
    },
@@ -7434,7 +7435,7 @@
    },
    "last_updated": "2026-08-31T09:17:09.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/91f5f940-da5a-44de-a10a-b44c59066285/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/91f5f940-da5a-44de-a10a-b44c59066285/",
     "info": [],
     "webcast": []
    },
@@ -7484,7 +7485,7 @@
    },
    "last_updated": "2026-09-30T06:31:06.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/d89815f1-7cc8-4dad-b3c4-5db80a9f4c01/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/d89815f1-7cc8-4dad-b3c4-5db80a9f4c01/",
     "info": [],
     "webcast": []
    },
@@ -7534,7 +7535,7 @@
    },
    "last_updated": "2026-02-24T17:09:53.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/71f2a458-f872-4f82-80d7-c07f9e0a1f97/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/71f2a458-f872-4f82-80d7-c07f9e0a1f97/",
     "info": [],
     "webcast": []
    },
