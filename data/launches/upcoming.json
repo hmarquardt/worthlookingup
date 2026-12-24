@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-24T03:38:58.492Z",
+ "generated_at": "2026-12-24T04:39:07.356Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,8 +18,8 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-24T03:38:58.492Z",
-  "sha256": "992b374af2cf5173a0a6607dd64d1d6d9da12924d67ca06e051229ec5524ba0b",
+  "retrieved_at": "2026-12-24T04:39:07.356Z",
+  "sha256": "11849d4d44f8a0dcd4171fd23d3aa8f49b55fef7ac17a355c88ebe1295a781e4",
   "pages": 1,
   "upstream_count": 59,
   "upstream_records": 59,
@@ -96,7 +96,7 @@
    },
    "last_updated": "2026-12-23T23:38:57.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/599ba2df-7483-4b2f-a083-2b5ddc06e069/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/599ba2df-7483-4b2f-a083-2b5ddc06e069/?format=json",
     "info": [],
     "webcast": []
    },
@@ -146,7 +146,7 @@
    },
    "last_updated": "2026-12-17T19:06:47.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/?format=json",
     "info": [],
     "webcast": []
    },
@@ -196,7 +196,7 @@
    },
    "last_updated": "2026-12-19T10:26:05.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/?format=json",
     "info": [],
     "webcast": []
    },
@@ -246,7 +246,7 @@
    },
    "last_updated": "2026-12-23T19:57:00.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/?format=json",
     "info": [],
     "webcast": []
    },
@@ -294,19 +294,13 @@
     "start": "2026-12-26T19:18:00.000Z",
     "end": "2026-12-26T23:18:00.000Z"
    },
-   "last_updated": "2026-12-24T03:38:03.000Z",
+   "last_updated": "2026-12-24T03:42:30.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/?format=json",
     "info": [],
     "webcast": []
    },
-   "change": {
-    "kind": "postponed",
-    "previous_net": "2026-12-24T19:47:00.000Z",
-    "previous_status": "Go for Launch",
-    "delta_minutes": 2851,
-    "detected_at": "2026-12-24T03:38:58.492Z"
-   }
+   "change": null
   },
   {
    "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
@@ -352,7 +346,7 @@
    },
    "last_updated": "2026-12-22T05:14:11.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/?format=json",
     "info": [],
     "webcast": []
    },
@@ -6269,7 +6263,7 @@
    },
    "last_updated": "2026-09-22T16:07:42.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/260a062e-ddff-410f-a17a-cc3241a5df47/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/260a062e-ddff-410f-a17a-cc3241a5df47/",
     "info": [],
     "webcast": []
    },
@@ -6472,7 +6466,7 @@
    },
    "last_updated": "2026-11-24T19:55:31.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/90232cff-15ff-4755-8a56-4ed544767665/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/90232cff-15ff-4755-8a56-4ed544767665/",
     "info": [],
     "webcast": []
    },
@@ -6725,7 +6719,7 @@
    },
    "last_updated": "2026-11-24T19:54:36.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/b5a9bccb-30d7-4af6-8ad1-fabb563be53c/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/b5a9bccb-30d7-4af6-8ad1-fabb563be53c/",
     "info": [],
     "webcast": []
    },
@@ -6928,7 +6922,7 @@
    },
    "last_updated": "2026-12-18T14:34:02.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/cf2647a7-e99a-4cbe-acab-a206a2f2fc3a/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/cf2647a7-e99a-4cbe-acab-a206a2f2fc3a/",
     "info": [],
     "webcast": []
    },
@@ -7030,7 +7024,7 @@
    },
    "last_updated": "2026-12-02T03:01:06.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/dff42a2e-f047-48d7-b260-3888d3a4fe33/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/dff42a2e-f047-48d7-b260-3888d3a4fe33/",
     "info": [],
     "webcast": []
    },
@@ -7233,7 +7227,7 @@
    },
    "last_updated": "2026-11-09T18:35:26.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/0d7dd3ae-0750-49be-a6ef-db40fd6ec5a5/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/0d7dd3ae-0750-49be-a6ef-db40fd6ec5a5/",
     "info": [],
     "webcast": []
    },
@@ -7334,7 +7328,7 @@
    },
    "last_updated": "2026-08-31T09:17:09.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/91f5f940-da5a-44de-a10a-b44c59066285/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/91f5f940-da5a-44de-a10a-b44c59066285/",
     "info": [],
     "webcast": []
    },
@@ -7384,7 +7378,7 @@
    },
    "last_updated": "2026-09-30T06:31:06.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/d89815f1-7cc8-4dad-b3c4-5db80a9f4c01/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/d89815f1-7cc8-4dad-b3c4-5db80a9f4c01/",
     "info": [],
     "webcast": []
    },
@@ -7434,7 +7428,7 @@
    },
    "last_updated": "2026-02-24T17:09:53.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/71f2a458-f872-4f82-80d7-c07f9e0a1f97/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/71f2a458-f872-4f82-80d7-c07f9e0a1f97/",
     "info": [],
     "webcast": []
    },
