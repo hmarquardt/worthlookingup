@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-27T14:39:04.154Z",
+ "generated_at": "2026-12-27T15:38:53.379Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,24 +18,23 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-27T14:39:04.154Z",
-  "sha256": "44a99161c5229c38a683b48c3683cfbf145804ac547f4df8c68999704ed0a49d",
+  "retrieved_at": "2026-12-27T15:38:53.379Z",
+  "sha256": "c87820453f91bd3d68e5dd42606bcfba6a371ef09aea3ea0cc01728485b5970d",
   "pages": 1,
-  "upstream_count": 51,
-  "upstream_records": 51,
+  "upstream_count": 50,
+  "upstream_records": 50,
   "announced_total": 467,
   "duplicates_removed": 0
  },
  "stats": {
-  "count": 145,
+  "count": 144,
   "by_status": {
    "success": 4,
-   "unknown": 1,
    "scheduled": 7,
    "unconfirmed": 133
   },
   "by_precision": {
-   "minute": 11,
+   "minute": 10,
    "second": 2,
    "year": 70,
    "quarter": 32,
@@ -43,66 +42,16 @@
    "hour": 1,
    "day": 2
   },
-  "with_published_time": 14,
-  "with_published_date": 16,
+  "with_published_time": 13,
+  "with_published_date": 15,
   "period_only": 129,
-  "sites": 21,
-  "providers": 31,
-  "nearest_net": "2026-12-26T03:30:00.000Z",
+  "sites": 20,
+  "providers": 30,
+  "nearest_net": "2026-12-26T11:40:00.000Z",
   "window_days": 180,
   "announced_total": 467
  },
  "launches": [
-  {
-   "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-   "slug": "soyuz-21bfregat-kosmos-2626-eks-7tundra-7",
-   "name": "Soyuz 2.1b/Fregat | Kosmos 2626? (EKS 7/Tundra 7)",
-   "mission": "Kosmos 2626? (EKS 7/Tundra 7)",
-   "mission_type": "Government/Top Secret",
-   "mission_description": "Note: Payload identity and launch time are tentative, based on actual orbit parameters. Kosmos designation uncertain. The Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
-   "orbit": "Elliptical Orbit",
-   "vehicle": "Soyuz 2.1b Fregat",
-   "vehicle_family": "Soyuz",
-   "provider": "Russian Space Forces",
-   "provider_abbrev": "VKS",
-   "site": {
-    "name": "Plesetsk Cosmodrome, Russian Federation",
-    "timezone": "Europe/Moscow",
-    "country": "Russia"
-   },
-   "pad": {
-    "name": "43/4 (43R)",
-    "latitude": 62.92883,
-    "longitude": 40.457098
-   },
-   "status": {
-    "id": 3,
-    "name": "Launch Successful",
-    "abbrev": "Success",
-    "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
-    "kind": "success"
-   },
-   "net": "2026-12-26T03:30:00.000Z",
-   "precision": {
-    "kind": "minute",
-    "exact": true,
-    "dated": true,
-    "countdown": true,
-    "id": 1,
-    "name": "Minute"
-   },
-   "window": {
-    "start": "2026-12-25T21:00:00.000Z",
-    "end": "2026-12-26T09:00:00.000Z"
-   },
-   "last_updated": "2026-12-26T21:09:07.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/82949491-5117-4e7c-8d48-10304d2868ca/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
   {
    "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
    "slug": "long-march-4b-yaogan-56-04-to-09",
@@ -147,7 +96,7 @@
    },
    "last_updated": "2026-12-26T18:49:09.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/?format=json",
     "info": [],
     "webcast": []
    },
@@ -197,7 +146,7 @@
    },
    "last_updated": "2026-12-26T23:58:59.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/?format=json",
     "info": [],
     "webcast": []
    },
@@ -247,7 +196,7 @@
    },
    "last_updated": "2026-12-27T01:44:43.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/?format=json",
     "info": [],
     "webcast": []
    },
@@ -255,11 +204,11 @@
   },
   {
    "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-   "slug": "electron-blacksky-gen-3-7",
-   "name": "Electron | BlackSky Gen-3 7",
-   "mission": "BlackSky Gen-3 7",
+   "slug": "electron-the-fast-and-the-curious-blacksky-gen-3-7",
+   "name": "Electron | The Fast And The Curious (BlackSky Gen-3 7)",
+   "mission": "The Fast And The Curious (BlackSky Gen-3 7)",
    "mission_type": "Earth Science",
-   "mission_description": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC. 7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+   "mission_description": "Note: Payload and customer identities were not publicly announced. 7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
    "orbit": "Low Earth Orbit",
    "vehicle": "Electron",
    "vehicle_family": null,
@@ -271,16 +220,16 @@
     "country": "New Zealand"
    },
    "pad": {
-    "name": "Unknown Pad",
-    "latitude": -39.260881,
-    "longitude": 177.865826
+    "name": "Rocket Lab Launch Complex 1A",
+    "latitude": -39.262833,
+    "longitude": 177.864469
    },
    "status": {
-    "id": 6,
-    "name": "Launch in Flight",
-    "abbrev": "In Flight",
-    "description": "The launch vehicle has lifted off from the launchpad.",
-    "kind": "unknown"
+    "id": 3,
+    "name": "Launch Successful",
+    "abbrev": "Success",
+    "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
+    "kind": "success"
    },
    "net": "2026-12-27T13:56:00.000Z",
    "precision": {
@@ -295,18 +244,18 @@
     "start": "2026-12-27T12:15:00.000Z",
     "end": "2026-12-27T15:00:00.000Z"
    },
-   "last_updated": "2026-12-27T14:02:21.000Z",
+   "last_updated": "2026-12-27T15:29:28.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/?format=json",
     "info": [],
     "webcast": []
    },
    "change": {
-    "kind": "postponed",
-    "previous_net": "2026-12-27T12:45:00.000Z",
-    "previous_status": "Go for Launch",
-    "delta_minutes": 71,
-    "detected_at": "2026-12-27T14:39:04.154Z"
+    "kind": "status",
+    "previous_status": "Launch in Flight",
+    "previous_net": "2026-12-27T13:56:00.000Z",
+    "delta_minutes": null,
+    "detected_at": "2026-12-27T15:38:53.379Z"
    }
   },
   {
@@ -351,9 +300,9 @@
     "start": "2026-12-28T09:44:25.000Z",
     "end": "2026-12-28T09:44:25.000Z"
    },
-   "last_updated": "2026-12-27T01:16:21.000Z",
+   "last_updated": "2026-12-27T14:56:15.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/?format=json",
     "info": [],
     "webcast": []
    },
@@ -4865,7 +4814,7 @@
    },
    "last_updated": "2026-12-18T14:58:50.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/?format=json",
     "info": [],
     "webcast": []
    },
@@ -5216,7 +5165,7 @@
    },
    "last_updated": "2026-12-24T19:01:57.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/",
     "info": [],
     "webcast": []
    },
@@ -5716,7 +5665,7 @@
    },
    "last_updated": "2026-09-30T06:39:42.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/22023c17-c196-4b56-bfd4-7fc5e9db84c0/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/22023c17-c196-4b56-bfd4-7fc5e9db84c0/",
     "info": [],
     "webcast": []
    },
@@ -5866,7 +5815,7 @@
    },
    "last_updated": "2026-12-17T18:12:45.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/a5e81552-ecdd-4d89-b6bd-b594e22ca891/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/a5e81552-ecdd-4d89-b6bd-b594e22ca891/?format=json",
     "info": [],
     "webcast": []
    },
@@ -5967,7 +5916,7 @@
    },
    "last_updated": "2026-12-26T11:41:59.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/d3bd7fb2-fac6-49fc-ae52-cee07d2fde67/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/d3bd7fb2-fac6-49fc-ae52-cee07d2fde67/?format=json",
     "info": [],
     "webcast": []
    },
@@ -6119,7 +6068,7 @@
    },
    "last_updated": "2026-11-29T17:21:43.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/11b218b1-5e40-4b9d-854e-50320299239d/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/11b218b1-5e40-4b9d-854e-50320299239d/?format=json",
     "info": [],
     "webcast": []
    },
@@ -6373,7 +6322,7 @@
    },
    "last_updated": "2026-11-24T19:55:31.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/90232cff-15ff-4755-8a56-4ed544767665/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/90232cff-15ff-4755-8a56-4ed544767665/",
     "info": [],
     "webcast": []
    },
@@ -6475,7 +6424,7 @@
    },
    "last_updated": "2026-09-20T02:11:19.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/9bfa0324-db74-444f-8dc3-1c7d373ca659/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/9bfa0324-db74-444f-8dc3-1c7d373ca659/?format=json",
     "info": [],
     "webcast": []
    },
@@ -6525,7 +6474,7 @@
    },
    "last_updated": "2026-09-25T01:40:15.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/a5556e79-a01f-48c6-b822-69bbadb4460d/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/a5556e79-a01f-48c6-b822-69bbadb4460d/?format=json",
     "info": [],
     "webcast": []
    },
@@ -6626,7 +6575,7 @@
    },
    "last_updated": "2026-11-24T19:54:36.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/b5a9bccb-30d7-4af6-8ad1-fabb563be53c/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/b5a9bccb-30d7-4af6-8ad1-fabb563be53c/",
     "info": [],
     "webcast": []
    },
@@ -6829,7 +6778,7 @@
    },
    "last_updated": "2026-12-18T14:34:02.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/cf2647a7-e99a-4cbe-acab-a206a2f2fc3a/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/cf2647a7-e99a-4cbe-acab-a206a2f2fc3a/",
     "info": [],
     "webcast": []
    },
@@ -6880,7 +6829,7 @@
    },
    "last_updated": "2026-11-24T19:53:11.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/dfac5ab7-7017-454f-b6cf-eeed277a97b5/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/dfac5ab7-7017-454f-b6cf-eeed277a97b5/",
     "info": [],
     "webcast": []
    },
