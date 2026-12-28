@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-28T09:39:35.176Z",
+ "generated_at": "2026-12-28T10:39:12.870Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,90 +18,41 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-28T09:39:35.176Z",
-  "sha256": "f4ce0af766b0010909ece45325da69f01f2a20345231766704f0c007f1472d8f",
+  "retrieved_at": "2026-12-28T10:39:12.870Z",
+  "sha256": "730671b50430cabaddc18e426624f771282cfefdac3062b5e662abf1f9270bee",
   "pages": 1,
-  "upstream_count": 49,
-  "upstream_records": 49,
+  "upstream_count": 48,
+  "upstream_records": 48,
   "announced_total": 465,
   "duplicates_removed": 0
  },
  "stats": {
-  "count": 143,
+  "count": 142,
   "by_status": {
-   "success": 3,
-   "scheduled": 7,
+   "success": 2,
+   "unknown": 1,
+   "scheduled": 6,
    "unconfirmed": 133
   },
   "by_precision": {
-   "second": 2,
    "minute": 9,
+   "second": 1,
    "year": 70,
    "quarter": 32,
    "month": 27,
    "hour": 1,
    "day": 2
   },
-  "with_published_time": 12,
-  "with_published_date": 14,
+  "with_published_time": 11,
+  "with_published_date": 13,
   "period_only": 129,
   "sites": 20,
   "providers": 30,
-  "nearest_net": "2026-12-26T22:28:02.000Z",
+  "nearest_net": "2026-12-27T00:51:00.000Z",
   "window_days": 180,
   "announced_total": 465
  },
  "launches": [
-  {
-   "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-   "slug": "falcon-9-block-5-starlink-group-15-21",
-   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "mission": "Starlink Group 15-21",
-   "mission_type": "Communications",
-   "mission_description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-   "orbit": "Low Earth Orbit",
-   "vehicle": "Falcon 9 Block 5",
-   "vehicle_family": "Falcon",
-   "provider": "SpaceX",
-   "provider_abbrev": "SpX",
-   "site": {
-    "name": "Vandenberg SFB, CA, USA",
-    "timezone": "America/Los_Angeles",
-    "country": "United States of America"
-   },
-   "pad": {
-    "name": "Space Launch Complex 4E",
-    "latitude": 34.632,
-    "longitude": -120.611
-   },
-   "status": {
-    "id": 3,
-    "name": "Launch Successful",
-    "abbrev": "Success",
-    "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
-    "kind": "success"
-   },
-   "net": "2026-12-26T22:28:02.000Z",
-   "precision": {
-    "kind": "second",
-    "exact": true,
-    "dated": true,
-    "countdown": true,
-    "id": 0,
-    "name": "Second"
-   },
-   "window": {
-    "start": "2026-12-26T19:18:00.000Z",
-    "end": "2026-12-26T23:18:00.000Z"
-   },
-   "last_updated": "2026-12-26T23:58:59.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
   {
    "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
    "slug": "smart-dragon-3-geely-constellation-group-07",
@@ -225,11 +176,11 @@
     "longitude": -52.775
    },
    "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go",
-    "description": "Current T-0 confirmed by official or reliable sources.",
-    "kind": "scheduled"
+    "id": 6,
+    "name": "Launch in Flight",
+    "abbrev": "In Flight",
+    "description": "The launch vehicle has lifted off from the launchpad.",
+    "kind": "unknown"
    },
    "net": "2026-12-28T09:44:25.000Z",
    "precision": {
@@ -244,13 +195,19 @@
     "start": "2026-12-28T09:44:25.000Z",
     "end": "2026-12-28T09:44:25.000Z"
    },
-   "last_updated": "2026-12-28T09:24:23.000Z",
+   "last_updated": "2026-12-28T10:03:33.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
     "info": [],
     "webcast": []
    },
-   "change": null
+   "change": {
+    "kind": "status",
+    "previous_status": "Go for Launch",
+    "previous_net": "2026-12-28T09:44:25.000Z",
+    "delta_minutes": null,
+    "detected_at": "2026-12-28T10:39:12.870Z"
+   }
   },
   {
    "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
@@ -296,7 +253,7 @@
    },
    "last_updated": "2026-12-28T01:20:16.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/?format=json",
     "info": [],
     "webcast": []
    },
@@ -4608,7 +4565,7 @@
    },
    "last_updated": "2026-12-26T22:24:12.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/?format=json",
     "info": [],
     "webcast": []
    },
@@ -4658,7 +4615,7 @@
    },
    "last_updated": "2026-12-07T16:58:06.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/21561fba-dc41-41b3-9d18-e13339fc3396/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/21561fba-dc41-41b3-9d18-e13339fc3396/?format=json",
     "info": [],
     "webcast": []
    },
@@ -5359,7 +5316,7 @@
    },
    "last_updated": "2026-12-11T18:31:06.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/edede59d-b2c5-4596-8f5a-78230d7aca4b/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/edede59d-b2c5-4596-8f5a-78230d7aca4b/?format=json",
     "info": [],
     "webcast": []
    },
