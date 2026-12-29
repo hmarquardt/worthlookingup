@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-29T20:38:53.643Z",
+ "generated_at": "2026-12-29T22:38:56.715Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,23 +18,22 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-29T20:38:53.643Z",
-  "sha256": "b3d4a167c118ce9e1753bd9e1e408b080a54bbc7eb16ded1ad91afebb3219664",
+  "retrieved_at": "2026-12-29T22:38:56.715Z",
+  "sha256": "4fd1e83d7f49a3d254dc00ea20f8424ad5c14b12aad9448b92891f7c03349bef",
   "pages": 1,
-  "upstream_count": 47,
-  "upstream_records": 47,
+  "upstream_count": 46,
+  "upstream_records": 46,
   "announced_total": 494,
   "duplicates_removed": 0
  },
  "stats": {
-  "count": 141,
+  "count": 140,
   "by_status": {
-   "success": 1,
    "scheduled": 8,
    "unconfirmed": 132
   },
   "by_precision": {
-   "second": 2,
+   "second": 1,
    "year": 70,
    "quarter": 32,
    "month": 27,
@@ -42,66 +41,16 @@
    "hour": 1,
    "day": 2
   },
-  "with_published_time": 10,
-  "with_published_date": 12,
+  "with_published_time": 9,
+  "with_published_date": 11,
   "period_only": 129,
   "sites": 20,
   "providers": 29,
-  "nearest_net": "2026-12-28T09:44:25.000Z",
+  "nearest_net": "2026-12-30T01:28:11.000Z",
   "window_days": 180,
   "announced_total": 494
  },
  "launches": [
-  {
-   "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-   "slug": "vega-c-iride-1",
-   "name": "Vega-C | IRIDE 1",
-   "mission": "IRIDE 1",
-   "mission_type": "Earth Science",
-   "mission_description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
-   "orbit": "Low Earth Orbit",
-   "vehicle": "Vega-C",
-   "vehicle_family": "Vega",
-   "provider": "Avio S.p.A",
-   "provider_abbrev": "Avio",
-   "site": {
-    "name": "Guiana Space Centre, French Guiana",
-    "timezone": "America/Cayenne",
-    "country": "French Guiana"
-   },
-   "pad": {
-    "name": "Ariane Launch Area 1 (ELV)",
-    "latitude": 5.236,
-    "longitude": -52.775
-   },
-   "status": {
-    "id": 3,
-    "name": "Launch Successful",
-    "abbrev": "Success",
-    "description": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
-    "kind": "success"
-   },
-   "net": "2026-12-28T09:44:25.000Z",
-   "precision": {
-    "kind": "second",
-    "exact": true,
-    "dated": true,
-    "countdown": true,
-    "id": 0,
-    "name": "Second"
-   },
-   "window": {
-    "start": "2026-12-28T09:44:25.000Z",
-    "end": "2026-12-28T09:44:25.000Z"
-   },
-   "last_updated": "2026-12-29T01:27:41.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
   {
    "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
    "slug": "falcon-9-block-5-ussf-494",
@@ -4658,7 +4607,7 @@
    },
    "last_updated": "2026-12-29T19:38:39.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/?format=json",
     "info": [],
     "webcast": []
    },
@@ -5609,7 +5558,7 @@
    },
    "last_updated": "2026-03-16T21:04:19.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/8d066e3a-ed12-4997-a5f4-3bc13cf5c8a2/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/8d066e3a-ed12-4997-a5f4-3bc13cf5c8a2/?format=json",
     "info": [],
     "webcast": []
    },
@@ -5760,7 +5709,7 @@
    },
    "last_updated": "2026-12-26T11:41:59.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/d3bd7fb2-fac6-49fc-ae52-cee07d2fde67/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/d3bd7fb2-fac6-49fc-ae52-cee07d2fde67/?format=json",
     "info": [],
     "webcast": []
    },
