@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-30T12:40:36.218Z",
+ "generated_at": "2026-12-30T15:38:55.672Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,36 +18,36 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-30T12:40:36.218Z",
-  "sha256": "bdb91de84e736f81729cd216ab6033ad0b5550178907403c6b064e9237d7918f",
+  "retrieved_at": "2026-12-30T15:38:55.672Z",
+  "sha256": "a87d73a9e925f5e714b64b31f5ed2c25cb3bd2705d7ff84237fc019030eef896",
   "pages": 1,
-  "upstream_count": 46,
-  "upstream_records": 46,
-  "announced_total": 494,
+  "upstream_count": 47,
+  "upstream_records": 47,
+  "announced_total": 495,
   "duplicates_removed": 0
  },
  "stats": {
-  "count": 140,
+  "count": 141,
   "by_status": {
-   "unconfirmed": 133,
+   "unconfirmed": 134,
    "scheduled": 7
   },
   "by_precision": {
    "year": 70,
    "quarter": 32,
-   "month": 28,
-   "minute": 7,
+   "month": 27,
+   "minute": 9,
    "hour": 1,
    "day": 2
   },
-  "with_published_time": 8,
-  "with_published_date": 10,
-  "period_only": 130,
+  "with_published_time": 10,
+  "with_published_date": 12,
+  "period_only": 129,
   "sites": 20,
   "providers": 29,
   "nearest_net": "2026-12-31T00:00:00.000Z",
   "window_days": 180,
-  "announced_total": 494
+  "announced_total": 495
  },
  "launches": [
   {
@@ -4356,7 +4356,113 @@
    },
    "last_updated": "2026-12-30T01:13:20.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/",
+    "info": [],
+    "webcast": []
+   },
+   "change": null
+  },
+  {
+   "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
+   "slug": "falcon-9-block-5-amazon-leo-lf-05",
+   "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
+   "mission": "Amazon Leo (LF-05)",
+   "mission_type": "Communications",
+   "mission_description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
+   "orbit": "Low Earth Orbit",
+   "vehicle": "Falcon 9 Block 5",
+   "vehicle_family": "Falcon",
+   "provider": "SpaceX",
+   "provider_abbrev": "SpX",
+   "site": {
+    "name": "Cape Canaveral SFS, FL, USA",
+    "timezone": "America/New_York",
+    "country": "United States of America"
+   },
+   "pad": {
+    "name": "Space Launch Complex 40",
+    "latitude": 28.56194122,
+    "longitude": -80.57735736
+   },
+   "status": {
+    "id": 8,
+    "name": "To Be Confirmed",
+    "abbrev": "TBC",
+    "description": "Awaiting official confirmation - current date is known with some certainty.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-01-07T23:49:00.000Z",
+   "precision": {
+    "kind": "minute",
+    "exact": true,
+    "dated": true,
+    "countdown": true,
+    "id": 1,
+    "name": "Minute"
+   },
+   "window": {
+    "start": "2027-01-07T23:49:00.000Z",
+    "end": "2027-01-08T03:06:00.000Z"
+   },
+   "last_updated": "2026-12-30T15:24:03.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/",
+    "info": [],
+    "webcast": []
+   },
+   "change": {
+    "kind": "advanced",
+    "previous_net": "2027-01-31T00:00:00.000Z",
+    "previous_status": "To Be Determined",
+    "delta_minutes": -33131,
+    "detected_at": "2026-12-30T15:38:55.672Z"
+   }
+  },
+  {
+   "id": "5ec63207-4b41-4a8c-ad8b-1d8f1d9031fb",
+   "slug": "falcon-9-block-5-ussf-xxx-r-10",
+   "name": "Falcon 9 Block 5 | USSF-xxx (\"R-10\")",
+   "mission": "USSF-xxx (\"R-10\")",
+   "mission_type": "Government/Top Secret",
+   "mission_description": "Note: USSF designation TBD. A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program. The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. Th…",
+   "orbit": "Low Earth Orbit",
+   "vehicle": "Falcon 9 Block 5",
+   "vehicle_family": "Falcon",
+   "provider": "SpaceX",
+   "provider_abbrev": "SpX",
+   "site": {
+    "name": "Vandenberg SFB, CA, USA",
+    "timezone": "America/Los_Angeles",
+    "country": "United States of America"
+   },
+   "pad": {
+    "name": "Space Launch Complex 4E",
+    "latitude": 34.632,
+    "longitude": -120.611
+   },
+   "status": {
+    "id": 8,
+    "name": "To Be Confirmed",
+    "abbrev": "TBC",
+    "description": "Awaiting official confirmation - current date is known with some certainty.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-01-10T02:45:00.000Z",
+   "precision": {
+    "kind": "minute",
+    "exact": true,
+    "dated": true,
+    "countdown": true,
+    "id": 1,
+    "name": "Minute"
+   },
+   "window": {
+    "start": "2027-01-10T02:45:00.000Z",
+    "end": "2027-01-10T06:45:00.000Z"
+   },
+   "last_updated": "2026-12-30T15:24:20.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/5ec63207-4b41-4a8c-ad8b-1d8f1d9031fb/",
     "info": [],
     "webcast": []
    },
@@ -5014,56 +5120,6 @@
    "change": null
   },
   {
-   "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
-   "slug": "falcon-9-block-5-amazon-leo-lf-05",
-   "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
-   "mission": "Amazon Leo (LF-05)",
-   "mission_type": "Communications",
-   "mission_description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
-   "orbit": "Low Earth Orbit",
-   "vehicle": "Falcon 9 Block 5",
-   "vehicle_family": "Falcon",
-   "provider": "SpaceX",
-   "provider_abbrev": "SpX",
-   "site": {
-    "name": "Cape Canaveral SFS, FL, USA",
-    "timezone": "America/New_York",
-    "country": "United States of America"
-   },
-   "pad": {
-    "name": "Space Launch Complex 40",
-    "latitude": 28.56194122,
-    "longitude": -80.57735736
-   },
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD",
-    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
-    "kind": "unconfirmed"
-   },
-   "net": "2027-01-31T00:00:00.000Z",
-   "precision": {
-    "kind": "month",
-    "exact": false,
-    "dated": false,
-    "countdown": false,
-    "id": 7,
-    "name": "Month"
-   },
-   "window": {
-    "start": "2027-01-31T00:00:00.000Z",
-    "end": "2027-01-31T00:00:00.000Z"
-   },
-   "last_updated": "2026-12-19T16:58:31.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
-  {
    "id": "de3d5d91-f115-4a86-b923-203a91a08735",
    "slug": "falcon-9-block-5-axiom-space-mission-5",
    "name": "Falcon 9 Block 5 | Axiom Space Mission 5",
@@ -5557,7 +5613,7 @@
    },
    "last_updated": "2026-03-16T21:04:19.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/8d066e3a-ed12-4997-a5f4-3bc13cf5c8a2/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/8d066e3a-ed12-4997-a5f4-3bc13cf5c8a2/",
     "info": [],
     "webcast": []
    },
@@ -5708,7 +5764,7 @@
    },
    "last_updated": "2026-12-26T11:41:59.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/d3bd7fb2-fac6-49fc-ae52-cee07d2fde67/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/d3bd7fb2-fac6-49fc-ae52-cee07d2fde67/",
     "info": [],
     "webcast": []
    },
@@ -6216,7 +6272,7 @@
    },
    "last_updated": "2026-09-25T01:40:15.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/a5556e79-a01f-48c6-b822-69bbadb4460d/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/a5556e79-a01f-48c6-b822-69bbadb4460d/",
     "info": [],
     "webcast": []
    },
@@ -6520,7 +6576,7 @@
    },
    "last_updated": "2026-12-18T14:34:02.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/cf2647a7-e99a-4cbe-acab-a206a2f2fc3a/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/cf2647a7-e99a-4cbe-acab-a206a2f2fc3a/",
     "info": [],
     "webcast": []
    },
@@ -6622,7 +6678,7 @@
    },
    "last_updated": "2026-12-02T03:01:06.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/dff42a2e-f047-48d7-b260-3888d3a4fe33/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/dff42a2e-f047-48d7-b260-3888d3a4fe33/",
     "info": [],
     "webcast": []
    },
@@ -6875,7 +6931,7 @@
    },
    "last_updated": "2026-12-28T18:22:51.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/526b4a0f-f0c9-4a20-9066-e9fc8c79307b/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/526b4a0f-f0c9-4a20-9066-e9fc8c79307b/",
     "info": [],
     "webcast": []
    },
@@ -6976,7 +7032,7 @@
    },
    "last_updated": "2026-08-31T09:17:09.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/91f5f940-da5a-44de-a10a-b44c59066285/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/91f5f940-da5a-44de-a10a-b44c59066285/",
     "info": [],
     "webcast": []
    },
