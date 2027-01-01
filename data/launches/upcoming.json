@@ -1,7 +1,7 @@
 {
  "schema": "worthlookingup.launches/1",
  "available": true,
- "generated_at": "2026-12-31T23:39:05.625Z",
+ "generated_at": "2027-01-01T00:51:35.360Z",
  "refresh_interval_minutes": 30,
  "stale_after_minutes": 180,
  "stale": false,
@@ -18,33 +18,35 @@
    "unauthenticated_requests_per_hour": 15,
    "max_pages_per_refresh": 3
   },
-  "retrieved_at": "2026-12-31T23:39:05.625Z",
-  "sha256": "61b2ec963ab34e9f63ae27f6dfcffa8d677dac0c98a4884c4eaff5158700d18f",
+  "retrieved_at": "2027-01-01T00:51:35.360Z",
+  "sha256": "38df05d55613d1ac8442d6c1d457e9e3af93ef9bb6a021979c64fa46951e81b4",
   "pages": 1,
-  "upstream_count": 47,
-  "upstream_records": 47,
+  "upstream_count": 78,
+  "upstream_records": 78,
   "announced_total": 495,
   "duplicates_removed": 0
  },
  "stats": {
-  "count": 141,
+  "count": 164,
   "by_status": {
-   "unconfirmed": 133,
+   "unconfirmed": 156,
    "scheduled": 8
   },
   "by_precision": {
-   "year": 70,
-   "quarter": 32,
-   "month": 27,
+   "year": 68,
+   "quarter": 34,
+   "month": 34,
    "minute": 9,
    "hour": 1,
-   "day": 2
+   "day": 2,
+   "unknown": 5,
+   "half": 11
   },
   "with_published_time": 10,
   "with_published_date": 12,
-  "period_only": 129,
-  "sites": 20,
-  "providers": 29,
+  "period_only": 152,
+  "sites": 21,
+  "providers": 33,
   "nearest_net": "2026-12-31T00:00:00.000Z",
   "window_days": 180,
   "announced_total": 495
@@ -802,57 +804,6 @@
    "change": null
   },
   {
-   "id": "2d0472b9-463d-49c8-afb1-7925e49a3368",
-   "slug": "falcon-9-block-5-sda-tranche-1-tracking-layer-a",
-   "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer A",
-   "mission": "SDA Tranche 1 Tracking Layer A",
-   "mission_type": "Government/Top Secret",
-   "mission_description": "Tranche 1 Tracking Layer A is one of five missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Tracking Layer constellation, which will provide global indications, warning, tracking, and targeting of advanced missile threats, including hypersonic missile systems.",
-   "orbit": "Polar Orbit",
-   "vehicle": "Falcon 9 Block 5",
-   "vehicle_family": "Falcon",
-   "provider": "SpaceX",
-   "provider_abbrev": "SpX",
-   "site": {
-    "name": "Vandenberg SFB, CA, USA",
-    "timezone": "America/Los_Angeles",
-    "country": "United States of America"
-   },
-   "pad": {
-    "name": "Space Launch Complex 4E",
-    "latitude": 34.632,
-    "longitude": -120.611
-   },
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD",
-    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
-    "kind": "unconfirmed"
-   },
-   "net": "2026-12-31T00:00:00.000Z",
-   "precision": {
-    "kind": "quarter",
-    "exact": false,
-    "dated": false,
-    "countdown": false,
-    "quarter": 4,
-    "id": 11,
-    "name": "Quarter 4"
-   },
-   "window": {
-    "start": "2026-12-31T00:00:00.000Z",
-    "end": "2026-12-31T00:00:00.000Z"
-   },
-   "last_updated": "2026-08-27T15:58:58.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/2d0472b9-463d-49c8-afb1-7925e49a3368/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
-  {
    "id": "2e37a196-f5f8-4496-96ae-63f4b6b27912",
    "slug": "terran-r-intelsat-1",
    "name": "Terran R | Intelsat-1",
@@ -1198,57 +1149,6 @@
    "last_updated": "2023-09-11T12:39:48.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/428edcbe-bbd7-4475-8eb1-3dd90b39ad75/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
-  {
-   "id": "4541ce85-0e38-42ac-a9a0-20474bb5f2cd",
-   "slug": "falcon-9-block-5-sda-tranche-1-transport-layer-d",
-   "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer D",
-   "mission": "SDA Tranche 1 Transport Layer D",
-   "mission_type": "Government/Top Secret",
-   "mission_description": "Tranche 1 Transport Layer D is one of six missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Transport Layer constellation, which will provide assured, resilient, low-latency military data and connectivity worldwide to the full range of warfighter platforms from Low Earth Orbit satellites. The constellation…",
-   "orbit": "Polar Orbit",
-   "vehicle": "Falcon 9 Block 5",
-   "vehicle_family": "Falcon",
-   "provider": "SpaceX",
-   "provider_abbrev": "SpX",
-   "site": {
-    "name": "Vandenberg SFB, CA, USA",
-    "timezone": "America/Los_Angeles",
-    "country": "United States of America"
-   },
-   "pad": {
-    "name": "Space Launch Complex 4E",
-    "latitude": 34.632,
-    "longitude": -120.611
-   },
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD",
-    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
-    "kind": "unconfirmed"
-   },
-   "net": "2026-12-31T00:00:00.000Z",
-   "precision": {
-    "kind": "quarter",
-    "exact": false,
-    "dated": false,
-    "countdown": false,
-    "quarter": 4,
-    "id": 11,
-    "name": "Quarter 4"
-   },
-   "window": {
-    "start": "2026-12-31T00:00:00.000Z",
-    "end": "2026-12-31T00:00:00.000Z"
-   },
-   "last_updated": "2026-08-27T16:00:47.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/4541ce85-0e38-42ac-a9a0-20474bb5f2cd/",
     "info": [],
     "webcast": []
    },
@@ -2357,107 +2257,6 @@
    "change": null
   },
   {
-   "id": "a67b40f9-cfcc-4614-a355-a156280b4bb3",
-   "slug": "vulcan-vc4l-dream-chaser-crs-2-flight-1",
-   "name": "Vulcan VC4L | Dream Chaser CRS 2 Flight 1",
-   "mission": "Dream Chaser CRS 2 Flight 1",
-   "mission_type": "Test Flight",
-   "mission_description": "First flight of the Dream Chaser Spaceplane, on a free-flying mission in Low Earth Orbit.",
-   "orbit": "Low Earth Orbit",
-   "vehicle": "Vulcan VC4L",
-   "vehicle_family": "Vulcan",
-   "provider": "United Launch Alliance",
-   "provider_abbrev": "ULA",
-   "site": {
-    "name": "Cape Canaveral SFS, FL, USA",
-    "timezone": "America/New_York",
-    "country": "United States of America"
-   },
-   "pad": {
-    "name": "Space Launch Complex 41",
-    "latitude": 28.58341025,
-    "longitude": -80.58303644
-   },
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD",
-    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
-    "kind": "unconfirmed"
-   },
-   "net": "2026-12-31T00:00:00.000Z",
-   "precision": {
-    "kind": "quarter",
-    "exact": false,
-    "dated": false,
-    "countdown": false,
-    "quarter": 4,
-    "id": 11,
-    "name": "Quarter 4"
-   },
-   "window": {
-    "start": "2026-12-31T00:00:00.000Z",
-    "end": "2026-12-31T00:00:00.000Z"
-   },
-   "last_updated": "2025-09-26T15:20:52.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/a67b40f9-cfcc-4614-a355-a156280b4bb3/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
-  {
-   "id": "a8c191e1-b231-4b2e-aefd-5e8ad55c7a82",
-   "slug": "miura-5-maiden-flight",
-   "name": "Miura 5 | Maiden Flight",
-   "mission": "Maiden Flight",
-   "mission_type": "Test Flight",
-   "mission_description": "First flight of the Miura 5 launch vehicle.",
-   "orbit": "Sun-Synchronous Orbit",
-   "vehicle": "Miura 5",
-   "vehicle_family": "Miura",
-   "provider": "Payload Aerospace S.L.",
-   "provider_abbrev": "PLD Space",
-   "site": {
-    "name": "Guiana Space Centre, French Guiana",
-    "timezone": "America/Cayenne",
-    "country": "French Guiana"
-   },
-   "pad": {
-    "name": "Diamant Launch Area",
-    "latitude": 5.2222222,
-    "longitude": -52.7758051
-   },
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD",
-    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
-    "kind": "unconfirmed"
-   },
-   "net": "2026-12-31T00:00:00.000Z",
-   "precision": {
-    "kind": "year",
-    "exact": false,
-    "dated": false,
-    "countdown": false,
-    "id": 14,
-    "name": "Year"
-   },
-   "window": {
-    "start": "2026-12-31T00:00:00.000Z",
-    "end": "2026-12-31T00:00:00.000Z"
-   },
-   "last_updated": "2025-11-14T14:01:24.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/a8c191e1-b231-4b2e-aefd-5e8ad55c7a82/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
-  {
    "id": "a8d8d683-3ab0-40ab-beb0-e66bb55afd91",
    "slug": "nebula-1-demo-flight",
    "name": "Nebula-1 | Demo Flight",
@@ -2502,57 +2301,6 @@
    "last_updated": "2026-06-26T05:29:05.000Z",
    "links": {
     "ll2": "https://ll.thespacedevs.com/2.3.0/launches/a8d8d683-3ab0-40ab-beb0-e66bb55afd91/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
-  {
-   "id": "a9ee8337-127d-4f17-9e3a-a07999f80099",
-   "slug": "falcon-9-block-5-sda-tranche-1-tracking-layer-d",
-   "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer D",
-   "mission": "SDA Tranche 1 Tracking Layer D",
-   "mission_type": "Government/Top Secret",
-   "mission_description": "Tranche 1 Tracking Layer D is one of five missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Tracking Layer constellation, which will provide global indications, warning, tracking, and targeting of advanced missile threats, including hypersonic missile systems.",
-   "orbit": "Polar Orbit",
-   "vehicle": "Falcon 9 Block 5",
-   "vehicle_family": "Falcon",
-   "provider": "SpaceX",
-   "provider_abbrev": "SpX",
-   "site": {
-    "name": "Vandenberg SFB, CA, USA",
-    "timezone": "America/Los_Angeles",
-    "country": "United States of America"
-   },
-   "pad": {
-    "name": "Space Launch Complex 4E",
-    "latitude": 34.632,
-    "longitude": -120.611
-   },
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD",
-    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
-    "kind": "unconfirmed"
-   },
-   "net": "2026-12-31T00:00:00.000Z",
-   "precision": {
-    "kind": "quarter",
-    "exact": false,
-    "dated": false,
-    "countdown": false,
-    "quarter": 4,
-    "id": 11,
-    "name": "Quarter 4"
-   },
-   "window": {
-    "start": "2026-12-31T00:00:00.000Z",
-    "end": "2026-12-31T00:00:00.000Z"
-   },
-   "last_updated": "2026-10-25T04:56:36.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/a9ee8337-127d-4f17-9e3a-a07999f80099/",
     "info": [],
     "webcast": []
    },
@@ -3260,57 +3008,6 @@
    "change": null
   },
   {
-   "id": "c5783e2b-d458-4b99-9936-4043c236190b",
-   "slug": "falcon-9-block-5-sda-tranche-1-transport-layer-f",
-   "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer F",
-   "mission": "SDA Tranche 1 Transport Layer F",
-   "mission_type": "Government/Top Secret",
-   "mission_description": "Tranche 1 Transport Layer F is one of six missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Transport Layer constellation, which will provide assured, resilient, low-latency military data and connectivity worldwide to the full range of warfighter platforms from Low Earth Orbit satellites. The constellation…",
-   "orbit": "Polar Orbit",
-   "vehicle": "Falcon 9 Block 5",
-   "vehicle_family": "Falcon",
-   "provider": "SpaceX",
-   "provider_abbrev": "SpX",
-   "site": {
-    "name": "Vandenberg SFB, CA, USA",
-    "timezone": "America/Los_Angeles",
-    "country": "United States of America"
-   },
-   "pad": {
-    "name": "Space Launch Complex 4E",
-    "latitude": 34.632,
-    "longitude": -120.611
-   },
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD",
-    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
-    "kind": "unconfirmed"
-   },
-   "net": "2026-12-31T00:00:00.000Z",
-   "precision": {
-    "kind": "quarter",
-    "exact": false,
-    "dated": false,
-    "countdown": false,
-    "quarter": 4,
-    "id": 11,
-    "name": "Quarter 4"
-   },
-   "window": {
-    "start": "2026-12-31T00:00:00.000Z",
-    "end": "2026-12-31T00:00:00.000Z"
-   },
-   "last_updated": "2026-08-27T16:01:25.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/c5783e2b-d458-4b99-9936-4043c236190b/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
-  {
    "id": "c703fab3-2ce4-4cf1-861d-754da3f3ad42",
    "slug": "falcon-9-block-5-sda-tranche-2-transport-layer-a",
    "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer A",
@@ -3812,57 +3509,6 @@
    "change": null
   },
   {
-   "id": "dca8749f-1552-485a-8061-f1ad79055b8d",
-   "slug": "falcon-9-block-5-sda-tranche-1-tracking-layer-c",
-   "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer C",
-   "mission": "SDA Tranche 1 Tracking Layer C",
-   "mission_type": "Government/Top Secret",
-   "mission_description": "Tranche 1 Tracking Layer C is one of five missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Tracking Layer constellation, which will provide global indications, warning, tracking, and targeting of advanced missile threats, including hypersonic missile systems.",
-   "orbit": "Polar Orbit",
-   "vehicle": "Falcon 9 Block 5",
-   "vehicle_family": "Falcon",
-   "provider": "SpaceX",
-   "provider_abbrev": "SpX",
-   "site": {
-    "name": "Vandenberg SFB, CA, USA",
-    "timezone": "America/Los_Angeles",
-    "country": "United States of America"
-   },
-   "pad": {
-    "name": "Space Launch Complex 4E",
-    "latitude": 34.632,
-    "longitude": -120.611
-   },
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD",
-    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
-    "kind": "unconfirmed"
-   },
-   "net": "2026-12-31T00:00:00.000Z",
-   "precision": {
-    "kind": "quarter",
-    "exact": false,
-    "dated": false,
-    "countdown": false,
-    "quarter": 4,
-    "id": 11,
-    "name": "Quarter 4"
-   },
-   "window": {
-    "start": "2026-12-31T00:00:00.000Z",
-    "end": "2026-12-31T00:00:00.000Z"
-   },
-   "last_updated": "2026-08-27T16:02:56.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/dca8749f-1552-485a-8061-f1ad79055b8d/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
-  {
    "id": "dfd444f9-ddda-4b35-8f51-cda7cd801809",
    "slug": "falcon-9-block-5-rivada-1",
    "name": "Falcon 9 Block 5 | Rivada 1",
@@ -4213,56 +3859,6 @@
    "change": null
   },
   {
-   "id": "fc1bd321-e502-4d0f-81f4-1926dece81c6",
-   "slug": "falcon-9-block-5-victus-surgo",
-   "name": "Falcon 9 Block 5 | VICTUS SURGO",
-   "mission": "VICTUS SURGO",
-   "mission_type": "Government/Top Secret",
-   "mission_description": "A new Tactically Responsive Space (TacRS) mission by the United States Space Force Space Systems Command to deliver responsive space delivery. The mission consists of an Impulse Space Mira orbital transfer vehicle that will operate in Geosynchronous Transfer Orbit (GTO), which would be transferred from Low Earth Orbit (LEO) on an Impulse Space Helios kick stage. A Helios rideshare payload will al…",
-   "orbit": "Low Earth Orbit",
-   "vehicle": "Falcon 9 Block 5",
-   "vehicle_family": "Falcon",
-   "provider": "SpaceX",
-   "provider_abbrev": "SpX",
-   "site": {
-    "name": "Cape Canaveral SFS, FL, USA",
-    "timezone": "America/New_York",
-    "country": "United States of America"
-   },
-   "pad": {
-    "name": "Unknown Pad",
-    "latitude": 28.458,
-    "longitude": -80.528
-   },
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD",
-    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
-    "kind": "unconfirmed"
-   },
-   "net": "2026-12-31T00:00:00.000Z",
-   "precision": {
-    "kind": "year",
-    "exact": false,
-    "dated": false,
-    "countdown": false,
-    "id": 14,
-    "name": "Year"
-   },
-   "window": {
-    "start": "2026-12-31T00:00:00.000Z",
-    "end": "2026-12-31T00:00:00.000Z"
-   },
-   "last_updated": "2024-10-05T03:22:08.000Z",
-   "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/fc1bd321-e502-4d0f-81f4-1926dece81c6/",
-    "info": [],
-    "webcast": []
-   },
-   "change": null
-  },
-  {
    "id": "fcbc4550-e69e-4458-a9e6-4a5b6b6b15a5",
    "slug": "vulcan-sda-tranche-1-tracking-layer-e",
    "name": "Vulcan | SDA Tranche 1 Tracking Layer E",
@@ -4356,7 +3952,7 @@
    },
    "last_updated": "2026-12-31T18:03:25.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/?format=json",
     "info": [],
     "webcast": []
    },
@@ -4656,7 +4252,7 @@
    },
    "last_updated": "2026-12-29T19:38:39.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/?format=json",
     "info": [],
     "webcast": []
    },
@@ -5207,7 +4803,7 @@
    },
    "last_updated": "2026-12-11T07:04:00.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/e59ff9a4-f72f-4841-8546-3c94346ecdba/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/e59ff9a4-f72f-4841-8546-3c94346ecdba/?format=json",
     "info": [],
     "webcast": []
    },
@@ -5307,7 +4903,7 @@
    },
    "last_updated": "2026-12-01T02:18:10.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/cb0c27fd-496c-4f74-aa04-9c0e5af33e3c/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/cb0c27fd-496c-4f74-aa04-9c0e5af33e3c/?format=json",
     "info": [],
     "webcast": []
    },
@@ -5357,7 +4953,7 @@
    },
    "last_updated": "2026-09-11T21:29:13.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/d1a3807e-f304-467c-a095-e08b86924347/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/d1a3807e-f304-467c-a095-e08b86924347/?format=json",
     "info": [],
     "webcast": []
    },
@@ -5657,7 +5253,7 @@
    },
    "last_updated": "2026-12-17T18:12:45.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/a5e81552-ecdd-4d89-b6bd-b594e22ca891/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/a5e81552-ecdd-4d89-b6bd-b594e22ca891/",
     "info": [],
     "webcast": []
    },
@@ -5758,7 +5354,7 @@
    },
    "last_updated": "2026-12-26T11:41:59.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/d3bd7fb2-fac6-49fc-ae52-cee07d2fde67/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/d3bd7fb2-fac6-49fc-ae52-cee07d2fde67/?format=json",
     "info": [],
     "webcast": []
    },
@@ -5809,7 +5405,7 @@
    },
    "last_updated": "2026-12-28T21:02:15.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/0c26b3d4-43e3-4c1a-8976-592ff319bc51/",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/0c26b3d4-43e3-4c1a-8976-592ff319bc51/?format=json",
     "info": [],
     "webcast": []
    },
@@ -6216,7 +5812,7 @@
    },
    "last_updated": "2026-09-20T02:11:19.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/9bfa0324-db74-444f-8dc3-1c7d373ca659/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/9bfa0324-db74-444f-8dc3-1c7d373ca659/",
     "info": [],
     "webcast": []
    },
@@ -6266,7 +5862,7 @@
    },
    "last_updated": "2026-09-25T01:40:15.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/a5556e79-a01f-48c6-b822-69bbadb4460d/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/a5556e79-a01f-48c6-b822-69bbadb4460d/",
     "info": [],
     "webcast": []
    },
@@ -6418,7 +6014,7 @@
    },
    "last_updated": "2026-08-20T20:12:53.000Z",
    "links": {
-    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/bb34dbf6-9b46-400a-94d6-a0b6dbd6cb03/?format=json",
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/bb34dbf6-9b46-400a-94d6-a0b6dbd6cb03/",
     "info": [],
     "webcast": []
    },
@@ -7131,6 +6727,1623 @@
     "webcast": []
    },
    "change": null
+  },
+  {
+   "id": "00e88b18-f8d1-4dbc-84e1-5e5067fdf0c6",
+   "slug": "electron-polsir-1",
+   "name": "Electron | PolSIR-1",
+   "mission": "PolSIR-1",
+   "mission_type": "Earth Science",
+   "mission_description": "The PoISIR (Polarized Submillimeter Ice-cloud Radiometer) mission will help provide a better understanding of ice clouds that form at high altitudes throughout tropical and subtropical regions. Consisting of two small satellites, both of PoISIR’s 16U CubeSats have a scientific instrument designed to measure a specific spectrum of electromagnetic radiation, which will determine how the amount of i…",
+   "orbit": "Low Earth Orbit",
+   "vehicle": "Electron",
+   "vehicle_family": null,
+   "provider": "Rocket Lab",
+   "provider_abbrev": "RL",
+   "site": {
+    "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+    "timezone": "Pacific/Auckland",
+    "country": "New Zealand"
+   },
+   "pad": {
+    "name": "Unknown Pad",
+    "latitude": -39.260881,
+    "longitude": 177.865826
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-06-30T00:00:00.000Z",
+   "precision": {
+    "kind": "month",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "id": 7,
+    "name": "Month"
+   },
+   "window": {
+    "start": "2027-06-30T00:00:00.000Z",
+    "end": "2027-06-30T00:00:00.000Z"
+   },
+   "last_updated": "2026-06-26T04:57:12.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/00e88b18-f8d1-4dbc-84e1-5e5067fdf0c6/?format=json",
+    "info": [],
+    "webcast": []
+   },
+   "change": null
+  },
+  {
+   "id": "02e34864-4363-4056-b884-9d4a7a9cd5e8",
+   "slug": "falcon-9-block-5-trinity",
+   "name": "Falcon 9 Block 5 | Trinity",
+   "mission": "Trinity",
+   "mission_type": "Technology",
+   "mission_description": "Trinity is a three-spacecraft mission from US satellite manufacturer K2 Space, with each satellite deploying to a different orbital regime to prove out K2 Space’s multi-orbit satellite platform. 2 satellites will be dropped off in LEO, 1 remaining in LEO for a period before raising itself to MEO, while the other will immediately begin climbing to MEO and will aim to complete orbit raising within…",
+   "orbit": "Geostationary Transfer Orbit",
+   "vehicle": "Falcon 9 Block 5",
+   "vehicle_family": "Falcon",
+   "provider": "SpaceX",
+   "provider_abbrev": "SpX",
+   "site": {
+    "name": "Cape Canaveral SFS, FL, USA",
+    "timezone": "America/New_York",
+    "country": "United States of America"
+   },
+   "pad": {
+    "name": "Unknown Pad",
+    "latitude": 28.458,
+    "longitude": -80.528
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-06-30T00:00:00.000Z",
+   "precision": {
+    "kind": "quarter",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "quarter": 2,
+    "id": 9,
+    "name": "Quarter 2"
+   },
+   "window": {
+    "start": "2027-06-30T00:00:00.000Z",
+    "end": "2027-06-30T00:00:00.000Z"
+   },
+   "last_updated": "2026-09-11T11:50:40.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/02e34864-4363-4056-b884-9d4a7a9cd5e8/",
+    "info": [],
+    "webcast": []
+   },
+   "change": null
+  },
+  {
+   "id": "06648c69-704b-439b-bcf5-cb394809b3b0",
+   "slug": "falcon-heavy-wgs-12-ussf-206",
+   "name": "Falcon Heavy | WGS-12 (USSF-206)",
+   "mission": "WGS-12 (USSF-206)",
+   "mission_type": "Government/Top Secret",
+   "mission_description": "Twelfth Wideband Global SATCOM (WGS) encrypted military communication satellite",
+   "orbit": "Geostationary Transfer Orbit",
+   "vehicle": "Falcon Heavy",
+   "vehicle_family": "Falcon",
+   "provider": "SpaceX",
+   "provider_abbrev": "SpX",
+   "site": {
+    "name": "Kennedy Space Center, FL, USA",
+    "timezone": "America/New_York",
+    "country": "United States of America"
+   },
+   "pad": {
+    "name": "Launch Complex 39A",
+    "latitude": 28.60822681,
+    "longitude": -80.60428186
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-06-30T00:00:00.000Z",
+   "precision": {
+    "kind": "unknown",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "id": 15,
+    "name": "Fiscal Year"
+   },
+   "window": {
+    "start": "2027-06-30T00:00:00.000Z",
+    "end": "2027-06-30T00:00:00.000Z"
+   },
+   "last_updated": "2025-10-04T17:46:23.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/06648c69-704b-439b-bcf5-cb394809b3b0/",
+    "info": [],
+    "webcast": []
+   },
+   "change": null
+  },
+  {
+   "id": "11e5e716-ba29-4472-815b-0ebf4a126c6e",
+   "slug": "falcon-heavy-nrol-86",
+   "name": "Falcon Heavy | NROL-86",
+   "mission": "NROL-86",
+   "mission_type": "Government/Top Secret",
+   "mission_description": "Classified payload for the US National Reconnaissance Office",
+   "orbit": "Unknown",
+   "vehicle": "Falcon Heavy",
+   "vehicle_family": "Falcon",
+   "provider": "SpaceX",
+   "provider_abbrev": "SpX",
+   "site": {
+    "name": "Kennedy Space Center, FL, USA",
+    "timezone": "America/New_York",
+    "country": "United States of America"
+   },
+   "pad": {
+    "name": "Launch Complex 39A",
+    "latitude": 28.60822681,
+    "longitude": -80.60428186
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-06-30T00:00:00.000Z",
+   "precision": {
+    "kind": "unknown",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "id": 15,
+    "name": "Fiscal Year"
+   },
+   "window": {
+    "start": "2027-06-30T00:00:00.000Z",
+    "end": "2027-06-30T00:00:00.000Z"
+   },
+   "last_updated": "2025-10-04T17:45:36.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/11e5e716-ba29-4472-815b-0ebf4a126c6e/",
+    "info": [],
+    "webcast": []
+   },
+   "change": null
+  },
+  {
+   "id": "13db71e3-2f7e-4a95-8d51-b096bac36e74",
+   "slug": "pslv-ca-issa-j1",
+   "name": "PSLV-CA | ISSA-J1",
+   "mission": "ISSA-J1",
+   "mission_type": "Technology",
+   "mission_description": "Astroscale's ISSA-J1 (In-situ Space Situational Awareness-Japan 1) mission will diagnose and inspect two large satellite debris in orbit by imaging and diagnosing them in close proximity after rendezvous. The satellite is built on Astroscale’s heritage in rendezvous and proximity operations, inspection and characterization capabilities",
+   "orbit": "Low Earth Orbit",
+   "vehicle": "PSLV-CA",
+   "vehicle_family": "PSLV",
+   "provider": "Indian Space Research Organization",
+   "provider_abbrev": "ISRO",
+   "site": {
+    "name": "Satish Dhawan Space Centre, India",
+    "timezone": "Asia/Kolkata",
+    "country": "India"
+   },
+   "pad": {
+    "name": "Unknown Pad",
+    "latitude": 13.733,
+    "longitude": 80.235
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-06-30T00:00:00.000Z",
+   "precision": {
+    "kind": "quarter",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "quarter": 2,
+    "id": 9,
+    "name": "Quarter 2"
+   },
+   "window": {
+    "start": "2027-06-30T00:00:00.000Z",
+    "end": "2027-06-30T00:00:00.000Z"
+   },
+   "last_updated": "2025-09-12T14:44:44.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/13db71e3-2f7e-4a95-8d51-b096bac36e74/",
+    "info": [],
+    "webcast": []
+   },
+   "change": null
+  },
+  {
+   "id": "1c4ac109-3f35-42a0-9105-3205ae4a38d4",
+   "slug": "falcon-heavy-ussf-155",
+   "name": "Falcon Heavy | USSF-155",
+   "mission": "USSF-155",
+   "mission_type": "Government/Top Secret",
+   "mission_description": "Classified payload for the US Space Force.",
+   "orbit": "Unknown",
+   "vehicle": "Falcon Heavy",
+   "vehicle_family": "Falcon",
+   "provider": "SpaceX",
+   "provider_abbrev": "SpX",
+   "site": {
+    "name": "Kennedy Space Center, FL, USA",
+    "timezone": "America/New_York",
+    "country": "United States of America"
+   },
+   "pad": {
+    "name": "Launch Complex 39A",
+    "latitude": 28.60822681,
+    "longitude": -80.60428186
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-06-30T00:00:00.000Z",
+   "precision": {
+    "kind": "unknown",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "id": 15,
+    "name": "Fiscal Year"
+   },
+   "window": {
+    "start": "2027-06-30T00:00:00.000Z",
+    "end": "2027-06-30T00:00:00.000Z"
+   },
+   "last_updated": "2025-10-04T17:44:47.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/1c4ac109-3f35-42a0-9105-3205ae4a38d4/",
+    "info": [],
+    "webcast": []
+   },
+   "change": null
+  },
+  {
+   "id": "2d0472b9-463d-49c8-afb1-7925e49a3368",
+   "slug": "falcon-9-block-5-sda-tranche-1-tracking-layer-a",
+   "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer A",
+   "mission": "SDA Tranche 1 Tracking Layer A",
+   "mission_type": "Government/Top Secret",
+   "mission_description": "Tranche 1 Tracking Layer A is one of five missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Tracking Layer constellation, which will provide global indications, warning, tracking, and targeting of advanced missile threats, including hypersonic missile systems.",
+   "orbit": "Polar Orbit",
+   "vehicle": "Falcon 9 Block 5",
+   "vehicle_family": "Falcon",
+   "provider": "SpaceX",
+   "provider_abbrev": "SpX",
+   "site": {
+    "name": "Vandenberg SFB, CA, USA",
+    "timezone": "America/Los_Angeles",
+    "country": "United States of America"
+   },
+   "pad": {
+    "name": "Space Launch Complex 4E",
+    "latitude": 34.632,
+    "longitude": -120.611
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-06-30T00:00:00.000Z",
+   "precision": {
+    "kind": "half",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "half": 1,
+    "id": 12,
+    "name": "Year Half 1"
+   },
+   "window": {
+    "start": "2027-06-30T00:00:00.000Z",
+    "end": "2027-06-30T00:00:00.000Z"
+   },
+   "last_updated": "2026-12-18T14:16:53.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/2d0472b9-463d-49c8-afb1-7925e49a3368/",
+    "info": [],
+    "webcast": []
+   },
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-31T00:00:00.000Z",
+    "previous_status": "To Be Determined",
+    "delta_minutes": 260640,
+    "detected_at": "2027-01-01T00:51:35.360Z"
+   }
+  },
+  {
+   "id": "3631c659-b638-45bc-9115-a2cb7373b9d0",
+   "slug": "spectrum-tom-jerry",
+   "name": "Spectrum | Tom & Jerry",
+   "mission": "Tom & Jerry",
+   "mission_type": "Technology",
+   "mission_description": "Two satellites designed to demonstrate rendezvous and capture operations essential for Infinite Orbits's in-orbit servicing capabilities.",
+   "orbit": "Low Earth Orbit",
+   "vehicle": "Spectrum",
+   "vehicle_family": null,
+   "provider": "Isar Aerospace",
+   "provider_abbrev": "ISAR",
+   "site": {
+    "name": "Andøya Spaceport",
+    "timezone": "Europe/Oslo",
+    "country": "Norway"
+   },
+   "pad": {
+    "name": "Orbital Launch Pad",
+    "latitude": 69.1084,
+    "longitude": 15.5895
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-06-30T00:00:00.000Z",
+   "precision": {
+    "kind": "quarter",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "quarter": 2,
+    "id": 9,
+    "name": "Quarter 2"
+   },
+   "window": {
+    "start": "2027-06-30T00:00:00.000Z",
+    "end": "2027-06-30T00:00:00.000Z"
+   },
+   "last_updated": "2026-06-04T16:03:35.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/3631c659-b638-45bc-9115-a2cb7373b9d0/",
+    "info": [],
+    "webcast": []
+   },
+   "change": null
+  },
+  {
+   "id": "4541ce85-0e38-42ac-a9a0-20474bb5f2cd",
+   "slug": "falcon-9-block-5-sda-tranche-1-transport-layer-d",
+   "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer D",
+   "mission": "SDA Tranche 1 Transport Layer D",
+   "mission_type": "Government/Top Secret",
+   "mission_description": "Tranche 1 Transport Layer D is one of six missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Transport Layer constellation, which will provide assured, resilient, low-latency military data and connectivity worldwide to the full range of warfighter platforms from Low Earth Orbit satellites. The constellation…",
+   "orbit": "Polar Orbit",
+   "vehicle": "Falcon 9 Block 5",
+   "vehicle_family": "Falcon",
+   "provider": "SpaceX",
+   "provider_abbrev": "SpX",
+   "site": {
+    "name": "Vandenberg SFB, CA, USA",
+    "timezone": "America/Los_Angeles",
+    "country": "United States of America"
+   },
+   "pad": {
+    "name": "Space Launch Complex 4E",
+    "latitude": 34.632,
+    "longitude": -120.611
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-06-30T00:00:00.000Z",
+   "precision": {
+    "kind": "half",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "half": 1,
+    "id": 12,
+    "name": "Year Half 1"
+   },
+   "window": {
+    "start": "2027-06-30T00:00:00.000Z",
+    "end": "2027-06-30T00:00:00.000Z"
+   },
+   "last_updated": "2026-12-18T14:16:18.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/4541ce85-0e38-42ac-a9a0-20474bb5f2cd/",
+    "info": [],
+    "webcast": []
+   },
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-31T00:00:00.000Z",
+    "previous_status": "To Be Determined",
+    "delta_minutes": 260640,
+    "detected_at": "2027-01-01T00:51:35.360Z"
+   }
+  },
+  {
+   "id": "48a578ae-7a03-4597-9348-6ec95b4c01d3",
+   "slug": "new-glenn-blue-origin-hls-leo-demo",
+   "name": "New Glenn | Blue Origin HLS LEO Demo",
+   "mission": "Blue Origin HLS LEO Demo",
+   "mission_type": "Human Exploration",
+   "mission_description": "The Blue Moon HLS pathfinder spacecraft in support of NASA's Artemis III mission in Low Earth Orbit will be a modified Blue Moon Mark 1 vehicle equipped with a docking mechanism, a crew cabin and environmental control systems on board. This Blue Moon HLS will launch before the Artemis III Orion has launched into LEO aboard SLS. Once docked, Orion and Blue Moon will spend about two days docked tog…",
+   "orbit": "Low Earth Orbit",
+   "vehicle": "New Glenn",
+   "vehicle_family": "New Glenn",
+   "provider": "Blue Origin",
+   "provider_abbrev": "BO",
+   "site": {
+    "name": "Cape Canaveral SFS, FL, USA",
+    "timezone": "America/New_York",
+    "country": "United States of America"
+   },
+   "pad": {
+    "name": "Launch Complex 36A",
+    "latitude": 28.471819,
+    "longitude": -80.538195
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-06-30T00:00:00.000Z",
+   "precision": {
+    "kind": "month",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "id": 7,
+    "name": "Month"
+   },
+   "window": {
+    "start": "2027-06-30T00:00:00.000Z",
+    "end": "2027-06-30T00:00:00.000Z"
+   },
+   "last_updated": "2026-08-22T00:38:01.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/48a578ae-7a03-4597-9348-6ec95b4c01d3/",
+    "info": [],
+    "webcast": []
+   },
+   "change": null
+  },
+  {
+   "id": "63b7d43c-2711-4191-aa1e-344f9339ff34",
+   "slug": "minotaur-iv-ews-od-1",
+   "name": "Minotaur IV | EWS OD-1",
+   "mission": "EWS OD-1",
+   "mission_type": "Earth Science",
+   "mission_description": "The Electro-Optical/Infrared Weather System (EWS) Operational Demonstration-1 (OD-1) is a weather satellite for the United States Space Force. It is a prototype satellite made by General Atomics that will be place in LEO for a three-year demonstration mission of new EO/IR sensor technologies to various US military branches, and to act as a stop-gap for Defense Department needs for weather data.",
+   "orbit": "Sun-Synchronous Orbit",
+   "vehicle": "Minotaur IV",
+   "vehicle_family": "Minotaur",
+   "provider": "Northrop Grumman Space Systems",
+   "provider_abbrev": "NGSS",
+   "site": {
+    "name": "Vandenberg SFB, CA, USA",
+    "timezone": "America/Los_Angeles",
+    "country": "United States of America"
+   },
+   "pad": {
+    "name": "Space Launch Complex 8",
+    "latitude": 34.57635,
+    "longitude": -120.63245
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-06-30T00:00:00.000Z",
+   "precision": {
+    "kind": "half",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "half": 1,
+    "id": 12,
+    "name": "Year Half 1"
+   },
+   "window": {
+    "start": "2027-06-30T00:00:00.000Z",
+    "end": "2027-06-30T00:00:00.000Z"
+   },
+   "last_updated": "2026-06-03T21:14:50.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/63b7d43c-2711-4191-aa1e-344f9339ff34/",
+    "info": [],
+    "webcast": []
+   },
+   "change": null
+  },
+  {
+   "id": "6b89cfc8-8880-4b5b-856c-0e547d45b639",
+   "slug": "sr75-flight-2",
+   "name": "SR75 | Flight 2",
+   "mission": "Flight 2",
+   "mission_type": "Test Flight",
+   "mission_description": "Test flight of HyImpulse's SR75 sounding rocket.",
+   "orbit": "Suborbital",
+   "vehicle": "SR75",
+   "vehicle_family": null,
+   "provider": "HyImpulse",
+   "provider_abbrev": "HYI",
+   "site": {
+    "name": "SaxaVord Spaceport",
+    "timezone": "Europe/London",
+    "country": "United Kingdom"
+   },
+   "pad": {
+    "name": "Unknown Pad",
+    "latitude": 60.8184,
+    "longitude": -0.7692
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-06-30T00:00:00.000Z",
+   "precision": {
+    "kind": "quarter",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "quarter": 2,
+    "id": 9,
+    "name": "Quarter 2"
+   },
+   "window": {
+    "start": "2027-06-30T00:00:00.000Z",
+    "end": "2027-06-30T00:00:00.000Z"
+   },
+   "last_updated": "2026-10-01T11:38:59.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/6b89cfc8-8880-4b5b-856c-0e547d45b639/",
+    "info": [],
+    "webcast": []
+   },
+   "change": null
+  },
+  {
+   "id": "6ef4751b-ac96-450c-8072-ac1ef368d2ec",
+   "slug": "vulcan-ussf-95",
+   "name": "Vulcan | USSF-95",
+   "mission": "USSF-95",
+   "mission_type": "Government/Top Secret",
+   "mission_description": "First satellite of a medium Earth orbit missile-warning and missile-tracking constellation.",
+   "orbit": "Medium Earth Orbit",
+   "vehicle": "Vulcan",
+   "vehicle_family": "Vulcan",
+   "provider": "United Launch Alliance",
+   "provider_abbrev": "ULA",
+   "site": {
+    "name": "Cape Canaveral SFS, FL, USA",
+    "timezone": "America/New_York",
+    "country": "United States of America"
+   },
+   "pad": {
+    "name": "Space Launch Complex 41",
+    "latitude": 28.58341025,
+    "longitude": -80.58303644
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-06-30T00:00:00.000Z",
+   "precision": {
+    "kind": "quarter",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "quarter": 2,
+    "id": 9,
+    "name": "Quarter 2"
+   },
+   "window": {
+    "start": "2027-06-30T00:00:00.000Z",
+    "end": "2027-06-30T00:00:00.000Z"
+   },
+   "last_updated": "2026-02-24T17:17:08.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/6ef4751b-ac96-450c-8072-ac1ef368d2ec/?format=json",
+    "info": [],
+    "webcast": []
+   },
+   "change": null
+  },
+  {
+   "id": "7c891a0b-7194-4425-8cfd-2e8c75af2924",
+   "slug": "hanbit-nano-innosat-0",
+   "name": "HANBIT-Nano | InnoSat-0",
+   "mission": "InnoSat-0",
+   "mission_type": "Technology",
+   "mission_description": "Innospace's first in-house test satellite, 'InnoSat-0', will test various technologies for future development of satellites by Innospace themselves. The satellite will be deployed using Korean company SpaceBey’s specialized deployer.",
+   "orbit": "Low Earth Orbit",
+   "vehicle": "HANBIT-Nano",
+   "vehicle_family": "HANBIT",
+   "provider": "Innospace",
+   "provider_abbrev": "IS",
+   "site": {
+    "name": "Alcântara Space Center, Federative Republic of Brazil",
+    "timezone": "America/Fortaleza",
+    "country": "Brazil"
+   },
+   "pad": {
+    "name": "HANBIT Pad",
+    "latitude": -2.31698,
+    "longitude": -44.36873
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-06-30T00:00:00.000Z",
+   "precision": {
+    "kind": "half",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "half": 1,
+    "id": 12,
+    "name": "Year Half 1"
+   },
+   "window": {
+    "start": "2027-06-30T00:00:00.000Z",
+    "end": "2027-06-30T00:00:00.000Z"
+   },
+   "last_updated": "2026-10-02T03:02:56.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/7c891a0b-7194-4425-8cfd-2e8c75af2924/",
+    "info": [],
+    "webcast": []
+   },
+   "change": null
+  },
+  {
+   "id": "7e8171b8-5c83-4cac-85a3-fe83f276034c",
+   "slug": "falcon-9-block-5-transporter-20-dedicated-sso-ride",
+   "name": "Falcon 9 Block 5 | Transporter 20 (Dedicated SSO Rideshare)",
+   "mission": "Transporter 20 (Dedicated SSO Rideshare)",
+   "mission_type": "Dedicated Rideshare",
+   "mission_description": "Dedicated rideshare flight to a sun-synchronous orbit with dozens of small microsatellites and nanosatellites for commercial and government customers.",
+   "orbit": "Sun-Synchronous Orbit",
+   "vehicle": "Falcon 9 Block 5",
+   "vehicle_family": "Falcon",
+   "provider": "SpaceX",
+   "provider_abbrev": "SpX",
+   "site": {
+    "name": "Vandenberg SFB, CA, USA",
+    "timezone": "America/Los_Angeles",
+    "country": "United States of America"
+   },
+   "pad": {
+    "name": "Space Launch Complex 4E",
+    "latitude": 34.632,
+    "longitude": -120.611
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-06-30T00:00:00.000Z",
+   "precision": {
+    "kind": "month",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "id": 7,
+    "name": "Month"
+   },
+   "window": {
+    "start": "2027-06-30T00:00:00.000Z",
+    "end": "2027-06-30T00:00:00.000Z"
+   },
+   "last_updated": "2026-09-30T06:41:20.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/7e8171b8-5c83-4cac-85a3-fe83f276034c/",
+    "info": [],
+    "webcast": []
+   },
+   "change": null
+  },
+  {
+   "id": "8034d81b-af96-460c-a7b7-5c8e7f1a1d86",
+   "slug": "sls-block-1-artemis-iii",
+   "name": "SLS Block 1 | Artemis III",
+   "mission": "Artemis III",
+   "mission_type": "Human Exploration",
+   "mission_description": "Artemis III is the second crew mission as part of the Artemis program. Artemis III will send a crew of 4 on a Low Earth Orbit mission, with the Orion rendezvous and dock with one or both commercial lunar landers in development by SpaceX and Blue Origin, performing in-space tests of the docked vehicles, integrated checkout of life support, communications, and propulsion systems, as well as tests o…",
+   "orbit": "Low Earth Orbit",
+   "vehicle": "Space Launch System Block 1",
+   "vehicle_family": "Space Launch System",
+   "provider": "National Aeronautics and Space Administration",
+   "provider_abbrev": "NASA",
+   "site": {
+    "name": "Kennedy Space Center, FL, USA",
+    "timezone": "America/New_York",
+    "country": "United States of America"
+   },
+   "pad": {
+    "name": "Launch Complex 39B",
+    "latitude": 28.62711233,
+    "longitude": -80.62101503
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-06-30T00:00:00.000Z",
+   "precision": {
+    "kind": "month",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "id": 7,
+    "name": "Month"
+   },
+   "window": {
+    "start": "2027-06-30T00:00:00.000Z",
+    "end": "2027-06-30T00:00:00.000Z"
+   },
+   "last_updated": "2026-08-22T00:03:40.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/8034d81b-af96-460c-a7b7-5c8e7f1a1d86/",
+    "info": [],
+    "webcast": []
+   },
+   "change": null
+  },
+  {
+   "id": "846775f9-6a84-4a63-9077-660feffa4dab",
+   "slug": "vega-c-csg-4",
+   "name": "Vega-C | CSG-4",
+   "mission": "CSG-4",
+   "mission_type": "Earth Science",
+   "mission_description": "CSG-4 is an Earth observation satellite for the Italian Space Agency, part of a reconnaissance constellation using synthetic aperture radars operating in the X-band.",
+   "orbit": "Sun-Synchronous Orbit",
+   "vehicle": "Vega-C",
+   "vehicle_family": "Vega",
+   "provider": "Avio S.p.A",
+   "provider_abbrev": "Avio",
+   "site": {
+    "name": "Guiana Space Centre, French Guiana",
+    "timezone": "America/Cayenne",
+    "country": "French Guiana"
+   },
+   "pad": {
+    "name": "Ariane Launch Area 1 (ELV)",
+    "latitude": 5.236,
+    "longitude": -52.775
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-06-30T00:00:00.000Z",
+   "precision": {
+    "kind": "half",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "half": 1,
+    "id": 12,
+    "name": "Year Half 1"
+   },
+   "window": {
+    "start": "2027-06-30T00:00:00.000Z",
+    "end": "2027-06-30T00:00:00.000Z"
+   },
+   "last_updated": "2025-12-07T18:49:24.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/846775f9-6a84-4a63-9077-660feffa4dab/",
+    "info": [],
+    "webcast": []
+   },
+   "change": null
+  },
+  {
+   "id": "9642cfef-4687-495a-af2e-2ac81fa1e12a",
+   "slug": "falcon-9-block-5-kompsat-7a",
+   "name": "Falcon 9 Block 5 | KOMPSAT-7A",
+   "mission": "KOMPSAT-7A",
+   "mission_type": "Earth Science",
+   "mission_description": "KOMPSAT-7 and 7A are the follow-up satellites of KOMPSAT-3A, whose mission is to provide high-resolution satellite images to satisfy South-Korea's governmental and institutional needs.",
+   "orbit": "Sun-Synchronous Orbit",
+   "vehicle": "Falcon 9 Block 5",
+   "vehicle_family": "Falcon",
+   "provider": "SpaceX",
+   "provider_abbrev": "SpX",
+   "site": {
+    "name": "Cape Canaveral SFS, FL, USA",
+    "timezone": "America/New_York",
+    "country": "United States of America"
+   },
+   "pad": {
+    "name": "Unknown Pad",
+    "latitude": 28.458,
+    "longitude": -80.528
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-06-30T00:00:00.000Z",
+   "precision": {
+    "kind": "month",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "id": 7,
+    "name": "Month"
+   },
+   "window": {
+    "start": "2027-06-30T00:00:00.000Z",
+    "end": "2027-06-30T00:00:00.000Z"
+   },
+   "last_updated": "2026-07-08T00:28:01.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/9642cfef-4687-495a-af2e-2ac81fa1e12a/",
+    "info": [],
+    "webcast": []
+   },
+   "change": null
+  },
+  {
+   "id": "a2234679-5efe-4a00-9aff-cf82dbac22b0",
+   "slug": "h3-24-htv-x2",
+   "name": "H3-24 | HTV-X2",
+   "mission": "HTV-X2",
+   "mission_type": "Resupply",
+   "mission_description": "Second flight of the upgraded Japanese HTV-X spacecraft designed to resupply the International Space Station.",
+   "orbit": "Low Earth Orbit",
+   "vehicle": "H3-24",
+   "vehicle_family": "H3",
+   "provider": "Mitsubishi Heavy Industries",
+   "provider_abbrev": "MHI",
+   "site": {
+    "name": "Tanegashima Space Center, Japan",
+    "timezone": "Asia/Tokyo",
+    "country": "Japan"
+   },
+   "pad": {
+    "name": "Yoshinobu Launch Complex LP-2",
+    "latitude": 30.400938,
+    "longitude": 130.97564
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-06-30T00:00:00.000Z",
+   "precision": {
+    "kind": "quarter",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "quarter": 2,
+    "id": 9,
+    "name": "Quarter 2"
+   },
+   "window": {
+    "start": "2027-06-30T00:00:00.000Z",
+    "end": "2027-06-30T00:00:00.000Z"
+   },
+   "last_updated": "2026-12-07T17:39:25.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/a2234679-5efe-4a00-9aff-cf82dbac22b0/",
+    "info": [],
+    "webcast": []
+   },
+   "change": null
+  },
+  {
+   "id": "a67b40f9-cfcc-4614-a355-a156280b4bb3",
+   "slug": "vulcan-vc4l-dream-chaser-crs-2-flight-1",
+   "name": "Vulcan VC4L | Dream Chaser CRS 2 Flight 1",
+   "mission": "Dream Chaser CRS 2 Flight 1",
+   "mission_type": "Test Flight",
+   "mission_description": "First flight of the Dream Chaser Spaceplane, on a free-flying mission in Low Earth Orbit.",
+   "orbit": "Low Earth Orbit",
+   "vehicle": "Vulcan VC4L",
+   "vehicle_family": "Vulcan",
+   "provider": "United Launch Alliance",
+   "provider_abbrev": "ULA",
+   "site": {
+    "name": "Cape Canaveral SFS, FL, USA",
+    "timezone": "America/New_York",
+    "country": "United States of America"
+   },
+   "pad": {
+    "name": "Space Launch Complex 41",
+    "latitude": 28.58341025,
+    "longitude": -80.58303644
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-06-30T00:00:00.000Z",
+   "precision": {
+    "kind": "quarter",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "quarter": 2,
+    "id": 9,
+    "name": "Quarter 2"
+   },
+   "window": {
+    "start": "2027-06-30T00:00:00.000Z",
+    "end": "2027-06-30T00:00:00.000Z"
+   },
+   "last_updated": "2026-11-09T21:03:41.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/a67b40f9-cfcc-4614-a355-a156280b4bb3/",
+    "info": [],
+    "webcast": []
+   },
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-31T00:00:00.000Z",
+    "previous_status": "To Be Determined",
+    "delta_minutes": 260640,
+    "detected_at": "2027-01-01T00:51:35.360Z"
+   }
+  },
+  {
+   "id": "a8c191e1-b231-4b2e-aefd-5e8ad55c7a82",
+   "slug": "miura-5-maiden-flight",
+   "name": "Miura 5 | Maiden Flight",
+   "mission": "Maiden Flight",
+   "mission_type": "Test Flight",
+   "mission_description": "First flight of the Miura 5 launch vehicle.",
+   "orbit": "Sun-Synchronous Orbit",
+   "vehicle": "Miura 5",
+   "vehicle_family": "Miura",
+   "provider": "Payload Aerospace S.L.",
+   "provider_abbrev": "PLD Space",
+   "site": {
+    "name": "Guiana Space Centre, French Guiana",
+    "timezone": "America/Cayenne",
+    "country": "French Guiana"
+   },
+   "pad": {
+    "name": "Diamant Launch Area",
+    "latitude": 5.2222222,
+    "longitude": -52.7758051
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-06-30T00:00:00.000Z",
+   "precision": {
+    "kind": "half",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "half": 1,
+    "id": 12,
+    "name": "Year Half 1"
+   },
+   "window": {
+    "start": "2027-06-30T00:00:00.000Z",
+    "end": "2027-06-30T00:00:00.000Z"
+   },
+   "last_updated": "2026-10-23T12:51:05.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/a8c191e1-b231-4b2e-aefd-5e8ad55c7a82/",
+    "info": [],
+    "webcast": []
+   },
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-31T00:00:00.000Z",
+    "previous_status": "To Be Determined",
+    "delta_minutes": 260640,
+    "detected_at": "2027-01-01T00:51:35.360Z"
+   }
+  },
+  {
+   "id": "a9ee8337-127d-4f17-9e3a-a07999f80099",
+   "slug": "falcon-9-block-5-sda-tranche-1-tracking-layer-d",
+   "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer D",
+   "mission": "SDA Tranche 1 Tracking Layer D",
+   "mission_type": "Government/Top Secret",
+   "mission_description": "Tranche 1 Tracking Layer D is one of five missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Tracking Layer constellation, which will provide global indications, warning, tracking, and targeting of advanced missile threats, including hypersonic missile systems.",
+   "orbit": "Polar Orbit",
+   "vehicle": "Falcon 9 Block 5",
+   "vehicle_family": "Falcon",
+   "provider": "SpaceX",
+   "provider_abbrev": "SpX",
+   "site": {
+    "name": "Vandenberg SFB, CA, USA",
+    "timezone": "America/Los_Angeles",
+    "country": "United States of America"
+   },
+   "pad": {
+    "name": "Space Launch Complex 4E",
+    "latitude": 34.632,
+    "longitude": -120.611
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-06-30T00:00:00.000Z",
+   "precision": {
+    "kind": "half",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "half": 1,
+    "id": 12,
+    "name": "Year Half 1"
+   },
+   "window": {
+    "start": "2027-06-30T00:00:00.000Z",
+    "end": "2027-06-30T00:00:00.000Z"
+   },
+   "last_updated": "2026-12-18T14:17:28.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/a9ee8337-127d-4f17-9e3a-a07999f80099/",
+    "info": [],
+    "webcast": []
+   },
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-31T00:00:00.000Z",
+    "previous_status": "To Be Determined",
+    "delta_minutes": 260640,
+    "detected_at": "2027-01-01T00:51:35.360Z"
+   }
+  },
+  {
+   "id": "b40f5810-e8b6-4f2c-8686-8bde7ab950a1",
+   "slug": "electron-polsir-2",
+   "name": "Electron | PolSIR-2",
+   "mission": "PolSIR-2",
+   "mission_type": "Earth Science",
+   "mission_description": "The PoISIR (Polarized Submillimeter Ice-cloud Radiometer) mission will help provide a better understanding of ice clouds that form at high altitudes throughout tropical and subtropical regions. Consisting of two small satellites, both of PoISIR’s 16U CubeSats have a scientific instrument designed to measure a specific spectrum of electromagnetic radiation, which will determine how the amount of i…",
+   "orbit": "Low Earth Orbit",
+   "vehicle": "Electron",
+   "vehicle_family": null,
+   "provider": "Rocket Lab",
+   "provider_abbrev": "RL",
+   "site": {
+    "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+    "timezone": "Pacific/Auckland",
+    "country": "New Zealand"
+   },
+   "pad": {
+    "name": "Unknown Pad",
+    "latitude": -39.260881,
+    "longitude": 177.865826
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-06-30T00:00:00.000Z",
+   "precision": {
+    "kind": "month",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "id": 7,
+    "name": "Month"
+   },
+   "window": {
+    "start": "2027-06-30T00:00:00.000Z",
+    "end": "2027-06-30T00:00:00.000Z"
+   },
+   "last_updated": "2026-06-26T04:58:56.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/b40f5810-e8b6-4f2c-8686-8bde7ab950a1/",
+    "info": [],
+    "webcast": []
+   },
+   "change": null
+  },
+  {
+   "id": "b97ec300-56b8-49b1-9a17-43b06bcae6f1",
+   "slug": "starship-spacex-hls-leo-demo",
+   "name": "Starship | SpaceX HLS LEO Demo",
+   "mission": "SpaceX HLS LEO Demo",
+   "mission_type": "Human Exploration",
+   "mission_description": "The Starship HLS pathfinder spacecraft in support of NASA's Artemis III mission in Low Earth Orbit will be a Version 3 vehicle equipped with a docking mechanism, but with no crew cabin or environmental control systems on board. This Starship HLS will launch after the Artemis III Orion has launched into LEO aboard SLS, and has completed its demonstrations with Blue Origin's Blue Moon lander. Once…",
+   "orbit": "Low Earth Orbit",
+   "vehicle": "Starship",
+   "vehicle_family": "Starship",
+   "provider": "SpaceX",
+   "provider_abbrev": "SpX",
+   "site": {
+    "name": "Kennedy Space Center, FL, USA",
+    "timezone": "America/New_York",
+    "country": "United States of America"
+   },
+   "pad": {
+    "name": "Launch Complex 39A Starship Pad",
+    "latitude": 28.60822681,
+    "longitude": -80.60428186
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-06-30T00:00:00.000Z",
+   "precision": {
+    "kind": "month",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "id": 7,
+    "name": "Month"
+   },
+   "window": {
+    "start": "2027-06-30T00:00:00.000Z",
+    "end": "2027-06-30T00:00:00.000Z"
+   },
+   "last_updated": "2026-12-28T17:39:09.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/b97ec300-56b8-49b1-9a17-43b06bcae6f1/",
+    "info": [],
+    "webcast": []
+   },
+   "change": null
+  },
+  {
+   "id": "c5783e2b-d458-4b99-9936-4043c236190b",
+   "slug": "falcon-9-block-5-sda-tranche-1-transport-layer-f",
+   "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer F",
+   "mission": "SDA Tranche 1 Transport Layer F",
+   "mission_type": "Government/Top Secret",
+   "mission_description": "Tranche 1 Transport Layer F is one of six missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Transport Layer constellation, which will provide assured, resilient, low-latency military data and connectivity worldwide to the full range of warfighter platforms from Low Earth Orbit satellites. The constellation…",
+   "orbit": "Polar Orbit",
+   "vehicle": "Falcon 9 Block 5",
+   "vehicle_family": "Falcon",
+   "provider": "SpaceX",
+   "provider_abbrev": "SpX",
+   "site": {
+    "name": "Vandenberg SFB, CA, USA",
+    "timezone": "America/Los_Angeles",
+    "country": "United States of America"
+   },
+   "pad": {
+    "name": "Space Launch Complex 4E",
+    "latitude": 34.632,
+    "longitude": -120.611
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-06-30T00:00:00.000Z",
+   "precision": {
+    "kind": "half",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "half": 1,
+    "id": 12,
+    "name": "Year Half 1"
+   },
+   "window": {
+    "start": "2027-06-30T00:00:00.000Z",
+    "end": "2027-06-30T00:00:00.000Z"
+   },
+   "last_updated": "2026-12-18T14:16:34.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/c5783e2b-d458-4b99-9936-4043c236190b/",
+    "info": [],
+    "webcast": []
+   },
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-31T00:00:00.000Z",
+    "previous_status": "To Be Determined",
+    "delta_minutes": 260640,
+    "detected_at": "2027-01-01T00:51:35.360Z"
+   }
+  },
+  {
+   "id": "c6cd904e-9770-474d-912a-e7bdfd6ca953",
+   "slug": "vulcan-vc4s-nrol-88",
+   "name": "Vulcan VC4S | NROL-88",
+   "mission": "NROL-88",
+   "mission_type": "Government/Top Secret",
+   "mission_description": "Classified payload for the US National Reconnaissance Office",
+   "orbit": "Unknown",
+   "vehicle": "Vulcan VC4S",
+   "vehicle_family": "Vulcan",
+   "provider": "United Launch Alliance",
+   "provider_abbrev": "ULA",
+   "site": {
+    "name": "Cape Canaveral SFS, FL, USA",
+    "timezone": "America/New_York",
+    "country": "United States of America"
+   },
+   "pad": {
+    "name": "Space Launch Complex 41",
+    "latitude": 28.58341025,
+    "longitude": -80.58303644
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-06-30T00:00:00.000Z",
+   "precision": {
+    "kind": "unknown",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "id": 15,
+    "name": "Fiscal Year"
+   },
+   "window": {
+    "start": "2027-06-30T00:00:00.000Z",
+    "end": "2027-06-30T00:00:00.000Z"
+   },
+   "last_updated": "2025-10-04T20:34:49.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/c6cd904e-9770-474d-912a-e7bdfd6ca953/?format=json",
+    "info": [],
+    "webcast": []
+   },
+   "change": null
+  },
+  {
+   "id": "c75c006e-43f7-4abd-9c48-2252c2284586",
+   "slug": "falcon-9-block-5-ussf-149",
+   "name": "Falcon 9 Block 5 | USSF-149",
+   "mission": "USSF-149",
+   "mission_type": "Government/Top Secret",
+   "mission_description": "Classified payload for the US Space Force.",
+   "orbit": "Unknown",
+   "vehicle": "Falcon 9 Block 5",
+   "vehicle_family": "Falcon",
+   "provider": "SpaceX",
+   "provider_abbrev": "SpX",
+   "site": {
+    "name": "Cape Canaveral SFS, FL, USA",
+    "timezone": "America/New_York",
+    "country": "United States of America"
+   },
+   "pad": {
+    "name": "Unknown Pad",
+    "latitude": 28.458,
+    "longitude": -80.528
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-06-30T00:00:00.000Z",
+   "precision": {
+    "kind": "unknown",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "id": 15,
+    "name": "Fiscal Year"
+   },
+   "window": {
+    "start": "2027-06-30T00:00:00.000Z",
+    "end": "2027-06-30T00:00:00.000Z"
+   },
+   "last_updated": "2025-10-04T03:08:35.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/c75c006e-43f7-4abd-9c48-2252c2284586/",
+    "info": [],
+    "webcast": []
+   },
+   "change": null
+  },
+  {
+   "id": "cb926da0-0247-4534-845f-76c1d3e093f4",
+   "slug": "h3-30-igs-optical-9",
+   "name": "H3-30 | IGS Optical 9",
+   "mission": "IGS Optical 9",
+   "mission_type": "Government/Top Secret",
+   "mission_description": "The IGS Optical 9 is a Japanese optical reconnaissance satellite. The satellite is operated by the Cabinet Satellite Information Center. The satellite serves both Japan's national defense and civil natural disaster monitoring.",
+   "orbit": "Sun-Synchronous Orbit",
+   "vehicle": "H3-30",
+   "vehicle_family": "H3",
+   "provider": "Mitsubishi Heavy Industries",
+   "provider_abbrev": "MHI",
+   "site": {
+    "name": "Tanegashima Space Center, Japan",
+    "timezone": "Asia/Tokyo",
+    "country": "Japan"
+   },
+   "pad": {
+    "name": "Yoshinobu Launch Complex LP-2",
+    "latitude": 30.400938,
+    "longitude": 130.97564
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-06-30T00:00:00.000Z",
+   "precision": {
+    "kind": "quarter",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "quarter": 2,
+    "id": 9,
+    "name": "Quarter 2"
+   },
+   "window": {
+    "start": "2027-06-30T00:00:00.000Z",
+    "end": "2027-06-30T00:00:00.000Z"
+   },
+   "last_updated": "2026-12-07T17:40:44.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/cb926da0-0247-4534-845f-76c1d3e093f4/",
+    "info": [],
+    "webcast": []
+   },
+   "change": null
+  },
+  {
+   "id": "dca8749f-1552-485a-8061-f1ad79055b8d",
+   "slug": "falcon-9-block-5-sda-tranche-1-tracking-layer-c",
+   "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer C",
+   "mission": "SDA Tranche 1 Tracking Layer C",
+   "mission_type": "Government/Top Secret",
+   "mission_description": "Tranche 1 Tracking Layer C is one of five missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Tracking Layer constellation, which will provide global indications, warning, tracking, and targeting of advanced missile threats, including hypersonic missile systems.",
+   "orbit": "Polar Orbit",
+   "vehicle": "Falcon 9 Block 5",
+   "vehicle_family": "Falcon",
+   "provider": "SpaceX",
+   "provider_abbrev": "SpX",
+   "site": {
+    "name": "Vandenberg SFB, CA, USA",
+    "timezone": "America/Los_Angeles",
+    "country": "United States of America"
+   },
+   "pad": {
+    "name": "Space Launch Complex 4E",
+    "latitude": 34.632,
+    "longitude": -120.611
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-06-30T00:00:00.000Z",
+   "precision": {
+    "kind": "half",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "half": 1,
+    "id": 12,
+    "name": "Year Half 1"
+   },
+   "window": {
+    "start": "2027-06-30T00:00:00.000Z",
+    "end": "2027-06-30T00:00:00.000Z"
+   },
+   "last_updated": "2026-12-18T14:17:09.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/dca8749f-1552-485a-8061-f1ad79055b8d/",
+    "info": [],
+    "webcast": []
+   },
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-31T00:00:00.000Z",
+    "previous_status": "To Be Determined",
+    "delta_minutes": 260640,
+    "detected_at": "2027-01-01T00:51:35.360Z"
+   }
+  },
+  {
+   "id": "e30e5e42-5612-4352-a99c-3168b75160e0",
+   "slug": "falcon-9-block-5-dragon-crs-2-spx-36",
+   "name": "Falcon 9 Block 5 | Dragon CRS-2 SpX-36",
+   "mission": "Dragon CRS-2 SpX-36",
+   "mission_type": "Resupply",
+   "mission_description": "36th commercial resupply services mission to the International Space Station operated by SpaceX. The flight will be conducted under the second Commercial Resupply Services contract with NASA. Cargo Dragon 2 brings supplies and payloads, including critical materials to directly support science and research investigations that occur onboard the orbiting laboratory.",
+   "orbit": "Low Earth Orbit",
+   "vehicle": "Falcon 9 Block 5",
+   "vehicle_family": "Falcon",
+   "provider": "SpaceX",
+   "provider_abbrev": "SpX",
+   "site": {
+    "name": "Cape Canaveral SFS, FL, USA",
+    "timezone": "America/New_York",
+    "country": "United States of America"
+   },
+   "pad": {
+    "name": "Space Launch Complex 40",
+    "latitude": 28.56194122,
+    "longitude": -80.57735736
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-06-30T00:00:00.000Z",
+   "precision": {
+    "kind": "half",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "half": 1,
+    "id": 12,
+    "name": "Year Half 1"
+   },
+   "window": {
+    "start": "2027-06-30T00:00:00.000Z",
+    "end": "2027-06-30T00:00:00.000Z"
+   },
+   "last_updated": "2026-10-08T17:47:17.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/e30e5e42-5612-4352-a99c-3168b75160e0/?format=json",
+    "info": [],
+    "webcast": []
+   },
+   "change": null
+  },
+  {
+   "id": "fc1bd321-e502-4d0f-81f4-1926dece81c6",
+   "slug": "falcon-9-block-5-victus-surgo",
+   "name": "Falcon 9 Block 5 | VICTUS SURGO",
+   "mission": "VICTUS SURGO",
+   "mission_type": "Government/Top Secret",
+   "mission_description": "A new Tactically Responsive Space (TacRS) mission by the United States Space Force Space Systems Command to deliver responsive space delivery. The mission consists of an Impulse Space Mira orbital transfer vehicle that will operate in Geosynchronous Transfer Orbit (GTO), which would be transferred from Low Earth Orbit (LEO) on an Impulse Space Helios kick stage. A Helios rideshare payload will al…",
+   "orbit": "Low Earth Orbit",
+   "vehicle": "Falcon 9 Block 5",
+   "vehicle_family": "Falcon",
+   "provider": "SpaceX",
+   "provider_abbrev": "SpX",
+   "site": {
+    "name": "Cape Canaveral SFS, FL, USA",
+    "timezone": "America/New_York",
+    "country": "United States of America"
+   },
+   "pad": {
+    "name": "Unknown Pad",
+    "latitude": 28.458,
+    "longitude": -80.528
+   },
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD",
+    "description": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+    "kind": "unconfirmed"
+   },
+   "net": "2027-06-30T00:00:00.000Z",
+   "precision": {
+    "kind": "half",
+    "exact": false,
+    "dated": false,
+    "countdown": false,
+    "half": 1,
+    "id": 12,
+    "name": "Year Half 1"
+   },
+   "window": {
+    "start": "2027-06-30T00:00:00.000Z",
+    "end": "2027-06-30T00:00:00.000Z"
+   },
+   "last_updated": "2026-11-30T18:45:42.000Z",
+   "links": {
+    "ll2": "https://ll.thespacedevs.com/2.3.0/launches/fc1bd321-e502-4d0f-81f4-1926dece81c6/",
+    "info": [],
+    "webcast": []
+   },
+   "change": {
+    "kind": "postponed",
+    "previous_net": "2026-12-31T00:00:00.000Z",
+    "previous_status": "To Be Determined",
+    "delta_minutes": 260640,
+    "detected_at": "2027-01-01T00:51:35.360Z"
+   }
   }
  ]
 }
