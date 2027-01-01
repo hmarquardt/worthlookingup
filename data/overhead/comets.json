@@ -1,9 +1,9 @@
 {
   "schema": "junkdrawer.overhead.comets/1",
-  "generated_at": "2026-12-31T06:35:36Z",
+  "generated_at": "2027-01-01T06:29:01Z",
   "horizon": {
-    "start": "2026-12-31T00:00:00Z",
-    "end": "2027-06-29T00:00:00Z",
+    "start": "2027-01-01T00:00:00Z",
+    "end": "2027-06-30T00:00:00Z",
     "days": 180
   },
   "sources": {
@@ -13,17 +13,17 @@
       "query": "fields=full_name,pdes,spkid,kind,e,a,q,i,om,w,tp,epoch,per,M1,K1,first_obs,last_obs,n_obs_used,equinox,orbit_id,soln_date,condition_code,rms,data_arc&sb-kind=c&sb-xfrag=1&sort=-last_obs&full-prec=true&limit=2000",
       "request_url": "https://ssd-api.jpl.nasa.gov/sbdb_query.api?fields=full_name%2Cpdes%2Cspkid%2Ckind%2Ce%2Ca%2Cq%2Ci%2Com%2Cw%2Ctp%2Cepoch%2Cper%2CM1%2CK1%2Cfirst_obs%2Clast_obs%2Cn_obs_used%2Cequinox%2Corbit_id%2Csoln_date%2Ccondition_code%2Crms%2Cdata_arc&sb-kind=c&sb-xfrag=1&sort=-last_obs&full-prec=true&limit=2000",
       "http_status": 200,
-      "retrieved_at": "2026-12-31T06:35:36Z",
+      "retrieved_at": "2027-01-01T06:29:02Z",
       "row_count": 2000,
-      "sha256": "3999dddfcf4a2fae778f4f04bd61d75c47ba0d8091b75286270287dd78dd2fea",
+      "sha256": "59e411103457e9c61b1d4395ac59d74f21d1525b070bfdd326027be8026935c2",
       "note": "values arrive as strings and are stored here as parsed numbers; a may be negative (hyperbolic) or very large (long-period); tp and epoch are TDB Julian dates; m1/k1 are not valid field names for this endpoint (HTTP 400), M1/K1 are"
     },
     "ephemeris": {
       "name": "NASA/JPL Horizons",
       "url": "https://ssd.jpl.nasa.gov/api/horizons.api",
       "parameters": "format=text&COMMAND='DES=<desig>;CAP'&MAKE_EPHEM='YES'&EPHEM_TYPE='OBSERVER'&CENTER='500@399'&START_TIME='<horizon_start>'&STOP_TIME='<horizon_end>'&STEP_SIZE='48 h'&QUANTITIES='1,19,20'&ANG_FORMAT='DEG'&TIME_DIGITS='MINUTES'&EXTRA_PREC='YES'&CSV_FORMAT='YES'&OBJ_DATA='NO'",
-      "retrieved_at": "2026-12-31T06:35:40Z",
-      "retrieved_until": "2026-12-31T06:37:07Z",
+      "retrieved_at": "2027-01-01T06:29:06Z",
+      "retrieved_until": "2027-01-01T06:30:29Z",
       "frame": "geocentric astrometric ICRF/J2000 RA/Dec, degrees; r and delta in au",
       "step_hours": 48,
       "step_hours_max": 48,
@@ -60,7 +60,7 @@
       "name": "COBS - Comet Observation Database",
       "url": "https://cobs.si/api/obs_list.api",
       "api_version": "1.5",
-      "retrieved_at": "2026-12-31T06:35:41Z",
+      "retrieved_at": "2027-01-01T06:29:06Z",
       "note": "visual and CCD magnitudes are reported separately and never merged",
       "requests": 48,
       "exclusions": [
@@ -79,10 +79,85 @@
   "noteworthy": {
     "new_objects": [],
     "brightened": [],
-    "faded": [],
-    "orbit_updates": [],
+    "faded": [
+      {
+        "id": "10P",
+        "delta_mag": 0.8,
+        "method": "CCD",
+        "from": {
+          "magnitude": 14.0,
+          "date": "2026-12-30T04:46:00Z"
+        },
+        "to": {
+          "magnitude": 14.8,
+          "date": "2026-12-31T02:38:23Z"
+        }
+      }
+    ],
+    "orbit_updates": [
+      {
+        "id": "260P",
+        "old_epoch": "2016-12-24T00:00:00Z",
+        "new_epoch": "2016-12-29T00:00:00Z",
+        "delta_days": 5.0
+      },
+      {
+        "id": "C/2014 UN271",
+        "old_epoch": "2022-05-17T00:00:00Z",
+        "new_epoch": "2022-05-30T00:00:00Z",
+        "delta_days": 13.0
+      },
+      {
+        "id": "C/2022 QE78",
+        "old_epoch": "2025-02-04T00:00:00Z",
+        "new_epoch": "2025-02-14T00:00:00Z",
+        "delta_days": 10.0
+      },
+      {
+        "id": "C/2024 J3",
+        "old_epoch": "2026-04-02T00:00:00Z",
+        "new_epoch": "2026-04-04T00:00:00Z",
+        "delta_days": 2.0
+      },
+      {
+        "id": "C/2024 R4",
+        "old_epoch": "2026-04-09T00:00:00Z",
+        "new_epoch": "2026-04-10T00:00:00Z",
+        "delta_days": 1.0
+      },
+      {
+        "id": "C/2024 T5",
+        "old_epoch": "2026-03-21T00:00:00Z",
+        "new_epoch": "2026-03-30T00:00:00Z",
+        "delta_days": 9.0
+      },
+      {
+        "id": "C/2025 V2",
+        "old_epoch": "2026-03-08T00:00:00Z",
+        "new_epoch": "2026-03-14T00:00:00Z",
+        "delta_days": 6.0
+      },
+      {
+        "id": "C/2026 A2",
+        "old_epoch": "2026-08-29T00:00:00Z",
+        "new_epoch": "2026-09-02T00:00:00Z",
+        "delta_days": 4.0
+      },
+      {
+        "id": "C/2026 P2",
+        "old_epoch": "2026-09-12T00:00:00Z",
+        "new_epoch": "2026-09-20T00:00:00Z",
+        "delta_days": 8.0
+      },
+      {
+        "id": "P/2026 U1",
+        "old_epoch": "2026-11-15T00:00:00Z",
+        "new_epoch": "2026-11-18T00:00:00Z",
+        "delta_days": 3.0
+      }
+    ],
     "approaching_minimum_delta": [],
-    "basis": "compared this run with data/overhead/comets.json: candidate ids, SBDB element epochs, COBS last measured magnitudes and predicted minimum geocentric distances, using the published thresholds; that artifact was generated 2026-12-30T06:34:49Z"
+    "basis": "compared this run with data/overhead/comets.json: candidate ids, SBDB element epochs, COBS last measured magnitudes and predicted minimum geocentric distances, using the published thresholds; that artifact was generated 2026-12-31T06:35:36Z"
   },
   "comets": [
     {
@@ -148,8 +223,8 @@
           "trend": null,
           "trend_reason": "only 2 observations in the window (at least 5 are needed for a trend)",
           "window_days": 120,
-          "window_start": "2026-09-02T00:00:00Z",
-          "window_end": "2026-12-31T23:59:59Z",
+          "window_start": "2026-09-03T00:00:00Z",
+          "window_end": "2027-01-01T23:59:59Z",
           "observed": true,
           "source": "COBS"
         },
@@ -171,9 +246,9 @@
         "source": "minimum geocentric distance and peak-brightness time from the Horizons samples; the candidate ranking used a local two-body Kepler propagation of the SBDB elements"
       },
       "caveats": [
-        "ephemeris covers 2026-12-31T00:00:00Z to 2027-06-29T00:00:00Z at 8 h steps (541 Horizons samples); positions in the browser come from those samples, not from a local propagation",
+        "ephemeris covers 2027-01-01T00:00:00Z to 2027-06-30T00:00:00Z at 8 h steps (541 Horizons samples); positions in the browser come from those samples, not from a local propagation",
         "the predicted magnitude is a catalog-parameter model, not a measurement",
-        "the most recent COBS observation is 76.7 days older than the start of this horizon",
+        "the most recent COBS observation is 77.7 days older than the start of this horizon",
         "COBS reports the coma diameter in the field coma_diameter; it is published here as arcmin (the ICQ convention) because the COBS help page could not be retrieved in this run (HTTP 500) to confirm the unit"
       ],
       "provenance": {
@@ -249,8 +324,8 @@
             "method_codes": [
               "C"
             ],
-            "window_start": "2026-12-01T23:59:59Z",
-            "window_end": "2026-12-31T23:59:59Z",
+            "window_start": "2026-12-02T23:59:59Z",
+            "window_end": "2027-01-01T23:59:59Z",
             "source": "COBS"
           },
           "median_30d_reason": null,
@@ -262,32 +337,32 @@
           "trend": null,
           "trend_reason": "only 1 observations in the window (at least 5 are needed for a trend)",
           "window_days": 120,
-          "window_start": "2026-09-02T00:00:00Z",
-          "window_end": "2026-12-31T23:59:59Z",
+          "window_start": "2026-09-03T00:00:00Z",
+          "window_end": "2027-01-01T23:59:59Z",
           "observed": true,
           "source": "COBS"
         },
         "predicted": {
           "magnitude": 12.14,
-          "at": "2027-06-29T00:00:00Z",
-          "r_au": 2.837676,
-          "delta_au": 1.953364,
+          "at": "2027-06-30T00:00:00Z",
+          "r_au": 2.83353,
+          "delta_au": 1.95485,
           "model": "M1 + 5*log10(delta) + K1*log10(r)",
           "caveat": "model prediction from catalog parameters, not a measurement; M1/K1 are JPL's total-magnitude fit and the geometry is the Horizons sample nearest the peak",
           "source": "Horizons geometry + JPL SBDB M1/K1"
         }
       },
       "geometry": {
-        "peak_brightness_at": "2027-06-29T00:00:00Z",
+        "peak_brightness_at": "2027-06-30T00:00:00Z",
         "min_delta_au": 1.9487,
-        "min_delta_at": "2027-06-23T00:00:00Z",
+        "min_delta_at": "2027-06-22T00:00:00Z",
         "perihelion_iso": "2027-10-14T01:11:19Z",
         "source": "minimum geocentric distance and peak-brightness time from the Horizons samples; the candidate ranking used a local two-body Kepler propagation of the SBDB elements"
       },
       "caveats": [
-        "ephemeris covers 2026-12-31T00:00:00Z to 2027-06-29T00:00:00Z at 48 h steps (91 Horizons samples); positions in the browser come from those samples, not from a local propagation",
+        "ephemeris covers 2027-01-01T00:00:00Z to 2027-06-30T00:00:00Z at 48 h steps (91 Horizons samples); positions in the browser come from those samples, not from a local propagation",
         "the predicted magnitude is a catalog-parameter model, not a measurement",
-        "the most recent COBS observation is 18.7 days older than the start of this horizon",
+        "the most recent COBS observation is 19.7 days older than the start of this horizon",
         "COBS reports the coma diameter in the field coma_diameter; it is published here as arcmin (the ICQ convention) because the COBS help page could not be retrieved in this run (HTTP 500) to confirm the unit",
         "tp is the osculating perihelion time of this element set, not a forecast: for this 442998.218-year orbit the next perihelion passage is roughly one period later"
       ],
@@ -367,8 +442,8 @@
           "trend": null,
           "trend_reason": "only 4 observations in the window (at least 5 are needed for a trend)",
           "window_days": 120,
-          "window_start": "2026-09-02T00:00:00Z",
-          "window_end": "2026-12-31T23:59:59Z",
+          "window_start": "2026-09-03T00:00:00Z",
+          "window_end": "2027-01-01T23:59:59Z",
           "observed": true,
           "source": "COBS"
         },
@@ -390,9 +465,9 @@
         "source": "minimum geocentric distance and peak-brightness time from the Horizons samples; the candidate ranking used a local two-body Kepler propagation of the SBDB elements"
       },
       "caveats": [
-        "ephemeris covers 2026-12-31T00:00:00Z to 2027-06-29T00:00:00Z at 24 h steps (181 Horizons samples); positions in the browser come from those samples, not from a local propagation",
+        "ephemeris covers 2027-01-01T00:00:00Z to 2027-06-30T00:00:00Z at 24 h steps (181 Horizons samples); positions in the browser come from those samples, not from a local propagation",
         "the predicted magnitude is a catalog-parameter model, not a measurement",
-        "the most recent COBS observation is 56.9 days older than the start of this horizon",
+        "the most recent COBS observation is 57.9 days older than the start of this horizon",
         "COBS reports the coma diameter in the field coma_diameter; it is published here as arcmin (the ICQ convention) because the COBS help page could not be retrieved in this run (HTTP 500) to confirm the unit"
       ],
       "provenance": {
@@ -445,26 +520,26 @@
         },
         "measured": {
           "latest": {
-            "magnitude": 11.6,
-            "date": "2026-12-30T09:21:36Z",
-            "method": "visual",
+            "magnitude": 11.1,
+            "date": "2026-12-31T18:14:24Z",
+            "method": "CCD",
             "methods": [
-              "visual"
+              "CCD"
             ],
-            "method_name": "In-Out method",
+            "method_name": "Johnson/Bessel/Kron/Cousins V with CCD/CMOS",
             "method_codes": [
-              "S"
+              "V"
             ],
             "observer_count": 1,
             "observations_at_latest": 1,
-            "coma_diameter_arcmin": 1.8,
+            "coma_diameter_arcmin": 3.5,
             "source": "COBS"
           },
           "latest_reason": null,
           "median_30d": {
-            "magnitude": 12.9,
+            "magnitude": 12.8,
             "visual_count": 3,
-            "ccd_count": 64,
+            "ccd_count": 63,
             "method_codes": [
               "C",
               "P",
@@ -475,20 +550,20 @@
               "h",
               "k"
             ],
-            "window_start": "2026-12-01T23:59:59Z",
-            "window_end": "2026-12-31T23:59:59Z",
+            "window_start": "2026-12-02T23:59:59Z",
+            "window_end": "2027-01-01T23:59:59Z",
             "source": "COBS"
           },
           "median_30d_reason": null,
           "count": {
             "visual": 3,
-            "ccd": 301,
-            "total": 304
+            "ccd": 303,
+            "total": 306
           },
           "trend": {
-            "magnitudes_per_day": -0.0521,
-            "points": 301,
-            "span_days": 116.31,
+            "magnitudes_per_day": -0.0526,
+            "points": 303,
+            "span_days": 117.69,
             "direction": "brightening",
             "method": [
               "CCD"
@@ -509,8 +584,8 @@
           },
           "trend_reason": null,
           "window_days": 120,
-          "window_start": "2026-09-02T00:00:00Z",
-          "window_end": "2026-12-31T23:59:59Z",
+          "window_start": "2026-09-03T00:00:00Z",
+          "window_end": "2027-01-01T23:59:59Z",
           "observed": true,
           "source": "COBS"
         },
@@ -532,7 +607,7 @@
         "source": "minimum geocentric distance and peak-brightness time from the Horizons samples; the candidate ranking used a local two-body Kepler propagation of the SBDB elements"
       },
       "caveats": [
-        "ephemeris covers 2026-12-31T00:00:00Z to 2027-06-29T00:00:00Z at 8 h steps (541 Horizons samples); positions in the browser come from those samples, not from a local propagation",
+        "ephemeris covers 2027-01-01T00:00:00Z to 2027-06-30T00:00:00Z at 8 h steps (541 Horizons samples); positions in the browser come from those samples, not from a local propagation",
         "the predicted magnitude is a catalog-parameter model, not a measurement",
         "COBS reports the coma diameter in the field coma_diameter; it is published here as arcmin (the ICQ convention) because the COBS help page could not be retrieved in this run (HTTP 500) to confirm the unit",
         "SBDB orbit uncertainty parameter (MPC U) 0 for the element set used here (JPL solution JPL K273/40)",
@@ -560,36 +635,36 @@
       "sbdb_id": 1004035,
       "elements": {
         "equinox": "J2000",
-        "epoch": "2461120.5",
-        "epoch_iso": "2026-03-21T00:00:00Z",
-        "e": 1.002212790857622,
-        "a": -1735.315618379764,
-        "q": 3.839890535439301,
-        "i": 52.38706919644566,
-        "om": 100.6787908641932,
-        "w": 352.4702433015523,
-        "tp": "2461531.760094142169",
-        "tp_iso": "2027-05-06T06:14:32Z",
+        "epoch": "2461129.5",
+        "epoch_iso": "2026-03-30T00:00:00Z",
+        "e": 1.002208555161338,
+        "a": -1738.627601389479,
+        "q": 3.839854962693439,
+        "i": 52.38709945594673,
+        "om": 100.6786986062173,
+        "w": 352.4712744970707,
+        "tp": "2461531.764182674260",
+        "tp_iso": "2027-05-06T06:20:25Z",
         "per_years": null,
         "source": "NASA/JPL SBDB",
-        "reference": "JPL 65",
-        "solution_date": "2026-12-21 09:42:14",
+        "reference": "JPL 66",
+        "solution_date": "2026-12-31 13:12:19",
         "condition_code": null,
-        "fit_rms": 0.38966,
-        "n_obs_used": 2481,
+        "fit_rms": 0.38617,
+        "n_obs_used": 2579,
         "first_obs": "2024-10-02",
-        "last_obs": "2026-12-20"
+        "last_obs": "2026-12-29"
       },
       "brightness": {
         "absolute": {
-          "M1": 6.2,
-          "K1": 7.5,
+          "M1": 6.4,
+          "K1": 7.25,
           "source": "JPL SBDB M1/K1 (total magnitude model)"
         },
         "measured": {
           "latest": {
             "magnitude": 12.9,
-            "date": "2026-12-30T10:33:36Z",
+            "date": "2026-12-31T13:26:02Z",
             "method": "CCD",
             "methods": [
               "CCD"
@@ -600,14 +675,14 @@
             ],
             "observer_count": 1,
             "observations_at_latest": 1,
-            "coma_diameter_arcmin": 0.9,
+            "coma_diameter_arcmin": 1.2,
             "source": "COBS"
           },
           "latest_reason": null,
           "median_30d": {
             "magnitude": 12.8,
-            "visual_count": 8,
-            "ccd_count": 85,
+            "visual_count": 7,
+            "ccd_count": 87,
             "method_codes": [
               "C",
               "M",
@@ -618,20 +693,20 @@
               "g",
               "h"
             ],
-            "window_start": "2026-12-01T23:59:59Z",
-            "window_end": "2026-12-31T23:59:59Z",
+            "window_start": "2026-12-02T23:59:59Z",
+            "window_end": "2027-01-01T23:59:59Z",
             "source": "COBS"
           },
           "median_30d_reason": null,
           "count": {
             "visual": 22,
-            "ccd": 290,
-            "total": 312
+            "ccd": 294,
+            "total": 316
           },
           "trend": {
-            "magnitudes_per_day": -0.0133,
-            "points": 290,
-            "span_days": 113.58,
+            "magnitudes_per_day": -0.0131,
+            "points": 294,
+            "span_days": 114.7,
             "direction": "brightening",
             "method": [
               "CCD"
@@ -650,30 +725,30 @@
           },
           "trend_reason": null,
           "window_days": 120,
-          "window_start": "2026-09-02T00:00:00Z",
-          "window_end": "2026-12-31T23:59:59Z",
+          "window_start": "2026-09-03T00:00:00Z",
+          "window_end": "2027-01-01T23:59:59Z",
           "observed": true,
           "source": "COBS"
         },
         "predicted": {
-          "magnitude": 13.22,
-          "at": "2027-01-02T00:00:00Z",
-          "r_au": 3.990869,
-          "delta_au": 3.179121,
+          "magnitude": 13.27,
+          "at": "2027-01-03T00:00:00Z",
+          "r_au": 3.988502,
+          "delta_au": 3.181855,
           "model": "M1 + 5*log10(delta) + K1*log10(r)",
           "caveat": "model prediction from catalog parameters, not a measurement; M1/K1 are JPL's total-magnitude fit and the geometry is the Horizons sample nearest the peak",
           "source": "Horizons geometry + JPL SBDB M1/K1"
         }
       },
       "geometry": {
-        "peak_brightness_at": "2027-01-02T00:00:00Z",
-        "min_delta_au": 3.1745,
-        "min_delta_at": "2026-12-31T00:00:00Z",
-        "perihelion_iso": "2027-05-06T06:14:32Z",
+        "peak_brightness_at": "2027-01-03T00:00:00Z",
+        "min_delta_au": 3.1767,
+        "min_delta_at": "2027-01-01T00:00:00Z",
+        "perihelion_iso": "2027-05-06T06:20:25Z",
         "source": "minimum geocentric distance and peak-brightness time from the Horizons samples; the candidate ranking used a local two-body Kepler propagation of the SBDB elements"
       },
       "caveats": [
-        "ephemeris covers 2026-12-31T00:00:00Z to 2027-06-29T00:00:00Z at 48 h steps (91 Horizons samples); positions in the browser come from those samples, not from a local propagation",
+        "ephemeris covers 2027-01-01T00:00:00Z to 2027-06-30T00:00:00Z at 48 h steps (91 Horizons samples); positions in the browser come from those samples, not from a local propagation",
         "the predicted magnitude is a catalog-parameter model, not a measurement",
         "COBS reports the coma diameter in the field coma_diameter; it is published here as arcmin (the ICQ convention) because the COBS help page could not be retrieved in this run (HTTP 500) to confirm the unit"
       ],
@@ -699,25 +774,25 @@
       "sbdb_id": 1004119,
       "elements": {
         "equinox": "J2000",
-        "epoch": "2461281.5",
-        "epoch_iso": "2026-08-29T00:00:00Z",
-        "e": 0.9976593524905686,
-        "a": 827.8811125075435,
-        "q": 1.937777864096091,
-        "i": 82.30577095171235,
-        "om": 206.5879585955151,
-        "w": 155.9375937130941,
-        "tp": "2461396.852360685625",
-        "tp_iso": "2026-12-22T08:27:23Z",
-        "per_years": 23821.0096,
+        "epoch": "2461285.5",
+        "epoch_iso": "2026-09-02T00:00:00Z",
+        "e": 0.9976612238758437,
+        "a": 828.542873480516,
+        "q": 1.937776290336117,
+        "i": 82.30577851157119,
+        "om": 206.5879337438506,
+        "w": 155.9376608258342,
+        "tp": "2461396.852374723975",
+        "tp_iso": "2026-12-22T08:27:25Z",
+        "per_years": 23849.577,
         "source": "NASA/JPL SBDB",
-        "reference": "JPL 47",
-        "solution_date": "2026-12-21 14:12:11",
+        "reference": "JPL 48",
+        "solution_date": "2026-12-31 13:12:20",
         "condition_code": null,
-        "fit_rms": 0.43814,
-        "n_obs_used": 2651,
+        "fit_rms": 0.4377,
+        "n_obs_used": 2752,
         "first_obs": "2026-01-15",
-        "last_obs": "2026-12-20"
+        "last_obs": "2026-12-28"
       },
       "brightness": {
         "absolute": {
@@ -728,28 +803,27 @@
         "measured": {
           "latest": {
             "magnitude": 13.0,
-            "date": "2026-12-30T12:14:24Z",
+            "date": "2026-12-31T13:30:00Z",
             "method": "CCD",
             "methods": [
               "CCD"
             ],
-            "method_name": "Unfiltered total CCD/CMOS magnitude",
+            "method_name": "photographic",
             "method_codes": [
-              "C"
+              "P"
             ],
             "observer_count": 1,
             "observations_at_latest": 1,
-            "coma_diameter_arcmin": 1.0,
+            "coma_diameter_arcmin": null,
             "source": "COBS"
           },
           "latest_reason": null,
           "median_30d": {
-            "magnitude": 12.65,
-            "visual_count": 8,
+            "magnitude": 12.7,
+            "visual_count": 7,
             "ccd_count": 60,
             "method_codes": [
               "C",
-              "M",
               "P",
               "S",
               "V",
@@ -758,20 +832,20 @@
               "h",
               "k"
             ],
-            "window_start": "2026-12-01T23:59:59Z",
-            "window_end": "2026-12-31T23:59:59Z",
+            "window_start": "2026-12-02T23:59:59Z",
+            "window_end": "2027-01-01T23:59:59Z",
             "source": "COBS"
           },
           "median_30d_reason": null,
           "count": {
             "visual": 47,
-            "ccd": 433,
-            "total": 480
+            "ccd": 435,
+            "total": 482
           },
           "trend": {
-            "magnitudes_per_day": -0.0179,
-            "points": 433,
-            "span_days": 116.72,
+            "magnitudes_per_day": -0.0175,
+            "points": 435,
+            "span_days": 117.77,
             "direction": "brightening",
             "method": [
               "CCD"
@@ -791,33 +865,32 @@
           },
           "trend_reason": null,
           "window_days": 120,
-          "window_start": "2026-09-02T00:00:00Z",
-          "window_end": "2026-12-31T23:59:59Z",
+          "window_start": "2026-09-03T00:00:00Z",
+          "window_end": "2027-01-01T23:59:59Z",
           "observed": true,
           "source": "COBS"
         },
         "predicted": {
-          "magnitude": 14.16,
-          "at": "2026-12-31T00:00:00Z",
-          "r_au": 1.940686,
-          "delta_au": 1.95088,
+          "magnitude": 14.18,
+          "at": "2027-01-01T00:00:00Z",
+          "r_au": 1.941401,
+          "delta_au": 1.965448,
           "model": "M1 + 5*log10(delta) + K1*log10(r)",
           "caveat": "model prediction from catalog parameters, not a measurement; M1/K1 are JPL's total-magnitude fit and the geometry is the Horizons sample nearest the peak",
           "source": "Horizons geometry + JPL SBDB M1/K1"
         }
       },
       "geometry": {
-        "peak_brightness_at": "2026-12-31T00:00:00Z",
-        "min_delta_au": 1.9509,
-        "min_delta_at": "2026-12-31T00:00:00Z",
-        "perihelion_iso": "2026-12-22T08:27:23Z",
+        "peak_brightness_at": "2027-01-01T00:00:00Z",
+        "min_delta_au": 1.9654,
+        "min_delta_at": "2027-01-01T00:00:00Z",
+        "perihelion_iso": "2026-12-22T08:27:25Z",
         "source": "minimum geocentric distance and peak-brightness time from the Horizons samples; the candidate ranking used a local two-body Kepler propagation of the SBDB elements"
       },
       "caveats": [
-        "ephemeris covers 2026-12-31T00:00:00Z to 2027-06-29T00:00:00Z at 48 h steps (91 Horizons samples); positions in the browser come from those samples, not from a local propagation",
+        "ephemeris covers 2027-01-01T00:00:00Z to 2027-06-30T00:00:00Z at 48 h steps (91 Horizons samples); positions in the browser come from those samples, not from a local propagation",
         "the predicted magnitude is a catalog-parameter model, not a measurement",
-        "COBS reports the coma diameter in the field coma_diameter; it is published here as arcmin (the ICQ convention) because the COBS help page could not be retrieved in this run (HTTP 500) to confirm the unit",
-        "tp is the osculating perihelion time of this element set, not a forecast: for this 23821.010-year orbit the next perihelion passage is roughly one period later"
+        "tp is the osculating perihelion time of this element set, not a forecast: for this 23849.577-year orbit the next perihelion passage is roughly one period later"
       ],
       "provenance": {
         "elements": "NASA/JPL SBDB Query API (full-prec element set)",
@@ -829,134 +902,6 @@
       },
       "links": {
         "sbdb": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=C/2026%20A2",
-        "horizons": "https://ssd.jpl.nasa.gov/horizons/app.html#/"
-      }
-    },
-    {
-      "id": "C/2025 V2",
-      "name": "C/2025 V2 (Rankin)",
-      "designation": "2025 V2",
-      "kind": "C",
-      "mpc_packed": "K25V020",
-      "sbdb_id": 1004102,
-      "elements": {
-        "equinox": "J2000",
-        "epoch": "2461107.5",
-        "epoch_iso": "2026-03-08T00:00:00Z",
-        "e": 1.000603972977456,
-        "a": -3231.83907163965,
-        "q": 1.951943466757056,
-        "i": 37.29035891132045,
-        "om": 138.0826248410001,
-        "w": 102.7280020017346,
-        "tp": "2461487.478901136596",
-        "tp_iso": "2027-03-22T23:29:37Z",
-        "per_years": null,
-        "source": "NASA/JPL SBDB",
-        "reference": "JPL 38",
-        "solution_date": "2026-12-21 16:18:54",
-        "condition_code": null,
-        "fit_rms": 0.51019,
-        "n_obs_used": 628,
-        "first_obs": "2024-11-29",
-        "last_obs": "2026-12-21"
-      },
-      "brightness": {
-        "absolute": {
-          "M1": 11.6,
-          "K1": 5.75,
-          "source": "JPL SBDB M1/K1 (total magnitude model)"
-        },
-        "measured": {
-          "latest": {
-            "magnitude": 16.6,
-            "date": "2026-12-26T05:58:42Z",
-            "method": "CCD",
-            "methods": [
-              "CCD"
-            ],
-            "method_name": "Unfiltered total CCD/CMOS magnitude",
-            "method_codes": [
-              "C"
-            ],
-            "observer_count": 1,
-            "observations_at_latest": 1,
-            "coma_diameter_arcmin": 0.28,
-            "source": "COBS"
-          },
-          "latest_reason": null,
-          "median_30d": {
-            "magnitude": 16.0,
-            "visual_count": 0,
-            "ccd_count": 3,
-            "method_codes": [
-              "C"
-            ],
-            "window_start": "2026-12-01T23:59:59Z",
-            "window_end": "2026-12-31T23:59:59Z",
-            "source": "COBS"
-          },
-          "median_30d_reason": null,
-          "count": {
-            "visual": 0,
-            "ccd": 11,
-            "total": 11
-          },
-          "trend": {
-            "magnitudes_per_day": -0.0072,
-            "points": 11,
-            "span_days": 61.99,
-            "direction": "brightening",
-            "method": [
-              "CCD"
-            ],
-            "method_codes": [
-              "C",
-              "V",
-              "Z"
-            ],
-            "source": "COBS observations",
-            "fit": "least squares of magnitude against time over this window"
-          },
-          "trend_reason": null,
-          "window_days": 120,
-          "window_start": "2026-09-02T00:00:00Z",
-          "window_end": "2026-12-31T23:59:59Z",
-          "observed": true,
-          "source": "COBS"
-        },
-        "predicted": {
-          "magnitude": 14.35,
-          "at": "2027-06-03T00:00:00Z",
-          "r_au": 2.140238,
-          "delta_au": 1.476589,
-          "model": "M1 + 5*log10(delta) + K1*log10(r)",
-          "caveat": "model prediction from catalog parameters, not a measurement; M1/K1 are JPL's total-magnitude fit and the geometry is the Horizons sample nearest the peak",
-          "source": "Horizons geometry + JPL SBDB M1/K1"
-        }
-      },
-      "geometry": {
-        "peak_brightness_at": "2027-06-03T00:00:00Z",
-        "min_delta_au": 1.4157,
-        "min_delta_at": "2027-06-29T00:00:00Z",
-        "perihelion_iso": "2027-03-22T23:29:37Z",
-        "source": "minimum geocentric distance and peak-brightness time from the Horizons samples; the candidate ranking used a local two-body Kepler propagation of the SBDB elements"
-      },
-      "caveats": [
-        "ephemeris covers 2026-12-31T00:00:00Z to 2027-06-29T00:00:00Z at 48 h steps (91 Horizons samples); positions in the browser come from those samples, not from a local propagation",
-        "the predicted magnitude is a catalog-parameter model, not a measurement",
-        "COBS reports the coma diameter in the field coma_diameter; it is published here as arcmin (the ICQ convention) because the COBS help page could not be retrieved in this run (HTTP 500) to confirm the unit"
-      ],
-      "provenance": {
-        "elements": "NASA/JPL SBDB Query API (full-prec element set)",
-        "ephemeris": "NASA/JPL Horizons OBSERVER (91 samples, 48 h steps, geocentric)",
-        "ephemeris_command": "DES=2025 V2;CAP",
-        "observations": "COBS obs_list.api (visual and CCD requested separately)",
-        "brightness_model": "IAU total magnitude model M1 + 5*log10(delta) + K1*log10(r)",
-        "measured_source": "COBS"
-      },
-      "links": {
-        "sbdb": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=C/2025%20V2",
         "horizons": "https://ssd.jpl.nasa.gov/horizons/app.html#/"
       }
     },
@@ -1021,8 +966,8 @@
               "C",
               "Z"
             ],
-            "window_start": "2026-12-01T23:59:59Z",
-            "window_end": "2026-12-31T23:59:59Z",
+            "window_start": "2026-12-02T23:59:59Z",
+            "window_end": "2027-01-01T23:59:59Z",
             "source": "COBS"
           },
           "median_30d_reason": null,
@@ -1048,8 +993,8 @@
           },
           "trend_reason": null,
           "window_days": 120,
-          "window_start": "2026-09-02T00:00:00Z",
-          "window_end": "2026-12-31T23:59:59Z",
+          "window_start": "2026-09-03T00:00:00Z",
+          "window_end": "2027-01-01T23:59:59Z",
           "observed": true,
           "source": "COBS"
         },
@@ -1071,7 +1016,7 @@
         "source": "minimum geocentric distance and peak-brightness time from the Horizons samples; the candidate ranking used a local two-body Kepler propagation of the SBDB elements"
       },
       "caveats": [
-        "ephemeris covers 2026-12-31T00:00:00Z to 2027-06-29T00:00:00Z at 12 h steps (361 Horizons samples); positions in the browser come from those samples, not from a local propagation",
+        "ephemeris covers 2027-01-01T00:00:00Z to 2027-06-30T00:00:00Z at 12 h steps (361 Horizons samples); positions in the browser come from those samples, not from a local propagation",
         "the predicted magnitude is a catalog-parameter model, not a measurement",
         "COBS reports the coma diameter in the field coma_diameter; it is published here as arcmin (the ICQ convention) because the COBS help page could not be retrieved in this run (HTTP 500) to confirm the unit",
         "Horizons: the designation query failed (200), the SPK-ID form DES=1004157;CAP was used instead"
@@ -1098,25 +1043,25 @@
       "sbdb_id": 1004028,
       "elements": {
         "equinox": "J2000",
-        "epoch": "2461139.5",
-        "epoch_iso": "2026-04-09T00:00:00Z",
-        "e": 1.002391171419984,
-        "a": -1843.673247718863,
-        "q": 4.408538777734459,
-        "i": 95.37686422644839,
-        "om": 345.9443332837279,
-        "w": 109.008150905675,
-        "tp": "2461705.251039959817",
-        "tp_iso": "2027-10-26T18:01:29Z",
+        "epoch": "2461140.5",
+        "epoch_iso": "2026-04-10T00:00:00Z",
+        "e": 1.002388732271051,
+        "a": -1845.555150968275,
+        "q": 4.408537147122253,
+        "i": 95.37689857901167,
+        "om": 345.9443653694142,
+        "w": 109.0082253968349,
+        "tp": "2461705.251812953840",
+        "tp_iso": "2027-10-26T18:02:36Z",
         "per_years": null,
         "source": "NASA/JPL SBDB",
-        "reference": "JPL 78",
-        "solution_date": "2026-12-21 09:42:14",
+        "reference": "JPL 79",
+        "solution_date": "2026-12-31 13:12:19",
         "condition_code": null,
-        "fit_rms": 0.43201,
-        "n_obs_used": 2612,
+        "fit_rms": 0.43371,
+        "n_obs_used": 2616,
         "first_obs": "2024-07-03",
-        "last_obs": "2026-12-19"
+        "last_obs": "2026-12-25"
       },
       "brightness": {
         "absolute": {
@@ -1152,20 +1097,20 @@
               "V",
               "Z"
             ],
-            "window_start": "2026-12-01T23:59:59Z",
-            "window_end": "2026-12-31T23:59:59Z",
+            "window_start": "2026-12-02T23:59:59Z",
+            "window_end": "2027-01-01T23:59:59Z",
             "source": "COBS"
           },
           "median_30d_reason": null,
           "count": {
             "visual": 8,
-            "ccd": 184,
-            "total": 192
+            "ccd": 182,
+            "total": 190
           },
           "trend": {
-            "magnitudes_per_day": -0.0016,
-            "points": 184,
-            "span_days": 118.57,
+            "magnitudes_per_day": -0.0018,
+            "points": 182,
+            "span_days": 116.59,
             "direction": "flat",
             "method": [
               "CCD"
@@ -1183,30 +1128,30 @@
           },
           "trend_reason": null,
           "window_days": 120,
-          "window_start": "2026-09-02T00:00:00Z",
-          "window_end": "2026-12-31T23:59:59Z",
+          "window_start": "2026-09-03T00:00:00Z",
+          "window_end": "2027-01-01T23:59:59Z",
           "observed": true,
           "source": "COBS"
         },
         "predicted": {
           "magnitude": 14.46,
-          "at": "2027-06-29T00:00:00Z",
-          "r_au": 4.516046,
-          "delta_au": 4.548948,
+          "at": "2027-06-30T00:00:00Z",
+          "r_au": 4.514281,
+          "delta_au": 4.549081,
           "model": "M1 + 5*log10(delta) + K1*log10(r)",
           "caveat": "model prediction from catalog parameters, not a measurement; M1/K1 are JPL's total-magnitude fit and the geometry is the Horizons sample nearest the peak",
           "source": "Horizons geometry + JPL SBDB M1/K1"
         }
       },
       "geometry": {
-        "peak_brightness_at": "2027-06-29T00:00:00Z",
+        "peak_brightness_at": "2027-06-30T00:00:00Z",
         "min_delta_au": 4.5489,
         "min_delta_at": "2027-06-28T00:00:00Z",
-        "perihelion_iso": "2027-10-26T18:01:29Z",
+        "perihelion_iso": "2027-10-26T18:02:36Z",
         "source": "minimum geocentric distance and peak-brightness time from the Horizons samples; the candidate ranking used a local two-body Kepler propagation of the SBDB elements"
       },
       "caveats": [
-        "ephemeris covers 2026-12-31T00:00:00Z to 2027-06-29T00:00:00Z at 24 h steps (181 Horizons samples); positions in the browser come from those samples, not from a local propagation",
+        "ephemeris covers 2027-01-01T00:00:00Z to 2027-06-30T00:00:00Z at 24 h steps (181 Horizons samples); positions in the browser come from those samples, not from a local propagation",
         "the predicted magnitude is a catalog-parameter model, not a measurement",
         "COBS reports the coma diameter in the field coma_diameter; it is published here as arcmin (the ICQ convention) because the COBS help page could not be retrieved in this run (HTTP 500) to confirm the unit"
       ],
@@ -1224,44 +1169,44 @@
       }
     },
     {
-      "id": "P/2026 U1",
-      "name": "P/2026 U1 (Gafton)",
-      "designation": "2026 U1",
-      "kind": "P",
-      "mpc_packed": "K26U010",
-      "sbdb_id": 1004146,
+      "id": "C/2025 V2",
+      "name": "C/2025 V2 (Rankin)",
+      "designation": "2025 V2",
+      "kind": "C",
+      "mpc_packed": "K25V020",
+      "sbdb_id": 1004102,
       "elements": {
         "equinox": "J2000",
-        "epoch": "2461359.5",
-        "epoch_iso": "2026-11-15T00:00:00Z",
-        "e": 0.4661103369190494,
-        "a": 3.418474773300882,
-        "q": 1.825088344968337,
-        "i": 5.488938103660348,
-        "om": 221.0144566391619,
-        "w": 18.69155686119954,
-        "tp": "2461623.264890414925",
-        "tp_iso": "2027-08-05T18:21:26Z",
-        "per_years": 6.3206,
+        "epoch": "2461113.5",
+        "epoch_iso": "2026-03-14T00:00:00Z",
+        "e": 1.000586543725115,
+        "a": -3327.70360328578,
+        "q": 1.951843667549542,
+        "i": 37.29149833247195,
+        "om": 138.0827607323406,
+        "w": 102.7310142571554,
+        "tp": "2461487.481599942480",
+        "tp_iso": "2027-03-22T23:33:30Z",
+        "per_years": null,
         "source": "NASA/JPL SBDB",
-        "reference": "JPL 10",
-        "solution_date": "2026-12-21 09:42:15",
-        "condition_code": "7",
-        "fit_rms": 0.5124,
-        "n_obs_used": 181,
-        "first_obs": "2026-10-24",
-        "last_obs": "2026-12-17"
+        "reference": "JPL 39",
+        "solution_date": "2026-12-31 13:12:18",
+        "condition_code": null,
+        "fit_rms": 0.50988,
+        "n_obs_used": 640,
+        "first_obs": "2024-11-29",
+        "last_obs": "2026-12-26"
       },
       "brightness": {
         "absolute": {
-          "M1": 13.0,
-          "K1": 4.5,
+          "M1": 11.9,
+          "K1": 5.25,
           "source": "JPL SBDB M1/K1 (total magnitude model)"
         },
         "measured": {
           "latest": {
-            "magnitude": 16.0,
-            "date": "2026-12-26T18:00:00Z",
+            "magnitude": 16.6,
+            "date": "2026-12-26T05:58:42Z",
             "method": "CCD",
             "methods": [
               "CCD"
@@ -1272,34 +1217,162 @@
             ],
             "observer_count": 1,
             "observations_at_latest": 1,
-            "coma_diameter_arcmin": 0.5,
+            "coma_diameter_arcmin": 0.28,
             "source": "COBS"
           },
           "latest_reason": null,
           "median_30d": {
             "magnitude": 16.0,
             "visual_count": 0,
-            "ccd_count": 9,
+            "ccd_count": 3,
+            "method_codes": [
+              "C"
+            ],
+            "window_start": "2026-12-02T23:59:59Z",
+            "window_end": "2027-01-01T23:59:59Z",
+            "source": "COBS"
+          },
+          "median_30d_reason": null,
+          "count": {
+            "visual": 0,
+            "ccd": 11,
+            "total": 11
+          },
+          "trend": {
+            "magnitudes_per_day": -0.0072,
+            "points": 11,
+            "span_days": 61.99,
+            "direction": "brightening",
+            "method": [
+              "CCD"
+            ],
+            "method_codes": [
+              "C",
+              "V",
+              "Z"
+            ],
+            "source": "COBS observations",
+            "fit": "least squares of magnitude against time over this window"
+          },
+          "trend_reason": null,
+          "window_days": 120,
+          "window_start": "2026-09-03T00:00:00Z",
+          "window_end": "2027-01-01T23:59:59Z",
+          "observed": true,
+          "source": "COBS"
+        },
+        "predicted": {
+          "magnitude": 14.48,
+          "at": "2027-06-06T00:00:00Z",
+          "r_au": 2.155082,
+          "delta_au": 1.46505,
+          "model": "M1 + 5*log10(delta) + K1*log10(r)",
+          "caveat": "model prediction from catalog parameters, not a measurement; M1/K1 are JPL's total-magnitude fit and the geometry is the Horizons sample nearest the peak",
+          "source": "Horizons geometry + JPL SBDB M1/K1"
+        }
+      },
+      "geometry": {
+        "peak_brightness_at": "2027-06-06T00:00:00Z",
+        "min_delta_au": 1.4153,
+        "min_delta_at": "2027-06-30T00:00:00Z",
+        "perihelion_iso": "2027-03-22T23:33:30Z",
+        "source": "minimum geocentric distance and peak-brightness time from the Horizons samples; the candidate ranking used a local two-body Kepler propagation of the SBDB elements"
+      },
+      "caveats": [
+        "ephemeris covers 2027-01-01T00:00:00Z to 2027-06-30T00:00:00Z at 48 h steps (91 Horizons samples); positions in the browser come from those samples, not from a local propagation",
+        "the predicted magnitude is a catalog-parameter model, not a measurement",
+        "COBS reports the coma diameter in the field coma_diameter; it is published here as arcmin (the ICQ convention) because the COBS help page could not be retrieved in this run (HTTP 500) to confirm the unit"
+      ],
+      "provenance": {
+        "elements": "NASA/JPL SBDB Query API (full-prec element set)",
+        "ephemeris": "NASA/JPL Horizons OBSERVER (91 samples, 48 h steps, geocentric)",
+        "ephemeris_command": "DES=2025 V2;CAP",
+        "observations": "COBS obs_list.api (visual and CCD requested separately)",
+        "brightness_model": "IAU total magnitude model M1 + 5*log10(delta) + K1*log10(r)",
+        "measured_source": "COBS"
+      },
+      "links": {
+        "sbdb": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=C/2025%20V2",
+        "horizons": "https://ssd.jpl.nasa.gov/horizons/app.html#/"
+      }
+    },
+    {
+      "id": "P/2026 U1",
+      "name": "P/2026 U1 (Gafton)",
+      "designation": "2026 U1",
+      "kind": "P",
+      "mpc_packed": "K26U010",
+      "sbdb_id": 1004146,
+      "elements": {
+        "equinox": "J2000",
+        "epoch": "2461362.5",
+        "epoch_iso": "2026-11-18T00:00:00Z",
+        "e": 0.4657819673774133,
+        "a": 3.411744934672611,
+        "q": 1.822615666810878,
+        "i": 5.489580867458939,
+        "om": 220.9849526498348,
+        "w": 18.87323513733579,
+        "tp": "2461623.451392450029",
+        "tp_iso": "2027-08-05T22:50:00Z",
+        "per_years": 6.3019,
+        "source": "NASA/JPL SBDB",
+        "reference": "JPL 11",
+        "solution_date": "2026-12-31 13:12:21",
+        "condition_code": "7",
+        "fit_rms": 0.5249,
+        "n_obs_used": 199,
+        "first_obs": "2026-10-24",
+        "last_obs": "2026-12-26"
+      },
+      "brightness": {
+        "absolute": {
+          "M1": 13.0,
+          "K1": 4.5,
+          "source": "JPL SBDB M1/K1 (total magnitude model)"
+        },
+        "measured": {
+          "latest": {
+            "magnitude": 15.8,
+            "date": "2026-12-31T17:49:39Z",
+            "method": "CCD",
+            "methods": [
+              "CCD"
+            ],
+            "method_name": "Unfiltered total CCD/CMOS magnitude",
+            "method_codes": [
+              "C"
+            ],
+            "observer_count": 1,
+            "observations_at_latest": 1,
+            "coma_diameter_arcmin": 0.6,
+            "source": "COBS"
+          },
+          "latest_reason": null,
+          "median_30d": {
+            "magnitude": 16.0,
+            "visual_count": 0,
+            "ccd_count": 10,
             "method_codes": [
               "C",
               "Z",
               "g",
               "h"
             ],
-            "window_start": "2026-12-01T23:59:59Z",
-            "window_end": "2026-12-31T23:59:59Z",
+            "window_start": "2026-12-02T23:59:59Z",
+            "window_end": "2027-01-01T23:59:59Z",
             "source": "COBS"
           },
           "median_30d_reason": null,
           "count": {
             "visual": 0,
-            "ccd": 18,
-            "total": 18
+            "ccd": 19,
+            "total": 19
           },
           "trend": {
-            "magnitudes_per_day": -0.0243,
-            "points": 18,
-            "span_days": 59.92,
+            "magnitudes_per_day": -0.0235,
+            "points": 19,
+            "span_days": 64.91,
             "direction": "brightening",
             "method": [
               "CCD"
@@ -1316,34 +1389,34 @@
           },
           "trend_reason": null,
           "window_days": 120,
-          "window_start": "2026-09-02T00:00:00Z",
-          "window_end": "2026-12-31T23:59:59Z",
+          "window_start": "2026-09-03T00:00:00Z",
+          "window_end": "2027-01-01T23:59:59Z",
           "observed": true,
           "source": "COBS"
         },
         "predicted": {
           "magnitude": 14.66,
-          "at": "2027-04-20T00:00:00Z",
-          "r_au": 2.042341,
-          "delta_au": 1.130433,
+          "at": "2027-04-19T00:00:00Z",
+          "r_au": 2.044587,
+          "delta_au": 1.127245,
           "model": "M1 + 5*log10(delta) + K1*log10(r)",
           "caveat": "model prediction from catalog parameters, not a measurement; M1/K1 are JPL's total-magnitude fit and the geometry is the Horizons sample nearest the peak",
           "source": "Horizons geometry + JPL SBDB M1/K1"
         }
       },
       "geometry": {
-        "peak_brightness_at": "2027-04-20T00:00:00Z",
-        "min_delta_au": 1.1209,
-        "min_delta_at": "2027-04-10T00:00:00Z",
-        "perihelion_iso": "2027-08-05T18:21:26Z",
+        "peak_brightness_at": "2027-04-19T00:00:00Z",
+        "min_delta_au": 1.1196,
+        "min_delta_at": "2027-04-11T00:00:00Z",
+        "perihelion_iso": "2027-08-05T22:50:00Z",
         "source": "minimum geocentric distance and peak-brightness time from the Horizons samples; the candidate ranking used a local two-body Kepler propagation of the SBDB elements"
       },
       "caveats": [
-        "ephemeris covers 2026-12-31T00:00:00Z to 2027-06-29T00:00:00Z at 48 h steps (91 Horizons samples); positions in the browser come from those samples, not from a local propagation",
+        "ephemeris covers 2027-01-01T00:00:00Z to 2027-06-30T00:00:00Z at 48 h steps (91 Horizons samples); positions in the browser come from those samples, not from a local propagation",
         "the predicted magnitude is a catalog-parameter model, not a measurement",
         "COBS reports the coma diameter in the field coma_diameter; it is published here as arcmin (the ICQ convention) because the COBS help page could not be retrieved in this run (HTTP 500) to confirm the unit",
-        "SBDB orbit uncertainty parameter (MPC U) 7 for the element set used here (JPL solution JPL 10)",
-        "tp is the osculating perihelion time of this element set, not a forecast: for this 6.321-year orbit the next perihelion passage is roughly one period later"
+        "SBDB orbit uncertainty parameter (MPC U) 7 for the element set used here (JPL solution JPL 11)",
+        "tp is the osculating perihelion time of this element set, not a forecast: for this 6.302-year orbit the next perihelion passage is roughly one period later"
       ],
       "provenance": {
         "elements": "NASA/JPL SBDB Query API (full-prec element set)",
@@ -1367,30 +1440,30 @@
       "sbdb_id": 1004137,
       "elements": {
         "equinox": "J2000",
-        "epoch": "2461295.5",
-        "epoch_iso": "2026-09-12T00:00:00Z",
-        "e": 0.99980640945454,
-        "a": 12812.08258075158,
-        "q": 2.480298055285958,
-        "i": 63.01563452526986,
-        "om": 23.44418211378278,
-        "w": 78.88087794530293,
-        "tp": "2461731.196918921262",
-        "tp_iso": "2027-11-21T16:43:33Z",
-        "per_years": 1450233.0431,
+        "epoch": "2461303.5",
+        "epoch_iso": "2026-09-20T00:00:00Z",
+        "e": 0.999806851257749,
+        "a": 12841.3874332252,
+        "q": 2.480297831484721,
+        "i": 63.01599365239623,
+        "om": 23.44410510145716,
+        "w": 78.88093453050902,
+        "tp": "2461731.197122822983",
+        "tp_iso": "2027-11-21T16:43:51Z",
+        "per_years": 1455211.5262,
         "source": "NASA/JPL SBDB",
-        "reference": "JPL 21",
-        "solution_date": "2026-12-21 09:42:15",
+        "reference": "JPL 22",
+        "solution_date": "2026-12-31 13:12:19",
         "condition_code": null,
-        "fit_rms": 0.38614,
-        "n_obs_used": 586,
+        "fit_rms": 0.38284,
+        "n_obs_used": 637,
         "first_obs": "2025-08-25",
-        "last_obs": "2026-12-13"
+        "last_obs": "2026-12-29"
       },
       "brightness": {
         "absolute": {
-          "M1": 6.5,
-          "K1": 12.5,
+          "M1": 7.0,
+          "K1": 11.75,
           "source": "JPL SBDB M1/K1 (total magnitude model)"
         },
         "measured": {
@@ -1412,14 +1485,14 @@
           },
           "latest_reason": null,
           "median_30d": {
-            "magnitude": 17.9,
+            "magnitude": 18.1,
             "visual_count": 0,
-            "ccd_count": 2,
+            "ccd_count": 1,
             "method_codes": [
               "C"
             ],
-            "window_start": "2026-12-01T23:59:59Z",
-            "window_end": "2026-12-31T23:59:59Z",
+            "window_start": "2026-12-02T23:59:59Z",
+            "window_end": "2027-01-01T23:59:59Z",
             "source": "COBS"
           },
           "median_30d_reason": null,
@@ -1447,33 +1520,33 @@
           },
           "trend_reason": null,
           "window_days": 120,
-          "window_start": "2026-09-02T00:00:00Z",
-          "window_end": "2026-12-31T23:59:59Z",
+          "window_start": "2026-09-03T00:00:00Z",
+          "window_end": "2027-01-01T23:59:59Z",
           "observed": true,
           "source": "COBS"
         },
         "predicted": {
-          "magnitude": 15.08,
-          "at": "2027-06-29T00:00:00Z",
-          "r_au": 2.933874,
-          "delta_au": 3.533441,
+          "magnitude": 15.21,
+          "at": "2027-06-30T00:00:00Z",
+          "r_au": 2.928302,
+          "delta_au": 3.518489,
           "model": "M1 + 5*log10(delta) + K1*log10(r)",
           "caveat": "model prediction from catalog parameters, not a measurement; M1/K1 are JPL's total-magnitude fit and the geometry is the Horizons sample nearest the peak",
           "source": "Horizons geometry + JPL SBDB M1/K1"
         }
       },
       "geometry": {
-        "peak_brightness_at": "2027-06-29T00:00:00Z",
-        "min_delta_au": 3.5334,
-        "min_delta_at": "2027-06-29T00:00:00Z",
-        "perihelion_iso": "2027-11-21T16:43:33Z",
+        "peak_brightness_at": "2027-06-30T00:00:00Z",
+        "min_delta_au": 3.5185,
+        "min_delta_at": "2027-06-30T00:00:00Z",
+        "perihelion_iso": "2027-11-21T16:43:51Z",
         "source": "minimum geocentric distance and peak-brightness time from the Horizons samples; the candidate ranking used a local two-body Kepler propagation of the SBDB elements"
       },
       "caveats": [
-        "ephemeris covers 2026-12-31T00:00:00Z to 2027-06-29T00:00:00Z at 48 h steps (91 Horizons samples); positions in the browser come from those samples, not from a local propagation",
+        "ephemeris covers 2027-01-01T00:00:00Z to 2027-06-30T00:00:00Z at 48 h steps (91 Horizons samples); positions in the browser come from those samples, not from a local propagation",
         "the predicted magnitude is a catalog-parameter model, not a measurement",
         "COBS reports the coma diameter in the field coma_diameter; it is published here as arcmin (the ICQ convention) because the COBS help page could not be retrieved in this run (HTTP 500) to confirm the unit",
-        "tp is the osculating perihelion time of this element set, not a forecast: for this 1450233.043-year orbit the next perihelion passage is roughly one period later"
+        "tp is the osculating perihelion time of this element set, not a forecast: for this 1455211.526-year orbit the next perihelion passage is roughly one period later"
       ],
       "provenance": {
         "elements": "NASA/JPL SBDB Query API (full-prec element set)",
@@ -1497,25 +1570,25 @@
       "sbdb_id": 1004001,
       "elements": {
         "equinox": "J2000",
-        "epoch": "2461132.5",
-        "epoch_iso": "2026-04-02T00:00:00Z",
-        "e": 1.00023598331095,
-        "a": -16380.45046242449,
-        "q": 3.865512934975115,
-        "i": 75.6406179498948,
-        "om": 285.9611871510533,
-        "w": 74.088542542703,
-        "tp": "2461369.906877215004",
-        "tp_iso": "2026-11-25T09:45:54Z",
+        "epoch": "2461134.5",
+        "epoch_iso": "2026-04-04T00:00:00Z",
+        "e": 1.000231883487628,
+        "a": -16670.06807239483,
+        "q": 3.865513523623707,
+        "i": 75.64060217542755,
+        "om": 285.9611765816376,
+        "w": 74.08855929276156,
+        "tp": "2461369.907229473366",
+        "tp_iso": "2026-11-25T09:46:24Z",
         "per_years": null,
         "source": "NASA/JPL SBDB",
-        "reference": "JPL 93",
-        "solution_date": "2026-12-21 09:42:14",
+        "reference": "JPL 94",
+        "solution_date": "2026-12-31 13:12:16",
         "condition_code": null,
-        "fit_rms": 0.45647,
-        "n_obs_used": 4117,
+        "fit_rms": 0.45677,
+        "n_obs_used": 4137,
         "first_obs": "2024-05-06",
-        "last_obs": "2026-12-19"
+        "last_obs": "2026-12-27"
       },
       "brightness": {
         "absolute": {
@@ -1550,20 +1623,20 @@
               "V",
               "Z"
             ],
-            "window_start": "2026-12-01T23:59:59Z",
-            "window_end": "2026-12-31T23:59:59Z",
+            "window_start": "2026-12-02T23:59:59Z",
+            "window_end": "2027-01-01T23:59:59Z",
             "source": "COBS"
           },
           "median_30d_reason": null,
           "count": {
             "visual": 12,
-            "ccd": 331,
-            "total": 343
+            "ccd": 329,
+            "total": 341
           },
           "trend": {
-            "magnitudes_per_day": 0.0016,
-            "points": 331,
-            "span_days": 118.54,
+            "magnitudes_per_day": 0.0014,
+            "points": 329,
+            "span_days": 116.57,
             "direction": "flat",
             "method": [
               "CCD"
@@ -1583,30 +1656,30 @@
           },
           "trend_reason": null,
           "window_days": 120,
-          "window_start": "2026-09-02T00:00:00Z",
-          "window_end": "2026-12-31T23:59:59Z",
+          "window_start": "2026-09-03T00:00:00Z",
+          "window_end": "2027-01-01T23:59:59Z",
           "observed": true,
           "source": "COBS"
         },
         "predicted": {
           "magnitude": 15.23,
-          "at": "2026-12-31T00:00:00Z",
-          "r_au": 3.878013,
-          "delta_au": 4.124893,
+          "at": "2027-01-01T00:00:00Z",
+          "r_au": 3.878724,
+          "delta_au": 4.126984,
           "model": "M1 + 5*log10(delta) + K1*log10(r)",
           "caveat": "model prediction from catalog parameters, not a measurement; M1/K1 are JPL's total-magnitude fit and the geometry is the Horizons sample nearest the peak",
           "source": "Horizons geometry + JPL SBDB M1/K1"
         }
       },
       "geometry": {
-        "peak_brightness_at": "2026-12-31T00:00:00Z",
-        "min_delta_au": 4.1249,
-        "min_delta_at": "2026-12-31T00:00:00Z",
-        "perihelion_iso": "2026-11-25T09:45:54Z",
+        "peak_brightness_at": "2027-01-01T00:00:00Z",
+        "min_delta_au": 4.127,
+        "min_delta_at": "2027-01-01T00:00:00Z",
+        "perihelion_iso": "2026-11-25T09:46:24Z",
         "source": "minimum geocentric distance and peak-brightness time from the Horizons samples; the candidate ranking used a local two-body Kepler propagation of the SBDB elements"
       },
       "caveats": [
-        "ephemeris covers 2026-12-31T00:00:00Z to 2027-06-29T00:00:00Z at 48 h steps (91 Horizons samples); positions in the browser come from those samples, not from a local propagation",
+        "ephemeris covers 2027-01-01T00:00:00Z to 2027-06-30T00:00:00Z at 48 h steps (91 Horizons samples); positions in the browser come from those samples, not from a local propagation",
         "the predicted magnitude is a catalog-parameter model, not a measurement",
         "COBS reports the coma diameter in the field coma_diameter; it is published here as arcmin (the ICQ convention) because the COBS help page could not be retrieved in this run (HTTP 500) to confirm the unit"
       ],
@@ -1679,7 +1752,7 @@
           "median_30d": {
             "magnitude": 14.8,
             "visual_count": 1,
-            "ccd_count": 53,
+            "ccd_count": 52,
             "method_codes": [
               "C",
               "P",
@@ -1689,20 +1762,20 @@
               "h",
               "k"
             ],
-            "window_start": "2026-12-01T23:59:59Z",
-            "window_end": "2026-12-31T23:59:59Z",
+            "window_start": "2026-12-02T23:59:59Z",
+            "window_end": "2027-01-01T23:59:59Z",
             "source": "COBS"
           },
           "median_30d_reason": null,
           "count": {
             "visual": 1,
-            "ccd": 182,
-            "total": 183
+            "ccd": 183,
+            "total": 184
           },
           "trend": {
-            "magnitudes_per_day": 0.0002,
-            "points": 182,
-            "span_days": 119.08,
+            "magnitudes_per_day": -0.0005,
+            "points": 183,
+            "span_days": 109.99,
             "direction": "flat",
             "method": [
               "CCD"
@@ -1721,30 +1794,30 @@
           },
           "trend_reason": null,
           "window_days": 120,
-          "window_start": "2026-09-02T00:00:00Z",
-          "window_end": "2026-12-31T23:59:59Z",
+          "window_start": "2026-09-03T00:00:00Z",
+          "window_end": "2027-01-01T23:59:59Z",
           "observed": true,
           "source": "COBS"
         },
         "predicted": {
-          "magnitude": 15.43,
-          "at": "2026-12-31T00:00:00Z",
-          "r_au": 2.497034,
-          "delta_au": 1.558748,
+          "magnitude": 15.44,
+          "at": "2027-01-01T00:00:00Z",
+          "r_au": 2.501346,
+          "delta_au": 1.558854,
           "model": "M1 + 5*log10(delta) + K1*log10(r)",
           "caveat": "model prediction from catalog parameters, not a measurement; M1/K1 are JPL's total-magnitude fit and the geometry is the Horizons sample nearest the peak",
           "source": "Horizons geometry + JPL SBDB M1/K1"
         }
       },
       "geometry": {
-        "peak_brightness_at": "2026-12-31T00:00:00Z",
-        "min_delta_au": 1.5587,
-        "min_delta_at": "2026-12-31T00:00:00Z",
+        "peak_brightness_at": "2027-01-01T00:00:00Z",
+        "min_delta_au": 1.5589,
+        "min_delta_at": "2027-01-01T00:00:00Z",
         "perihelion_iso": "2019-04-02T20:18:14Z",
         "source": "minimum geocentric distance and peak-brightness time from the Horizons samples; the candidate ranking used a local two-body Kepler propagation of the SBDB elements"
       },
       "caveats": [
-        "ephemeris covers 2026-12-31T00:00:00Z to 2027-06-29T00:00:00Z at 48 h steps (91 Horizons samples); positions in the browser come from those samples, not from a local propagation",
+        "ephemeris covers 2027-01-01T00:00:00Z to 2027-06-30T00:00:00Z at 48 h steps (91 Horizons samples); positions in the browser come from those samples, not from a local propagation",
         "the predicted magnitude is a catalog-parameter model, not a measurement",
         "COBS reports the coma diameter in the field coma_diameter; it is published here as arcmin (the ICQ convention) because the COBS help page could not be retrieved in this run (HTTP 500) to confirm the unit",
         "SBDB orbit uncertainty parameter (MPC U) 0 for the element set used here (JPL solution JPL K263/42)",
@@ -1817,15 +1890,15 @@
           },
           "latest_reason": null,
           "median_30d": {
-            "magnitude": 17.3,
+            "magnitude": 18.25,
             "visual_count": 0,
-            "ccd_count": 3,
+            "ccd_count": 2,
             "method_codes": [
               "V",
               "Z"
             ],
-            "window_start": "2026-12-01T23:59:59Z",
-            "window_end": "2026-12-31T23:59:59Z",
+            "window_start": "2026-12-02T23:59:59Z",
+            "window_end": "2027-01-01T23:59:59Z",
             "source": "COBS"
           },
           "median_30d_reason": null,
@@ -1852,30 +1925,30 @@
           },
           "trend_reason": null,
           "window_days": 120,
-          "window_start": "2026-09-02T00:00:00Z",
-          "window_end": "2026-12-31T23:59:59Z",
+          "window_start": "2026-09-03T00:00:00Z",
+          "window_end": "2027-01-01T23:59:59Z",
           "observed": true,
           "source": "COBS"
         },
         "predicted": {
-          "magnitude": 15.49,
-          "at": "2026-12-31T00:00:00Z",
-          "r_au": 0.819016,
-          "delta_au": 0.852241,
+          "magnitude": 15.61,
+          "at": "2027-01-01T00:00:00Z",
+          "r_au": 0.830547,
+          "delta_au": 0.87742,
           "model": "M1 + 5*log10(delta) + K1*log10(r)",
           "caveat": "model prediction from catalog parameters, not a measurement; M1/K1 are JPL's total-magnitude fit and the geometry is the Horizons sample nearest the peak",
           "source": "Horizons geometry + JPL SBDB M1/K1"
         }
       },
       "geometry": {
-        "peak_brightness_at": "2026-12-31T00:00:00Z",
-        "min_delta_au": 0.8522,
-        "min_delta_at": "2026-12-31T00:00:00Z",
+        "peak_brightness_at": "2027-01-01T00:00:00Z",
+        "min_delta_au": 0.8774,
+        "min_delta_at": "2027-01-01T00:00:00Z",
         "perihelion_iso": "2026-12-08T10:19:42Z",
         "source": "minimum geocentric distance and peak-brightness time from the Horizons samples; the candidate ranking used a local two-body Kepler propagation of the SBDB elements"
       },
       "caveats": [
-        "ephemeris covers 2026-12-31T00:00:00Z to 2027-06-29T00:00:00Z at 12 h steps (361 Horizons samples); positions in the browser come from those samples, not from a local propagation",
+        "ephemeris covers 2027-01-01T00:00:00Z to 2027-06-30T00:00:00Z at 12 h steps (361 Horizons samples); positions in the browser come from those samples, not from a local propagation",
         "the predicted magnitude is a catalog-parameter model, not a measurement",
         "COBS reports the coma diameter in the field coma_diameter; it is published here as arcmin (the ICQ convention) because the COBS help page could not be retrieved in this run (HTTP 500) to confirm the unit"
       ],
@@ -1975,32 +2048,32 @@
           },
           "trend_reason": null,
           "window_days": 120,
-          "window_start": "2026-09-02T00:00:00Z",
-          "window_end": "2026-12-31T23:59:59Z",
+          "window_start": "2026-09-03T00:00:00Z",
+          "window_end": "2027-01-01T23:59:59Z",
           "observed": true,
           "source": "COBS"
         },
         "predicted": {
           "magnitude": 15.73,
-          "at": "2027-06-29T00:00:00Z",
-          "r_au": 3.876136,
-          "delta_au": 3.714193,
+          "at": "2027-06-30T00:00:00Z",
+          "r_au": 3.87817,
+          "delta_au": 3.702243,
           "model": "M1 + 5*log10(delta) + K1*log10(r)",
           "caveat": "model prediction from catalog parameters, not a measurement; M1/K1 are JPL's total-magnitude fit and the geometry is the Horizons sample nearest the peak",
           "source": "Horizons geometry + JPL SBDB M1/K1"
         }
       },
       "geometry": {
-        "peak_brightness_at": "2027-06-29T00:00:00Z",
-        "min_delta_au": 3.7142,
-        "min_delta_at": "2027-06-29T00:00:00Z",
+        "peak_brightness_at": "2027-06-30T00:00:00Z",
+        "min_delta_au": 3.7022,
+        "min_delta_at": "2027-06-30T00:00:00Z",
         "perihelion_iso": "2026-08-11T09:20:06Z",
         "source": "minimum geocentric distance and peak-brightness time from the Horizons samples; the candidate ranking used a local two-body Kepler propagation of the SBDB elements"
       },
       "caveats": [
-        "ephemeris covers 2026-12-31T00:00:00Z to 2027-06-29T00:00:00Z at 48 h steps (91 Horizons samples); positions in the browser come from those samples, not from a local propagation",
+        "ephemeris covers 2027-01-01T00:00:00Z to 2027-06-30T00:00:00Z at 48 h steps (91 Horizons samples); positions in the browser come from those samples, not from a local propagation",
         "the predicted magnitude is a catalog-parameter model, not a measurement",
-        "the most recent COBS observation is 33.3 days older than the start of this horizon",
+        "the most recent COBS observation is 34.3 days older than the start of this horizon",
         "COBS reports the coma diameter in the field coma_diameter; it is published here as arcmin (the ICQ convention) because the COBS help page could not be retrieved in this run (HTTP 500) to confirm the unit",
         "SBDB orbit uncertainty parameter (MPC U) 6 for the element set used here (JPL solution JPL 19)",
         "tp is the osculating perihelion time of this element set, not a forecast: for this 11.862-year orbit the next perihelion passage is roughly one period later"
@@ -2027,25 +2100,25 @@
       "sbdb_id": 1003787,
       "elements": {
         "equinox": "J2000",
-        "epoch": "2459716.5",
-        "epoch_iso": "2022-05-17T00:00:00Z",
-        "e": 0.9998214305693958,
-        "a": 61265.16166335122,
-        "q": 10.94008503410111,
-        "i": 95.4324107560079,
-        "om": 189.9029054023179,
-        "w": 326.3066835010909,
-        "tp": "2462890.957086677683",
-        "tp_iso": "2031-01-24T10:58:12Z",
-        "per_years": 15164516.851,
+        "epoch": "2459729.5",
+        "epoch_iso": "2022-05-30T00:00:00Z",
+        "e": 0.9998854037195655,
+        "a": 95468.99741207554,
+        "q": 10.94039200023775,
+        "i": 95.43198216232562,
+        "om": 189.9019731805466,
+        "w": 326.3031326608345,
+        "tp": "2462890.827196790953",
+        "tp_iso": "2031-01-24T07:51:09Z",
+        "per_years": 29498623.0932,
         "source": "NASA/JPL SBDB",
-        "reference": "JPL 161",
-        "solution_date": "2026-12-21 09:42:13",
+        "reference": "JPL 162",
+        "solution_date": "2026-12-31 13:12:18",
         "condition_code": null,
-        "fit_rms": 0.45925,
-        "n_obs_used": 2613,
+        "fit_rms": 0.45838,
+        "n_obs_used": 2647,
         "first_obs": "2010-11-15",
-        "last_obs": "2026-12-21"
+        "last_obs": "2026-12-28"
       },
       "brightness": {
         "absolute": {
@@ -2055,8 +2128,8 @@
         },
         "measured": {
           "latest": {
-            "magnitude": 14.5,
-            "date": "2026-12-28T14:21:48Z",
+            "magnitude": 14.4,
+            "date": "2026-12-31T14:19:45Z",
             "method": "CCD",
             "methods": [
               "CCD"
@@ -2067,34 +2140,33 @@
             ],
             "observer_count": 1,
             "observations_at_latest": 1,
-            "coma_diameter_arcmin": 1.0,
+            "coma_diameter_arcmin": 1.2,
             "source": "COBS"
           },
           "latest_reason": null,
           "median_30d": {
             "magnitude": 14.5,
-            "visual_count": 1,
-            "ccd_count": 21,
+            "visual_count": 0,
+            "ccd_count": 23,
             "method_codes": [
               "C",
-              "M",
               "P",
               "V"
             ],
-            "window_start": "2026-12-01T23:59:59Z",
-            "window_end": "2026-12-31T23:59:59Z",
+            "window_start": "2026-12-02T23:59:59Z",
+            "window_end": "2027-01-01T23:59:59Z",
             "source": "COBS"
           },
           "median_30d_reason": null,
           "count": {
             "visual": 2,
-            "ccd": 59,
-            "total": 61
+            "ccd": 62,
+            "total": 64
           },
           "trend": {
-            "magnitudes_per_day": -0.0024,
-            "points": 59,
-            "span_days": 110.77,
+            "magnitudes_per_day": -0.0029,
+            "points": 62,
+            "span_days": 113.77,
             "direction": "flat",
             "method": [
               "CCD"
@@ -2109,33 +2181,33 @@
           },
           "trend_reason": null,
           "window_days": 120,
-          "window_start": "2026-09-02T00:00:00Z",
-          "window_end": "2026-12-31T23:59:59Z",
+          "window_start": "2026-09-03T00:00:00Z",
+          "window_end": "2027-01-01T23:59:59Z",
           "observed": true,
           "source": "COBS"
         },
         "predicted": {
           "magnitude": 15.84,
-          "at": "2027-06-29T00:00:00Z",
-          "r_au": 12.824817,
-          "delta_au": 12.758984,
+          "at": "2027-06-30T00:00:00Z",
+          "r_au": 12.822217,
+          "delta_au": 12.75963,
           "model": "M1 + 5*log10(delta) + K1*log10(r)",
           "caveat": "model prediction from catalog parameters, not a measurement; M1/K1 are JPL's total-magnitude fit and the geometry is the Horizons sample nearest the peak",
           "source": "Horizons geometry + JPL SBDB M1/K1"
         }
       },
       "geometry": {
-        "peak_brightness_at": "2027-06-29T00:00:00Z",
+        "peak_brightness_at": "2027-06-30T00:00:00Z",
         "min_delta_au": 12.7551,
-        "min_delta_at": "2027-06-17T00:00:00Z",
-        "perihelion_iso": "2031-01-24T10:58:12Z",
+        "min_delta_at": "2027-06-16T00:00:00Z",
+        "perihelion_iso": "2031-01-24T07:51:09Z",
         "source": "minimum geocentric distance and peak-brightness time from the Horizons samples; the candidate ranking used a local two-body Kepler propagation of the SBDB elements"
       },
       "caveats": [
-        "ephemeris covers 2026-12-31T00:00:00Z to 2027-06-29T00:00:00Z at 48 h steps (91 Horizons samples); positions in the browser come from those samples, not from a local propagation",
+        "ephemeris covers 2027-01-01T00:00:00Z to 2027-06-30T00:00:00Z at 48 h steps (91 Horizons samples); positions in the browser come from those samples, not from a local propagation",
         "the predicted magnitude is a catalog-parameter model, not a measurement",
         "COBS reports the coma diameter in the field coma_diameter; it is published here as arcmin (the ICQ convention) because the COBS help page could not be retrieved in this run (HTTP 500) to confirm the unit",
-        "tp is the osculating perihelion time of this element set, not a forecast: for this 15164516.851-year orbit the next perihelion passage is roughly one period later"
+        "tp is the osculating perihelion time of this element set, not a forecast: for this 29498623.093-year orbit the next perihelion passage is roughly one period later"
       ],
       "provenance": {
         "elements": "NASA/JPL SBDB Query API (full-prec element set)",
@@ -2187,44 +2259,44 @@
         },
         "measured": {
           "latest": {
-            "magnitude": 16.1,
-            "date": "2026-12-29T04:48:42Z",
+            "magnitude": 16.0,
+            "date": "2026-12-31T18:40:59Z",
             "method": "CCD",
             "methods": [
               "CCD"
             ],
-            "method_name": "Kron/Cousins R with CCD/CMOS",
+            "method_name": "Unfiltered total CCD/CMOS magnitude",
             "method_codes": [
-              "k"
+              "C"
             ],
             "observer_count": 1,
             "observations_at_latest": 1,
-            "coma_diameter_arcmin": 0.42,
+            "coma_diameter_arcmin": 0.4,
             "source": "COBS"
           },
           "latest_reason": null,
           "median_30d": {
-            "magnitude": 16.3,
+            "magnitude": 16.1,
             "visual_count": 0,
-            "ccd_count": 7,
+            "ccd_count": 9,
             "method_codes": [
               "C",
               "k"
             ],
-            "window_start": "2026-12-01T23:59:59Z",
-            "window_end": "2026-12-31T23:59:59Z",
+            "window_start": "2026-12-02T23:59:59Z",
+            "window_end": "2027-01-01T23:59:59Z",
             "source": "COBS"
           },
           "median_30d_reason": null,
           "count": {
             "visual": 0,
-            "ccd": 12,
-            "total": 12
+            "ccd": 14,
+            "total": 14
           },
           "trend": {
             "magnitudes_per_day": -0.0303,
-            "points": 12,
-            "span_days": 54.0,
+            "points": 14,
+            "span_days": 56.58,
             "direction": "brightening",
             "method": [
               "CCD"
@@ -2239,30 +2311,30 @@
           },
           "trend_reason": null,
           "window_days": 120,
-          "window_start": "2026-09-02T00:00:00Z",
-          "window_end": "2026-12-31T23:59:59Z",
+          "window_start": "2026-09-03T00:00:00Z",
+          "window_end": "2027-01-01T23:59:59Z",
           "observed": true,
           "source": "COBS"
         },
         "predicted": {
           "magnitude": 16.14,
-          "at": "2027-06-29T00:00:00Z",
-          "r_au": 5.962277,
-          "delta_au": 6.10985,
+          "at": "2027-06-30T00:00:00Z",
+          "r_au": 5.953323,
+          "delta_au": 6.117576,
           "model": "M1 + 5*log10(delta) + K1*log10(r)",
           "caveat": "model prediction from catalog parameters, not a measurement; M1/K1 are JPL's total-magnitude fit and the geometry is the Horizons sample nearest the peak",
           "source": "Horizons geometry + JPL SBDB M1/K1"
         }
       },
       "geometry": {
-        "peak_brightness_at": "2027-06-29T00:00:00Z",
+        "peak_brightness_at": "2027-06-30T00:00:00Z",
         "min_delta_au": 5.6889,
-        "min_delta_at": "2027-04-20T00:00:00Z",
+        "min_delta_at": "2027-04-21T00:00:00Z",
         "perihelion_iso": "2028-11-06T23:43:38Z",
         "source": "minimum geocentric distance and peak-brightness time from the Horizons samples; the candidate ranking used a local two-body Kepler propagation of the SBDB elements"
       },
       "caveats": [
-        "ephemeris covers 2026-12-31T00:00:00Z to 2027-06-29T00:00:00Z at 48 h steps (91 Horizons samples); positions in the browser come from those samples, not from a local propagation",
+        "ephemeris covers 2027-01-01T00:00:00Z to 2027-06-30T00:00:00Z at 48 h steps (91 Horizons samples); positions in the browser come from those samples, not from a local propagation",
         "the predicted magnitude is a catalog-parameter model, not a measurement",
         "COBS reports the coma diameter in the field coma_diameter; it is published here as arcmin (the ICQ convention) because the COBS help page could not be retrieved in this run (HTTP 500) to confirm the unit",
         "tp is the osculating perihelion time of this element set, not a forecast: for this 1407020.219-year orbit the next perihelion passage is roughly one period later"
@@ -2291,21 +2363,21 @@
         "equinox": "J2000",
         "epoch": "2460920.5",
         "epoch_iso": "2025-09-02T00:00:00Z",
-        "e": 1.002303071837574,
-        "a": -1550.059990677479,
-        "q": 3.569899511079605,
-        "i": 149.3167689211023,
-        "om": 62.56420165422215,
-        "w": 144.2700948002904,
-        "tp": "2461143.950550390026",
+        "e": 1.002303068803298,
+        "a": -1550.06203079219,
+        "q": 3.56989950629407,
+        "i": 149.3167689295542,
+        "om": 62.56420176219063,
+        "w": 144.2700950003473,
+        "tp": "2461143.950550818820",
         "tp_iso": "2026-04-13T10:48:47Z",
         "per_years": null,
         "source": "NASA/JPL SBDB",
-        "reference": "JPL 101",
-        "solution_date": "2026-11-23 10:42:11",
+        "reference": "JPL 102",
+        "solution_date": "2026-12-31 13:12:18",
         "condition_code": null,
-        "fit_rms": 0.47991,
-        "n_obs_used": 4914,
+        "fit_rms": 0.48,
+        "n_obs_used": 4917,
         "first_obs": "2023-07-29",
         "last_obs": "2026-09-25"
       },
@@ -2337,14 +2409,14 @@
           "median_30d_reason": "no COBS observations in the last 30 days",
           "count": {
             "visual": 0,
-            "ccd": 20,
-            "total": 20
+            "ccd": 19,
+            "total": 19
           },
           "trend": {
-            "magnitudes_per_day": 0.005,
-            "points": 20,
-            "span_days": 31.97,
-            "direction": "fading",
+            "magnitudes_per_day": 0.0015,
+            "points": 19,
+            "span_days": 30.33,
+            "direction": "flat",
             "method": [
               "CCD"
             ],
@@ -2358,32 +2430,32 @@
           },
           "trend_reason": null,
           "window_days": 120,
-          "window_start": "2026-09-02T00:00:00Z",
-          "window_end": "2026-12-31T23:59:59Z",
+          "window_start": "2026-09-03T00:00:00Z",
+          "window_end": "2027-01-01T23:59:59Z",
           "observed": true,
           "source": "COBS"
         },
         "predicted": {
           "magnitude": 16.29,
-          "at": "2027-03-25T00:00:00Z",
-          "r_au": 4.706139,
-          "delta_au": 3.995902,
+          "at": "2027-03-26T00:00:00Z",
+          "r_au": 4.711659,
+          "delta_au": 3.987711,
           "model": "M1 + 5*log10(delta) + K1*log10(r)",
           "caveat": "model prediction from catalog parameters, not a measurement; M1/K1 are JPL's total-magnitude fit and the geometry is the Horizons sample nearest the peak",
           "source": "Horizons geometry + JPL SBDB M1/K1"
         }
       },
       "geometry": {
-        "peak_brightness_at": "2027-03-25T00:00:00Z",
-        "min_delta_au": 3.897,
-        "min_delta_at": "2027-04-16T00:00:00Z",
+        "peak_brightness_at": "2027-03-26T00:00:00Z",
+        "min_delta_au": 3.8971,
+        "min_delta_at": "2027-04-17T00:00:00Z",
         "perihelion_iso": "2026-04-13T10:48:47Z",
         "source": "minimum geocentric distance and peak-brightness time from the Horizons samples; the candidate ranking used a local two-body Kepler propagation of the SBDB elements"
       },
       "caveats": [
-        "ephemeris covers 2026-12-31T00:00:00Z to 2027-06-29T00:00:00Z at 48 h steps (91 Horizons samples); positions in the browser come from those samples, not from a local propagation",
+        "ephemeris covers 2027-01-01T00:00:00Z to 2027-06-30T00:00:00Z at 48 h steps (91 Horizons samples); positions in the browser come from those samples, not from a local propagation",
         "the predicted magnitude is a catalog-parameter model, not a measurement",
-        "the most recent COBS observation is 87.9 days older than the start of this horizon",
+        "the most recent COBS observation is 88.9 days older than the start of this horizon",
         "COBS reports the coma diameter in the field coma_diameter; it is published here as arcmin (the ICQ convention) because the COBS help page could not be retrieved in this run (HTTP 500) to confirm the unit",
         "Horizons: the designation query failed (200), the SPK-ID form DES=1003943;CAP was used instead"
       ],
@@ -2454,17 +2526,17 @@
           },
           "latest_reason": null,
           "median_30d": {
-            "magnitude": 11.85,
+            "magnitude": 11.9,
             "visual_count": 6,
-            "ccd_count": 38,
+            "ccd_count": 35,
             "method_codes": [
               "C",
               "S",
               "V",
               "Z"
             ],
-            "window_start": "2026-12-01T23:59:59Z",
-            "window_end": "2026-12-31T23:59:59Z",
+            "window_start": "2026-12-02T23:59:59Z",
+            "window_end": "2027-01-01T23:59:59Z",
             "source": "COBS"
           },
           "median_30d_reason": null,
@@ -2496,30 +2568,30 @@
           },
           "trend_reason": null,
           "window_days": 120,
-          "window_start": "2026-09-02T00:00:00Z",
-          "window_end": "2026-12-31T23:59:59Z",
+          "window_start": "2026-09-03T00:00:00Z",
+          "window_end": "2027-01-01T23:59:59Z",
           "observed": true,
           "source": "COBS"
         },
         "predicted": {
-          "magnitude": 16.37,
-          "at": "2026-12-31T00:00:00Z",
-          "r_au": 1.349487,
-          "delta_au": 1.767012,
+          "magnitude": 16.39,
+          "at": "2027-01-01T00:00:00Z",
+          "r_au": 1.354317,
+          "delta_au": 1.772403,
           "model": "M1 + 5*log10(delta) + K1*log10(r)",
           "caveat": "model prediction from catalog parameters, not a measurement; M1/K1 are JPL's total-magnitude fit and the geometry is the Horizons sample nearest the peak",
           "source": "Horizons geometry + JPL SBDB M1/K1"
         }
       },
       "geometry": {
-        "peak_brightness_at": "2026-12-31T00:00:00Z",
+        "peak_brightness_at": "2027-01-01T00:00:00Z",
         "min_delta_au": 1.6257,
         "min_delta_at": "2027-03-24T00:00:00Z",
         "perihelion_iso": "2026-11-28T01:48:24Z",
         "source": "minimum geocentric distance and peak-brightness time from the Horizons samples; the candidate ranking used a local two-body Kepler propagation of the SBDB elements"
       },
       "caveats": [
-        "ephemeris covers 2026-12-31T00:00:00Z to 2027-06-29T00:00:00Z at 24 h steps (181 Horizons samples); positions in the browser come from those samples, not from a local propagation",
+        "ephemeris covers 2027-01-01T00:00:00Z to 2027-06-30T00:00:00Z at 24 h steps (181 Horizons samples); positions in the browser come from those samples, not from a local propagation",
         "the predicted magnitude is a catalog-parameter model, not a measurement",
         "COBS reports the coma diameter in the field coma_diameter; it is published here as arcmin (the ICQ convention) because the COBS help page could not be retrieved in this run (HTTP 500) to confirm the unit",
         "SBDB orbit uncertainty parameter (MPC U) 0 for the element set used here (JPL solution JPL K262/5)",
@@ -2547,25 +2619,25 @@
       "sbdb_id": 1003889,
       "elements": {
         "equinox": "J2000",
-        "epoch": "2460710.5",
-        "epoch_iso": "2025-02-04T00:00:00Z",
-        "e": 1.00422151251004,
-        "a": -1297.365456914191,
-        "q": 5.47684450645701,
-        "i": 36.58241430262245,
-        "om": 119.9044290050466,
-        "w": 0.5037713277167454,
-        "tp": "2460929.462002676207",
-        "tp_iso": "2025-09-10T23:05:17Z",
+        "epoch": "2460720.5",
+        "epoch_iso": "2025-02-14T00:00:00Z",
+        "e": 1.004178477678264,
+        "a": -1310.706061480796,
+        "q": 5.476756020662918,
+        "i": 36.58447788911897,
+        "om": 119.9030180906693,
+        "w": 0.5097543727026164,
+        "tp": "2460929.507203505063",
+        "tp_iso": "2025-09-11T00:10:22Z",
         "per_years": null,
         "source": "NASA/JPL SBDB",
-        "reference": "JPL 129",
-        "solution_date": "2026-12-21 09:42:13",
+        "reference": "JPL 130",
+        "solution_date": "2026-12-31 13:12:15",
         "condition_code": null,
-        "fit_rms": 0.46584,
-        "n_obs_used": 4262,
+        "fit_rms": 0.46742,
+        "n_obs_used": 4326,
         "first_obs": "2022-08-27",
-        "last_obs": "2026-12-20"
+        "last_obs": "2026-12-28"
       },
       "brightness": {
         "absolute": {
@@ -2602,8 +2674,8 @@
               "g",
               "h"
             ],
-            "window_start": "2026-12-01T23:59:59Z",
-            "window_end": "2026-12-31T23:59:59Z",
+            "window_start": "2026-12-02T23:59:59Z",
+            "window_end": "2027-01-01T23:59:59Z",
             "source": "COBS"
           },
           "median_30d_reason": null,
@@ -2632,30 +2704,30 @@
           },
           "trend_reason": null,
           "window_days": 120,
-          "window_start": "2026-09-02T00:00:00Z",
-          "window_end": "2026-12-31T23:59:59Z",
+          "window_start": "2026-09-03T00:00:00Z",
+          "window_end": "2027-01-01T23:59:59Z",
           "observed": true,
           "source": "COBS"
         },
         "predicted": {
           "magnitude": 16.58,
-          "at": "2027-01-28T00:00:00Z",
-          "r_au": 6.567825,
-          "delta_au": 5.885517,
+          "at": "2027-01-29T00:00:00Z",
+          "r_au": 6.571683,
+          "delta_au": 5.880369,
           "model": "M1 + 5*log10(delta) + K1*log10(r)",
           "caveat": "model prediction from catalog parameters, not a measurement; M1/K1 are JPL's total-magnitude fit and the geometry is the Horizons sample nearest the peak",
           "source": "Horizons geometry + JPL SBDB M1/K1"
         }
       },
       "geometry": {
-        "peak_brightness_at": "2027-01-28T00:00:00Z",
-        "min_delta_au": 5.8257,
-        "min_delta_at": "2027-02-19T00:00:00Z",
-        "perihelion_iso": "2025-09-10T23:05:17Z",
+        "peak_brightness_at": "2027-01-29T00:00:00Z",
+        "min_delta_au": 5.8258,
+        "min_delta_at": "2027-02-20T00:00:00Z",
+        "perihelion_iso": "2025-09-11T00:10:22Z",
         "source": "minimum geocentric distance and peak-brightness time from the Horizons samples; the candidate ranking used a local two-body Kepler propagation of the SBDB elements"
       },
       "caveats": [
-        "ephemeris covers 2026-12-31T00:00:00Z to 2027-06-29T00:00:00Z at 48 h steps (91 Horizons samples); positions in the browser come from those samples, not from a local propagation",
+        "ephemeris covers 2027-01-01T00:00:00Z to 2027-06-30T00:00:00Z at 48 h steps (91 Horizons samples); positions in the browser come from those samples, not from a local propagation",
         "the predicted magnitude is a catalog-parameter model, not a measurement",
         "COBS reports the coma diameter in the field coma_diameter; it is published here as arcmin (the ICQ convention) because the COBS help page could not be retrieved in this run (HTTP 500) to confirm the unit"
       ],
@@ -2732,8 +2804,8 @@
             "method_codes": [
               "C"
             ],
-            "window_start": "2026-12-01T23:59:59Z",
-            "window_end": "2026-12-31T23:59:59Z",
+            "window_start": "2026-12-02T23:59:59Z",
+            "window_end": "2027-01-01T23:59:59Z",
             "source": "COBS"
           },
           "median_30d_reason": null,
@@ -2745,32 +2817,32 @@
           "trend": null,
           "trend_reason": "only 1 observations in the window (at least 5 are needed for a trend)",
           "window_days": 120,
-          "window_start": "2026-09-02T00:00:00Z",
-          "window_end": "2026-12-31T23:59:59Z",
+          "window_start": "2026-09-03T00:00:00Z",
+          "window_end": "2027-01-01T23:59:59Z",
           "observed": true,
           "source": "COBS"
         },
         "predicted": {
           "magnitude": 19.01,
-          "at": "2027-06-29T00:00:00Z",
-          "r_au": 2.552497,
-          "delta_au": 3.092397,
+          "at": "2027-06-30T00:00:00Z",
+          "r_au": 2.547546,
+          "delta_au": 3.097005,
           "model": "M1 + 5*log10(delta) + K1*log10(r)",
           "caveat": "model prediction from catalog parameters, not a measurement; M1/K1 are JPL's total-magnitude fit and the geometry is the Horizons sample nearest the peak",
           "source": "Horizons geometry + JPL SBDB M1/K1"
         }
       },
       "geometry": {
-        "peak_brightness_at": "2027-06-29T00:00:00Z",
-        "min_delta_au": 2.2417,
-        "min_delta_at": "2027-02-21T00:00:00Z",
+        "peak_brightness_at": "2027-06-30T00:00:00Z",
+        "min_delta_au": 2.2416,
+        "min_delta_at": "2027-02-20T00:00:00Z",
         "perihelion_iso": "2016-08-02T13:44:02Z",
         "source": "minimum geocentric distance and peak-brightness time from the Horizons samples; the candidate ranking used a local two-body Kepler propagation of the SBDB elements"
       },
       "caveats": [
-        "ephemeris covers 2026-12-31T00:00:00Z to 2027-06-29T00:00:00Z at 48 h steps (91 Horizons samples); positions in the browser come from those samples, not from a local propagation",
+        "ephemeris covers 2027-01-01T00:00:00Z to 2027-06-30T00:00:00Z at 48 h steps (91 Horizons samples); positions in the browser come from those samples, not from a local propagation",
         "the predicted magnitude is a catalog-parameter model, not a measurement",
-        "the most recent COBS observation is 25.9 days older than the start of this horizon",
+        "the most recent COBS observation is 26.9 days older than the start of this horizon",
         "COBS reports the coma diameter in the field coma_diameter; it is published here as arcmin (the ICQ convention) because the COBS help page could not be retrieved in this run (HTTP 500) to confirm the unit",
         "SBDB orbit uncertainty parameter (MPC U) 0 for the element set used here (JPL solution JPL K284/4)",
         "tp is the osculating perihelion time of this element set, not a forecast: for this 5.580-year orbit the next perihelion passage is roughly one period later"
@@ -2797,30 +2869,30 @@
       "sbdb_id": 1000584,
       "elements": {
         "equinox": "J2000",
-        "epoch": "2457746.5",
-        "epoch_iso": "2016-12-24T00:00:00Z",
-        "e": 0.6031451654626758,
-        "a": 3.653921674659875,
-        "q": 1.450076481609487,
-        "i": 15.70181016702464,
-        "om": 351.6918437260127,
-        "w": 15.52339235183393,
-        "tp": "2458740.276203294092",
-        "tp_iso": "2019-09-13T18:37:43Z",
-        "per_years": 6.9847,
+        "epoch": "2457751.5",
+        "epoch_iso": "2016-12-29T00:00:00Z",
+        "e": 0.6032820123902793,
+        "a": 3.653631575537109,
+        "q": 1.449461366114415,
+        "i": 15.69667784022774,
+        "om": 351.681633822289,
+        "w": 15.5358287390221,
+        "tp": "2458740.131944029139",
+        "tp_iso": "2019-09-13T15:09:59Z",
+        "per_years": 6.9839,
         "source": "NASA/JPL SBDB",
-        "reference": "JPL 144",
-        "solution_date": "2026-12-21 09:42:18",
+        "reference": "JPL 145",
+        "solution_date": "2026-12-31 13:12:24",
         "condition_code": "0",
-        "fit_rms": 0.46637,
-        "n_obs_used": 7934,
+        "fit_rms": 0.4667,
+        "n_obs_used": 7943,
         "first_obs": "2005-05-20",
-        "last_obs": "2026-12-17"
+        "last_obs": "2026-12-27"
       },
       "brightness": {
         "absolute": {
-          "M1": 12.7,
-          "K1": 13.5,
+          "M1": 12.6,
+          "K1": 13.75,
           "source": "JPL SBDB M1/K1 (total magnitude model)"
         },
         "measured": {
@@ -2853,8 +2925,8 @@
               "h",
               "k"
             ],
-            "window_start": "2026-12-01T23:59:59Z",
-            "window_end": "2026-12-31T23:59:59Z",
+            "window_start": "2026-12-02T23:59:59Z",
+            "window_end": "2027-01-01T23:59:59Z",
             "source": "COBS"
           },
           "median_30d_reason": null,
@@ -2885,34 +2957,34 @@
           },
           "trend_reason": null,
           "window_days": 120,
-          "window_start": "2026-09-02T00:00:00Z",
-          "window_end": "2026-12-31T23:59:59Z",
+          "window_start": "2026-09-03T00:00:00Z",
+          "window_end": "2027-01-01T23:59:59Z",
           "observed": true,
           "source": "COBS"
         },
         "predicted": {
-          "magnitude": 17.45,
-          "at": "2026-12-31T00:00:00Z",
-          "r_au": 2.102502,
-          "delta_au": 1.198498,
+          "magnitude": 17.47,
+          "at": "2027-01-01T00:00:00Z",
+          "r_au": 2.109368,
+          "delta_au": 1.208141,
           "model": "M1 + 5*log10(delta) + K1*log10(r)",
           "caveat": "model prediction from catalog parameters, not a measurement; M1/K1 are JPL's total-magnitude fit and the geometry is the Horizons sample nearest the peak",
           "source": "Horizons geometry + JPL SBDB M1/K1"
         }
       },
       "geometry": {
-        "peak_brightness_at": "2026-12-31T00:00:00Z",
-        "min_delta_au": 1.1985,
-        "min_delta_at": "2026-12-31T00:00:00Z",
-        "perihelion_iso": "2019-09-13T18:37:43Z",
+        "peak_brightness_at": "2027-01-01T00:00:00Z",
+        "min_delta_au": 1.2081,
+        "min_delta_at": "2027-01-01T00:00:00Z",
+        "perihelion_iso": "2019-09-13T15:09:59Z",
         "source": "minimum geocentric distance and peak-brightness time from the Horizons samples; the candidate ranking used a local two-body Kepler propagation of the SBDB elements"
       },
       "caveats": [
-        "ephemeris covers 2026-12-31T00:00:00Z to 2027-06-29T00:00:00Z at 48 h steps (91 Horizons samples); positions in the browser come from those samples, not from a local propagation",
+        "ephemeris covers 2027-01-01T00:00:00Z to 2027-06-30T00:00:00Z at 48 h steps (91 Horizons samples); positions in the browser come from those samples, not from a local propagation",
         "the predicted magnitude is a catalog-parameter model, not a measurement",
         "COBS reports the coma diameter in the field coma_diameter; it is published here as arcmin (the ICQ convention) because the COBS help page could not be retrieved in this run (HTTP 500) to confirm the unit",
-        "SBDB orbit uncertainty parameter (MPC U) 0 for the element set used here (JPL solution JPL 144)",
-        "tp is the osculating perihelion time of this element set, not a forecast: for this 6.985-year orbit the next perihelion passage is roughly one period later"
+        "SBDB orbit uncertainty parameter (MPC U) 0 for the element set used here (JPL solution JPL 145)",
+        "tp is the osculating perihelion time of this element set, not a forecast: for this 6.984-year orbit the next perihelion passage is roughly one period later"
       ],
       "provenance": {
         "elements": "NASA/JPL SBDB Query API (full-prec element set)",
@@ -2924,144 +2996,6 @@
       },
       "links": {
         "sbdb": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=260P",
-        "horizons": "https://ssd.jpl.nasa.gov/horizons/app.html#/"
-      }
-    },
-    {
-      "id": "10P",
-      "name": "10P/Tempel 2",
-      "designation": "10P",
-      "kind": "P",
-      "mpc_packed": "10P",
-      "sbdb_id": 1000094,
-      "elements": {
-        "equinox": "J2000",
-        "epoch": "2458211.5",
-        "epoch_iso": "2018-04-03T00:00:00Z",
-        "e": 0.5377289538617454,
-        "a": 3.062460737693103,
-        "q": 1.415686928970722,
-        "i": 12.03432917325523,
-        "om": 117.7954355601268,
-        "w": 195.4938775684155,
-        "tp": "2457340.853212797008",
-        "tp_iso": "2015-11-14T08:28:37Z",
-        "per_years": 5.3594,
-        "source": "NASA/JPL SBDB",
-        "reference": "JPL K265/74",
-        "solution_date": "2026-12-21 11:01:50",
-        "condition_code": "0",
-        "fit_rms": 0.5702,
-        "n_obs_used": 7599,
-        "first_obs": "2003-03-07",
-        "last_obs": "2026-12-19"
-      },
-      "brightness": {
-        "absolute": {
-          "M1": 13.2,
-          "K1": 7.5,
-          "source": "JPL SBDB M1/K1 (total magnitude model)"
-        },
-        "measured": {
-          "latest": {
-            "magnitude": 14.0,
-            "date": "2026-12-30T04:46:00Z",
-            "method": "CCD",
-            "methods": [
-              "CCD"
-            ],
-            "method_name": "CCD Visual equivalent",
-            "method_codes": [
-              "Z"
-            ],
-            "observer_count": 1,
-            "observations_at_latest": 1,
-            "coma_diameter_arcmin": 2.4,
-            "source": "COBS"
-          },
-          "latest_reason": null,
-          "median_30d": {
-            "magnitude": 13.55,
-            "visual_count": 3,
-            "ccd_count": 39,
-            "method_codes": [
-              "C",
-              "P",
-              "S",
-              "V",
-              "Z"
-            ],
-            "window_start": "2026-12-01T23:59:59Z",
-            "window_end": "2026-12-31T23:59:59Z",
-            "source": "COBS"
-          },
-          "median_30d_reason": null,
-          "count": {
-            "visual": 35,
-            "ccd": 267,
-            "total": 302
-          },
-          "trend": {
-            "magnitudes_per_day": 0.0536,
-            "points": 267,
-            "span_days": 118.23,
-            "direction": "fading",
-            "method": [
-              "CCD"
-            ],
-            "method_codes": [
-              "C",
-              "P",
-              "V",
-              "Z",
-              "g",
-              "h",
-              "k"
-            ],
-            "source": "COBS observations",
-            "fit": "least squares of magnitude against time over this window"
-          },
-          "trend_reason": null,
-          "window_days": 120,
-          "window_start": "2026-09-02T00:00:00Z",
-          "window_end": "2026-12-31T23:59:59Z",
-          "observed": true,
-          "source": "COBS"
-        },
-        "predicted": {
-          "magnitude": 16.84,
-          "at": "2026-12-31T00:00:00Z",
-          "r_au": 2.050062,
-          "delta_au": 1.825106,
-          "model": "M1 + 5*log10(delta) + K1*log10(r)",
-          "caveat": "model prediction from catalog parameters, not a measurement; M1/K1 are JPL's total-magnitude fit and the geometry is the Horizons sample nearest the peak",
-          "source": "Horizons geometry + JPL SBDB M1/K1"
-        }
-      },
-      "geometry": {
-        "peak_brightness_at": "2026-12-31T00:00:00Z",
-        "min_delta_au": 1.8251,
-        "min_delta_at": "2026-12-31T00:00:00Z",
-        "perihelion_iso": "2015-11-14T08:28:37Z",
-        "source": "minimum geocentric distance and peak-brightness time from the Horizons samples; the candidate ranking used a local two-body Kepler propagation of the SBDB elements"
-      },
-      "caveats": [
-        "ephemeris covers 2026-12-31T00:00:00Z to 2027-06-29T00:00:00Z at 48 h steps (91 Horizons samples); positions in the browser come from those samples, not from a local propagation",
-        "the predicted magnitude is a catalog-parameter model, not a measurement",
-        "COBS reports the coma diameter in the field coma_diameter; it is published here as arcmin (the ICQ convention) because the COBS help page could not be retrieved in this run (HTTP 500) to confirm the unit",
-        "SBDB orbit uncertainty parameter (MPC U) 0 for the element set used here (JPL solution JPL K265/74)",
-        "tp is the osculating perihelion time of this element set, not a forecast: for this 5.359-year orbit the next perihelion passage is roughly one period later"
-      ],
-      "provenance": {
-        "elements": "NASA/JPL SBDB Query API (full-prec element set)",
-        "ephemeris": "NASA/JPL Horizons OBSERVER (91 samples, 48 h steps, geocentric)",
-        "ephemeris_command": "DES=10P;CAP",
-        "observations": "COBS obs_list.api (visual and CCD requested separately)",
-        "brightness_model": "IAU total magnitude model M1 + 5*log10(delta) + K1*log10(r)",
-        "measured_source": "COBS"
-      },
-      "links": {
-        "sbdb": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=10P",
         "horizons": "https://ssd.jpl.nasa.gov/horizons/app.html#/"
       }
     },
@@ -3125,8 +3059,8 @@
             "method_codes": [
               "C"
             ],
-            "window_start": "2026-12-01T23:59:59Z",
-            "window_end": "2026-12-31T23:59:59Z",
+            "window_start": "2026-12-02T23:59:59Z",
+            "window_end": "2027-01-01T23:59:59Z",
             "source": "COBS"
           },
           "median_30d_reason": null,
@@ -3138,32 +3072,32 @@
           "trend": null,
           "trend_reason": "only 2 observations in the window (at least 5 are needed for a trend)",
           "window_days": 120,
-          "window_start": "2026-09-02T00:00:00Z",
-          "window_end": "2026-12-31T23:59:59Z",
+          "window_start": "2026-09-03T00:00:00Z",
+          "window_end": "2027-01-01T23:59:59Z",
           "observed": true,
           "source": "COBS"
         },
         "predicted": {
           "magnitude": 19.51,
-          "at": "2027-02-07T00:00:00Z",
-          "r_au": 4.905056,
-          "delta_au": 3.926691,
+          "at": "2027-02-06T00:00:00Z",
+          "r_au": 4.90464,
+          "delta_au": 3.92766,
           "model": "M1 + 5*log10(delta) + K1*log10(r)",
           "caveat": "model prediction from catalog parameters, not a measurement; M1/K1 are JPL's total-magnitude fit and the geometry is the Horizons sample nearest the peak",
           "source": "Horizons geometry + JPL SBDB M1/K1"
         }
       },
       "geometry": {
-        "peak_brightness_at": "2027-02-07T00:00:00Z",
+        "peak_brightness_at": "2027-02-06T00:00:00Z",
         "min_delta_au": 3.9257,
-        "min_delta_at": "2027-02-09T00:00:00Z",
+        "min_delta_at": "2027-02-10T00:00:00Z",
         "perihelion_iso": "2009-07-26T19:07:52Z",
         "source": "minimum geocentric distance and peak-brightness time from the Horizons samples; the candidate ranking used a local two-body Kepler propagation of the SBDB elements"
       },
       "caveats": [
-        "ephemeris covers 2026-12-31T00:00:00Z to 2027-06-29T00:00:00Z at 48 h steps (91 Horizons samples); positions in the browser come from those samples, not from a local propagation",
+        "ephemeris covers 2027-01-01T00:00:00Z to 2027-06-30T00:00:00Z at 48 h steps (91 Horizons samples); positions in the browser come from those samples, not from a local propagation",
         "the predicted magnitude is a catalog-parameter model, not a measurement",
-        "the most recent COBS observation is 27.9 days older than the start of this horizon",
+        "the most recent COBS observation is 28.9 days older than the start of this horizon",
         "COBS reports the coma diameter in the field coma_diameter; it is published here as arcmin (the ICQ convention) because the COBS help page could not be retrieved in this run (HTTP 500) to confirm the unit",
         "SBDB orbit uncertainty parameter (MPC U) 0 for the element set used here (JPL solution JPL K264/29)",
         "tp is the osculating perihelion time of this element set, not a forecast: for this 8.500-year orbit the next perihelion passage is roughly one period later"
@@ -3180,25 +3114,162 @@
         "sbdb": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=74P",
         "horizons": "https://ssd.jpl.nasa.gov/horizons/app.html#/"
       }
+    },
+    {
+      "id": "10P",
+      "name": "10P/Tempel 2",
+      "designation": "10P",
+      "kind": "P",
+      "mpc_packed": "10P",
+      "sbdb_id": 1000094,
+      "elements": {
+        "equinox": "J2000",
+        "epoch": "2458211.5",
+        "epoch_iso": "2018-04-03T00:00:00Z",
+        "e": 0.5377289538617454,
+        "a": 3.062460737693103,
+        "q": 1.415686928970722,
+        "i": 12.03432917325523,
+        "om": 117.7954355601268,
+        "w": 195.4938775684155,
+        "tp": "2457340.853212797008",
+        "tp_iso": "2015-11-14T08:28:37Z",
+        "per_years": 5.3594,
+        "source": "NASA/JPL SBDB",
+        "reference": "JPL K265/74",
+        "solution_date": "2026-12-21 11:01:50",
+        "condition_code": "0",
+        "fit_rms": 0.5702,
+        "n_obs_used": 7599,
+        "first_obs": "2003-03-07",
+        "last_obs": "2026-12-19"
+      },
+      "brightness": {
+        "absolute": {
+          "M1": 13.2,
+          "K1": 7.5,
+          "source": "JPL SBDB M1/K1 (total magnitude model)"
+        },
+        "measured": {
+          "latest": {
+            "magnitude": 14.8,
+            "date": "2026-12-31T02:38:23Z",
+            "method": "CCD",
+            "methods": [
+              "CCD"
+            ],
+            "method_name": "Johnson/Bessel/Kron/Cousins V with CCD/CMOS",
+            "method_codes": [
+              "V"
+            ],
+            "observer_count": 1,
+            "observations_at_latest": 1,
+            "coma_diameter_arcmin": null,
+            "source": "COBS"
+          },
+          "latest_reason": null,
+          "median_30d": {
+            "magnitude": 13.55,
+            "visual_count": 2,
+            "ccd_count": 40,
+            "method_codes": [
+              "C",
+              "P",
+              "S",
+              "V",
+              "Z"
+            ],
+            "window_start": "2026-12-02T23:59:59Z",
+            "window_end": "2027-01-01T23:59:59Z",
+            "source": "COBS"
+          },
+          "median_30d_reason": null,
+          "count": {
+            "visual": 34,
+            "ccd": 269,
+            "total": 303
+          },
+          "trend": {
+            "magnitudes_per_day": 0.0528,
+            "points": 269,
+            "span_days": 118.61,
+            "direction": "fading",
+            "method": [
+              "CCD"
+            ],
+            "method_codes": [
+              "C",
+              "P",
+              "V",
+              "Z",
+              "g",
+              "h",
+              "k"
+            ],
+            "source": "COBS observations",
+            "fit": "least squares of magnitude against time over this window"
+          },
+          "trend_reason": null,
+          "window_days": 120,
+          "window_start": "2026-09-03T00:00:00Z",
+          "window_end": "2027-01-01T23:59:59Z",
+          "observed": true,
+          "source": "COBS"
+        },
+        "predicted": {
+          "magnitude": 16.87,
+          "at": "2027-01-01T00:00:00Z",
+          "r_au": 2.056282,
+          "delta_au": 1.841674,
+          "model": "M1 + 5*log10(delta) + K1*log10(r)",
+          "caveat": "model prediction from catalog parameters, not a measurement; M1/K1 are JPL's total-magnitude fit and the geometry is the Horizons sample nearest the peak",
+          "source": "Horizons geometry + JPL SBDB M1/K1"
+        }
+      },
+      "geometry": {
+        "peak_brightness_at": "2027-01-01T00:00:00Z",
+        "min_delta_au": 1.8417,
+        "min_delta_at": "2027-01-01T00:00:00Z",
+        "perihelion_iso": "2015-11-14T08:28:37Z",
+        "source": "minimum geocentric distance and peak-brightness time from the Horizons samples; the candidate ranking used a local two-body Kepler propagation of the SBDB elements"
+      },
+      "caveats": [
+        "ephemeris covers 2027-01-01T00:00:00Z to 2027-06-30T00:00:00Z at 48 h steps (91 Horizons samples); positions in the browser come from those samples, not from a local propagation",
+        "the predicted magnitude is a catalog-parameter model, not a measurement",
+        "SBDB orbit uncertainty parameter (MPC U) 0 for the element set used here (JPL solution JPL K265/74)",
+        "tp is the osculating perihelion time of this element set, not a forecast: for this 5.359-year orbit the next perihelion passage is roughly one period later"
+      ],
+      "provenance": {
+        "elements": "NASA/JPL SBDB Query API (full-prec element set)",
+        "ephemeris": "NASA/JPL Horizons OBSERVER (91 samples, 48 h steps, geocentric)",
+        "ephemeris_command": "DES=10P;CAP",
+        "observations": "COBS obs_list.api (visual and CCD requested separately)",
+        "brightness_model": "IAU total magnitude model M1 + 5*log10(delta) + K1*log10(r)",
+        "measured_source": "COBS"
+      },
+      "links": {
+        "sbdb": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=10P",
+        "horizons": "https://ssd.jpl.nasa.gov/horizons/app.html#/"
+      }
     }
   ],
   "notes": [
-    "candidate discovery: SBDB comet query sorted by -last_obs, filtered in Python to last_obs >= 2025-08-18 (500-day freshness window) because the SBDB filter language rejects last_obs",
+    "candidate discovery: SBDB comet query sorted by -last_obs, filtered in Python to last_obs >= 2025-08-19 (500-day freshness window) because the SBDB filter language rejects last_obs",
     "ranking uses the IAU total magnitude model M1 + 5*log10(delta) + K1*log10(r) evaluated over the horizon at the daily point where each object is predicted brightest, with r and delta from a local two-body Kepler propagation of the SBDB elements; measured against Horizons for 2P/Encke that propagation is 0.16-0.65 arcmin from the element epoch to +800 days and 4.3 arcmin at +1174 days (missing non-gravitational acceleration and perturbations)",
-    "candidate discovery result: 2000 SBDB comet rows, 284 inside the freshness window, 283 rankable, 24 selected (requested 24, hard cap 40; objects brighter than 12 mag are taken first: ['C/2026 O1'])",
+    "candidate discovery result: 2000 SBDB comet rows, 283 inside the freshness window, 282 rankable, 24 selected (requested 24, hard cap 40; objects brighter than 12 mag are taken first: ['C/2026 O1'])",
     "candidates with unusable elements: C/2025 N1: eccentricity 6.123467394525528 outside [0,5]",
-    "published candidates span predicted peak magnitudes 9.44 to 16.85",
-    "ephemeris: one geocentric OBSERVER request per published comet over [2026-12-31T00:00:00Z, 2027-06-29T00:00:00Z]; 26 Horizons requests, 24 usable; RA/Dec are astrometric ICRF/J2000 degrees and light-time corrected, exactly as Horizons delivered them",
-    "sampling: --step-hours 48 is the requested maximum, but each comet gets the coarsest step from [1, 2, 3, 4, 6, 8, 12, 24, 48] h whose linear interpolation stays within 0.02 deg mid-way (the browser interpolates linearly), estimated from the local geometry before the request; steps used: C/2026 O1=8h, 2P=8h, C/2026 X2=12h, C/2026 W1=12h, C/2025 M2=24h, C/2024 R4=24h, 161P=24h, C/2025 Y1=48h, C/2024 T5=48h, C/2026 A2=48h, C/2025 V2=48h, P/2026 U1=48h, C/2026 P2=48h, C/2024 J3=48h, 78P=48h, P/2026 T1=48h, C/2014 UN271=48h, C/2026 C1=48h, C/2023 R1=48h, C/2022 QE78=48h, 9P=48h, 260P=48h, 10P=48h, 74P=48h",
+    "published candidates span predicted peak magnitudes 9.44 to 16.86",
+    "ephemeris: one geocentric OBSERVER request per published comet over [2027-01-01T00:00:00Z, 2027-06-30T00:00:00Z]; 26 Horizons requests, 24 usable; RA/Dec are astrometric ICRF/J2000 degrees and light-time corrected, exactly as Horizons delivered them",
+    "sampling: --step-hours 48 is the requested maximum, but each comet gets the coarsest step from [1, 2, 3, 4, 6, 8, 12, 24, 48] h whose linear interpolation stays within 0.02 deg mid-way (the browser interpolates linearly), estimated from the local geometry before the request; steps used: C/2026 O1=8h, 2P=8h, C/2026 X2=12h, C/2026 W1=12h, C/2025 M2=24h, C/2024 R4=24h, 161P=24h, C/2025 Y1=48h, C/2024 T5=48h, C/2026 A2=48h, C/2025 V2=48h, P/2026 U1=48h, C/2026 P2=48h, C/2024 J3=48h, 78P=48h, P/2026 T1=48h, C/2014 UN271=48h, C/2026 C1=48h, C/2023 R1=48h, C/2022 QE78=48h, 9P=48h, 260P=48h, 74P=48h, 10P=48h",
     "measured worst mid-way interpolation error over all published samples: 0.0183 deg (limit 0.02)",
     "positions are never taken from the local two-body propagation: that model is used only to rank candidates before the ephemeris requests and to sanity-check the committed fixture",
-    "observations: COBS obs_list.api over [2026-09-02, 2026-12-31] with exclude_not_accurate=true and exclude_issue=true; visual (obs_type=V) and CCD (obs_type=C) are requested separately (48 requests) and pooled only together with the published per-method counts and ICQ method codes",
+    "observations: COBS obs_list.api over [2026-09-03, 2027-01-01] with exclude_not_accurate=true and exclude_issue=true; visual (obs_type=V) and CCD (obs_type=C) are requested separately (48 requests) and pooled only together with the published per-method counts and ICQ method codes",
     "observation timestamps are the COBS obs_date values, published here as UTC; COBS documents its observation times as UT, but its help page could not be retrieved in this run (HTTP 500) to reconfirm that",
     "the coma diameter is published as arcmin because that is the ICQ convention; the COBS help page could not be retrieved (HTTP 500) to confirm the unit of its coma_diameter field",
     "comets.json carries no ephemeris samples on purpose: it is read on every page load, and the samples live in data/overhead/comet-ephemerides.json",
     "published precision: ephemeris samples carry ra/dec/r/delta to 6 decimals, geometry.min_delta_au to 4 and interpolation_max_deviation_deg to 5; every derived value is computed from the samples as published and the offline validator re-derives it from the artifact with an exact comparison (no rounding tolerance), so the published numbers can never drift from the published samples",
     "COBS API signature versions asserted: obs_list.api 1.5, comet_list.api 1.3",
-    "noteworthy comparison against the previous artifact: new_objects=0, brightened=0, faded=0, orbit_updates=0, approaching_minimum_delta=0 (empty lists are the expected steady-state result)",
-    "ranking model measured on the published set: the two-body Kepler propagation differs from the Horizons geometry at each predicted peak by at most 3873.4 arcmin (median 1.18 arcmin) and the total-magnitude model evaluated on the propagated geometry differs by up to 2.41 mag; 7 of 24 comets peak more than 2 years after their element epoch, which is where that gap comes from. Published magnitudes always use the Horizons geometry, so this only affects which candidates were selected."
+    "noteworthy comparison against the previous artifact: new_objects=0, brightened=0, faded=1, orbit_updates=10, approaching_minimum_delta=0 (empty lists are the expected steady-state result)",
+    "ranking model measured on the published set: the two-body Kepler propagation differs from the Horizons geometry at each predicted peak by at most 3862.4 arcmin (median 1.19 arcmin) and the total-magnitude model evaluated on the propagated geometry differs by up to 2.42 mag; 7 of 24 comets peak more than 2 years after their element epoch, which is where that gap comes from. Published magnitudes always use the Horizons geometry, so this only affects which candidates were selected."
   ]
 }
